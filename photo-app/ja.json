@@ -723,6 +723,146 @@
     "translation": "もう一度聞く",
     "sourceHash": "1aa5ee8ec8d0977e45f077c44156958d"
   },
+  "_filmScreen_shareConnectContacts": {
+    "translation": "ガイドを接続する",
+    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+  },
+  "_phoneVerification_title": {
+    "translation": "ガイドを接続する",
+    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+  },
+  "_phoneVerification_intro": {
+    "translation": "この電話番号は、連絡先リストに登録されている相手と照合するためにのみ使用されます。登録は必要ありません。認証コードはこの電話番号にWhatsApp経由で送信されます。",
+    "sourceHash": "dc412d9438383cce53a3329d16b3d461"
+  },
+  "_phoneVerification_countryLabel": {
+    "translation": "国",
+    "sourceHash": "015b1faad1256a1b1a4bc290a1bbbaf7"
+  },
+  "_phoneVerification_countryPlaceholder": {
+    "translation": "国を選択",
+    "sourceHash": "85a7cedcac9db755bfdfeae89b6d1ba7"
+  },
+  "_phoneVerification_searchPlaceholder": {
+    "translation": "国を検索",
+    "sourceHash": "a164645cbfb2cac1ae31fe252a53355d"
+  },
+  "_phoneVerification_noResults": {
+    "translation": "該当する国が見つかりませんでした。",
+    "sourceHash": "f74a155a5baf9f39d3a113df6ac7a579"
+  },
+  "_phoneVerification_numberLabel": {
+    "translation": "電話番号",
+    "sourceHash": "6045fc8b75ed5007f40d6251c19b7cda"
+  },
+  "_phoneVerification_selectCountryHint": {
+    "translation": "まず、国を選んでください。",
+    "sourceHash": "81bb8df2f6ddfeb42c1d343c0b7a23a2"
+  },
+  "_phoneVerification_invalidNumber": {
+    "translation": "選択した国コードに対応する有効な電話番号を入力してください。",
+    "sourceHash": "8f6b4c2f6b2f669c0db0a3a7e3fb29df"
+  },
+  "_phoneVerification_sendCode": {
+    "translation": "コードを送信",
+    "sourceHash": "4e7e7cbd4bba4db374fa0369a975784e"
+  },
+  "_phoneVerification_codeSentTo": {
+    "translation": "{{maskedNumber}} という番号宛てにWhatsAppで届いた6桁のコードを入力してください。",
+    "sourceHash": "7e12527d79c2ac446a006b79944720ce"
+  },
+  "_phoneVerification_codeEntryHint": {
+    "translation": "WhatsAppから届いた6桁のコードを入力してください。",
+    "sourceHash": "f0ca19eedbb9a6678920ae978e42c6f9"
+  },
+  "_phoneVerification_codeLabel": {
+    "translation": "認証コード",
+    "sourceHash": "0988a8d21efdb429a87019017d13cc3f"
+  },
+  "_phoneVerification_expiresIn": {
+    "translation": "コードの有効期限： {{time}}",
+    "sourceHash": "1cf62b46abb99d2ae773811780aded88"
+  },
+  "_phoneVerification_expired": {
+    "translation": "コードの有効期限が切れました。新しいコードをリクエストしてください。",
+    "sourceHash": "bea98da7ebb0ebb2e4aa4645bd7bc8b0"
+  },
+  "_phoneVerification_verify": {
+    "translation": "確認する",
+    "sourceHash": "dd8c40e4ce974135121c4ecd05830536"
+  },
+  "_phoneVerification_resend": {
+    "translation": "再送信",
+    "sourceHash": "01ce2ca815379a8a837af246dc5c1306"
+  },
+  "_phoneVerification_resendIn": {
+    "translation": "再送信 ( {{time}} )",
+    "sourceHash": "8b0f99644d55d18e72358c905ac15054"
+  },
+  "_phoneVerification_retry": {
+    "translation": "もう一度試してみてください",
+    "sourceHash": "cb7b79b4fdb58177faacf86d6df60eb7"
+  },
+  "_phoneVerification_changeNumber": {
+    "translation": "番号を変更する",
+    "sourceHash": "87307e441832c37185cd8de8a93f6536"
+  },
+  "_phoneVerification_sendFailed": {
+    "translation": "コードを送信できませんでした。もう一度試してみてください。",
+    "sourceHash": "a8d2c02733dd2d2870e8bf284e15d324"
+  },
+  "_phoneVerification_sendUnknown": {
+    "translation": "送信結果を確認できませんでした。コードが届いている場合は、入力してください。",
+    "sourceHash": "fafd877e933a1b270d28ed6d8c7bfd60"
+  },
+  "_phoneVerification_sendNoResponse": {
+    "translation": "送信の結果が取得できませんでした。WhatsAppのコードが届いていれば、入力してください。",
+    "sourceHash": "dbf537e23a9964ab4afe07e302b38d10"
+  },
+  "_phoneVerification_rateLimited": {
+    "translation": "何度も試行が行われました。 {{time}} もう一度試してみてください。",
+    "sourceHash": "479c3338e735738fd72d52e5cbddc3f2"
+  },
+  "_phoneVerification_invalidPhone": {
+    "translation": "この番号は無効です。",
+    "sourceHash": "fa8958201e61cda0cf45a5d1b257ae3f"
+  },
+  "_phoneVerification_alreadyVerified": {
+    "translation": "この番号はすでにあなたのアカウントに登録されています。",
+    "sourceHash": "ace569a1bb70c767be4dee4547b5f9e4"
+  },
+  "_phoneVerification_invalidCode": {
+    "translation": "コードに誤りがあります。",
+    "sourceHash": "1c68ce6bbd37d99e16d5874e2e605621"
+  },
+  "_phoneVerification_deliveryFailed": {
+    "translation": "確認メッセージが配信できませんでした。コードを再発行してください。",
+    "sourceHash": "8de858593b28704965353a7394101caa"
+  },
+  "_phoneVerification_noPending": {
+    "translation": "有効な認証が見つかりませんでした。新しいコードをリクエストしてください。",
+    "sourceHash": "bf2439f662b9ff09e7655f75bc9649e4"
+  },
+  "_phoneVerification_phoneChanged": {
+    "translation": "電話の接続情報が変更されました。新しいコードをリクエストしてください。",
+    "sourceHash": "2d0a0e08a5d2828b1f441a8d9314b35e"
+  },
+  "_phoneVerification_verifyNoResponse": {
+    "translation": "確認の結果が得られませんでした。もう一度お試しください。",
+    "sourceHash": "be0adac16da7a068a133c2ceccd4249b"
+  },
+  "_phoneVerification_genericError": {
+    "translation": "エラーが発生しました。もう一度お試しください。",
+    "sourceHash": "0e9231647b1304560f9888d4bd297ed0"
+  },
+  "_phoneVerification_loadFailed": {
+    "translation": "電話番号の情報が読み込めませんでした。",
+    "sourceHash": "27dc8be3a3d9d01d09da106e17d29fb8"
+  },
+  "_phoneVerification_linked": {
+    "translation": "関連番号： {{maskedNumber}}",
+    "sourceHash": "2c05924e36b0b903a31502659625f72e"
+  },
   "_homeScreen_loadingMoreContent": {
     "translation": "より多くのコンテンツを読み込む...",
     "sourceHash": "5cb7ac73d47e636bba28daecbf63746e"

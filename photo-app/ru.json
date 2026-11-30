@@ -723,6 +723,146 @@
     "translation": "Спросите еще раз",
     "sourceHash": "1aa5ee8ec8d0977e45f077c44156958d"
   },
+  "_filmScreen_shareConnectContacts": {
+    "translation": "Подключи свой гид",
+    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+  },
+  "_phoneVerification_title": {
+    "translation": "Подключи свой гид",
+    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+  },
+  "_phoneVerification_intro": {
+    "translation": "Ваш номер используется только для сопоставления с контактами из вашей адресной книги, регистрироваться не нужно. Код подтверждения будет отправлен на этот номер через WhatsApp.",
+    "sourceHash": "dc412d9438383cce53a3329d16b3d461"
+  },
+  "_phoneVerification_countryLabel": {
+    "translation": "Страна",
+    "sourceHash": "015b1faad1256a1b1a4bc290a1bbbaf7"
+  },
+  "_phoneVerification_countryPlaceholder": {
+    "translation": "Выберите страну",
+    "sourceHash": "85a7cedcac9db755bfdfeae89b6d1ba7"
+  },
+  "_phoneVerification_searchPlaceholder": {
+    "translation": "Поиск по стране",
+    "sourceHash": "a164645cbfb2cac1ae31fe252a53355d"
+  },
+  "_phoneVerification_noResults": {
+    "translation": "Страна не найдена.",
+    "sourceHash": "f74a155a5baf9f39d3a113df6ac7a579"
+  },
+  "_phoneVerification_numberLabel": {
+    "translation": "Номер телефона",
+    "sourceHash": "6045fc8b75ed5007f40d6251c19b7cda"
+  },
+  "_phoneVerification_selectCountryHint": {
+    "translation": "Сначала выбери свою страну.",
+    "sourceHash": "81bb8df2f6ddfeb42c1d343c0b7a23a2"
+  },
+  "_phoneVerification_invalidNumber": {
+    "translation": "Введите действительный номер с кодом страны, которую вы выбрали.",
+    "sourceHash": "8f6b4c2f6b2f669c0db0a3a7e3fb29df"
+  },
+  "_phoneVerification_sendCode": {
+    "translation": "Отправить код",
+    "sourceHash": "4e7e7cbd4bba4db374fa0369a975784e"
+  },
+  "_phoneVerification_codeSentTo": {
+    "translation": "{{maskedNumber}} Введите 6-значный код, полученный в WhatsApp на номер {{maskedNumber}} .",
+    "sourceHash": "7e12527d79c2ac446a006b79944720ce"
+  },
+  "_phoneVerification_codeEntryHint": {
+    "translation": "Введите 6-значный код, полученный через WhatsApp.",
+    "sourceHash": "f0ca19eedbb9a6678920ae978e42c6f9"
+  },
+  "_phoneVerification_codeLabel": {
+    "translation": "Код подтверждения",
+    "sourceHash": "0988a8d21efdb429a87019017d13cc3f"
+  },
+  "_phoneVerification_expiresIn": {
+    "translation": "Срок действия кода: {{time}}",
+    "sourceHash": "1cf62b46abb99d2ae773811780aded88"
+  },
+  "_phoneVerification_expired": {
+    "translation": "Срок действия кода истек. Запросите новый код.",
+    "sourceHash": "bea98da7ebb0ebb2e4aa4645bd7bc8b0"
+  },
+  "_phoneVerification_verify": {
+    "translation": "Подтвердить",
+    "sourceHash": "dd8c40e4ce974135121c4ecd05830536"
+  },
+  "_phoneVerification_resend": {
+    "translation": "Отправить заново",
+    "sourceHash": "01ce2ca815379a8a837af246dc5c1306"
+  },
+  "_phoneVerification_resendIn": {
+    "translation": "Отправить заново ( {{time}} )",
+    "sourceHash": "8b0f99644d55d18e72358c905ac15054"
+  },
+  "_phoneVerification_retry": {
+    "translation": "Попробуй ещё раз",
+    "sourceHash": "cb7b79b4fdb58177faacf86d6df60eb7"
+  },
+  "_phoneVerification_changeNumber": {
+    "translation": "Изменить номер",
+    "sourceHash": "87307e441832c37185cd8de8a93f6536"
+  },
+  "_phoneVerification_sendFailed": {
+    "translation": "Код не удалось отправить. Попробуй ещё раз.",
+    "sourceHash": "a8d2c02733dd2d2870e8bf284e15d324"
+  },
+  "_phoneVerification_sendUnknown": {
+    "translation": "Результат отправки не удалось подтвердить. Если вы получили код, можете его ввести.",
+    "sourceHash": "fafd877e933a1b270d28ed6d8c7bfd60"
+  },
+  "_phoneVerification_sendNoResponse": {
+    "translation": "Не удалось получить результат отправки. Если пришёл код из WhatsApp, ты можешь его ввести.",
+    "sourceHash": "dbf537e23a9964ab4afe07e302b38d10"
+  },
+  "_phoneVerification_rateLimited": {
+    "translation": "Было сделано слишком много попыток. {{time}} Попробуйте ещё раз.",
+    "sourceHash": "479c3338e735738fd72d52e5cbddc3f2"
+  },
+  "_phoneVerification_invalidPhone": {
+    "translation": "Этот номер недействителен.",
+    "sourceHash": "fa8958201e61cda0cf45a5d1b257ae3f"
+  },
+  "_phoneVerification_alreadyVerified": {
+    "translation": "Этот номер уже привязан к вашему аккаунту.",
+    "sourceHash": "ace569a1bb70c767be4dee4547b5f9e4"
+  },
+  "_phoneVerification_invalidCode": {
+    "translation": "В коде есть ошибка.",
+    "sourceHash": "1c68ce6bbd37d99e16d5874e2e605621"
+  },
+  "_phoneVerification_deliveryFailed": {
+    "translation": "Сообщение с кодом подтверждения не было доставлено. Запросите код заново.",
+    "sourceHash": "8de858593b28704965353a7394101caa"
+  },
+  "_phoneVerification_noPending": {
+    "translation": "Активный код подтверждения не найден. Запросите новый код.",
+    "sourceHash": "bf2439f662b9ff09e7655f75bc9649e4"
+  },
+  "_phoneVerification_phoneChanged": {
+    "translation": "Ваш телефонный номер изменился. Запросите новый код.",
+    "sourceHash": "2d0a0e08a5d2828b1f441a8d9314b35e"
+  },
+  "_phoneVerification_verifyNoResponse": {
+    "translation": "Не удалось получить результат проверки. Попробуйте ещё раз.",
+    "sourceHash": "be0adac16da7a068a133c2ceccd4249b"
+  },
+  "_phoneVerification_genericError": {
+    "translation": "Произошла ошибка. Попробуйте ещё раз.",
+    "sourceHash": "0e9231647b1304560f9888d4bd297ed0"
+  },
+  "_phoneVerification_loadFailed": {
+    "translation": "Не удалось загрузить данные о телефоне.",
+    "sourceHash": "27dc8be3a3d9d01d09da106e17d29fb8"
+  },
+  "_phoneVerification_linked": {
+    "translation": "Ваш номер: {{maskedNumber}}",
+    "sourceHash": "2c05924e36b0b903a31502659625f72e"
+  },
   "_homeScreen_loadingMoreContent": {
     "translation": "Loading More Content...",
     "sourceHash": "5cb7ac73d47e636bba28daecbf63746e"

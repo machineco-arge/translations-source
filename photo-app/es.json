@@ -723,6 +723,146 @@
     "translation": "Vuelve a preguntar",
     "sourceHash": "1aa5ee8ec8d0977e45f077c44156958d"
   },
+  "_filmScreen_shareConnectContacts": {
+    "translation": "Conecta tu guía",
+    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+  },
+  "_phoneVerification_title": {
+    "translation": "Conecta tu guía",
+    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+  },
+  "_phoneVerification_intro": {
+    "translation": "Tu número solo se utiliza para emparejarlo con los contactos de tu agenda; no es necesario que te registres. El código de verificación se enviará a este número a través de WhatsApp.",
+    "sourceHash": "dc412d9438383cce53a3329d16b3d461"
+  },
+  "_phoneVerification_countryLabel": {
+    "translation": "País",
+    "sourceHash": "015b1faad1256a1b1a4bc290a1bbbaf7"
+  },
+  "_phoneVerification_countryPlaceholder": {
+    "translation": "Selecciona un país",
+    "sourceHash": "85a7cedcac9db755bfdfeae89b6d1ba7"
+  },
+  "_phoneVerification_searchPlaceholder": {
+    "translation": "Buscar por país",
+    "sourceHash": "a164645cbfb2cac1ae31fe252a53355d"
+  },
+  "_phoneVerification_noResults": {
+    "translation": "No se ha encontrado ningún país.",
+    "sourceHash": "f74a155a5baf9f39d3a113df6ac7a579"
+  },
+  "_phoneVerification_numberLabel": {
+    "translation": "Número de teléfono",
+    "sourceHash": "6045fc8b75ed5007f40d6251c19b7cda"
+  },
+  "_phoneVerification_selectCountryHint": {
+    "translation": "Primero, selecciona tu país.",
+    "sourceHash": "81bb8df2f6ddfeb42c1d343c0b7a23a2"
+  },
+  "_phoneVerification_invalidNumber": {
+    "translation": "Introduce un número válido con el código de país que hayas seleccionado.",
+    "sourceHash": "8f6b4c2f6b2f669c0db0a3a7e3fb29df"
+  },
+  "_phoneVerification_sendCode": {
+    "translation": "Enviar el código",
+    "sourceHash": "4e7e7cbd4bba4db374fa0369a975784e"
+  },
+  "_phoneVerification_codeSentTo": {
+    "translation": "Introduce el código de 6 dígitos que has recibido por WhatsApp en el número {{maskedNumber}} .",
+    "sourceHash": "7e12527d79c2ac446a006b79944720ce"
+  },
+  "_phoneVerification_codeEntryHint": {
+    "translation": "Introduce el código de 6 dígitos que has recibido por WhatsApp.",
+    "sourceHash": "f0ca19eedbb9a6678920ae978e42c6f9"
+  },
+  "_phoneVerification_codeLabel": {
+    "translation": "Código de verificación",
+    "sourceHash": "0988a8d21efdb429a87019017d13cc3f"
+  },
+  "_phoneVerification_expiresIn": {
+    "translation": "Periodo de validez del código: {{time}}",
+    "sourceHash": "1cf62b46abb99d2ae773811780aded88"
+  },
+  "_phoneVerification_expired": {
+    "translation": "El código ha caducado. Solicita uno nuevo.",
+    "sourceHash": "bea98da7ebb0ebb2e4aa4645bd7bc8b0"
+  },
+  "_phoneVerification_verify": {
+    "translation": "Verificar",
+    "sourceHash": "dd8c40e4ce974135121c4ecd05830536"
+  },
+  "_phoneVerification_resend": {
+    "translation": "Reenviar",
+    "sourceHash": "01ce2ca815379a8a837af246dc5c1306"
+  },
+  "_phoneVerification_resendIn": {
+    "translation": "Reenviar ( {{time}} )",
+    "sourceHash": "8b0f99644d55d18e72358c905ac15054"
+  },
+  "_phoneVerification_retry": {
+    "translation": "Inténtalo de nuevo",
+    "sourceHash": "cb7b79b4fdb58177faacf86d6df60eb7"
+  },
+  "_phoneVerification_changeNumber": {
+    "translation": "Cambiar el número",
+    "sourceHash": "87307e441832c37185cd8de8a93f6536"
+  },
+  "_phoneVerification_sendFailed": {
+    "translation": "No se ha podido enviar el código. Puedes volver a intentarlo.",
+    "sourceHash": "a8d2c02733dd2d2870e8bf284e15d324"
+  },
+  "_phoneVerification_sendUnknown": {
+    "translation": "No se ha podido verificar el resultado del envío. Si has recibido el código, puedes introducirlo.",
+    "sourceHash": "fafd877e933a1b270d28ed6d8c7bfd60"
+  },
+  "_phoneVerification_sendNoResponse": {
+    "translation": "No se ha podido obtener el resultado del envío. Si has recibido el código de WhatsApp, puedes introducirlo.",
+    "sourceHash": "dbf537e23a9964ab4afe07e302b38d10"
+  },
+  "_phoneVerification_rateLimited": {
+    "translation": "Se han realizado demasiados intentos. {{time}} Inténtalo de nuevo.",
+    "sourceHash": "479c3338e735738fd72d52e5cbddc3f2"
+  },
+  "_phoneVerification_invalidPhone": {
+    "translation": "Este número no es válido.",
+    "sourceHash": "fa8958201e61cda0cf45a5d1b257ae3f"
+  },
+  "_phoneVerification_alreadyVerified": {
+    "translation": "Este número ya está vinculado a tu cuenta.",
+    "sourceHash": "ace569a1bb70c767be4dee4547b5f9e4"
+  },
+  "_phoneVerification_invalidCode": {
+    "translation": "El código es incorrecto.",
+    "sourceHash": "1c68ce6bbd37d99e16d5874e2e605621"
+  },
+  "_phoneVerification_deliveryFailed": {
+    "translation": "No se ha podido entregar el mensaje de verificación. Solicita un nuevo código.",
+    "sourceHash": "8de858593b28704965353a7394101caa"
+  },
+  "_phoneVerification_noPending": {
+    "translation": "No se ha encontrado ninguna verificación activa. Solicita un nuevo código.",
+    "sourceHash": "bf2439f662b9ff09e7655f75bc9649e4"
+  },
+  "_phoneVerification_phoneChanged": {
+    "translation": "Tu número de teléfono ha cambiado. Solicita un nuevo código.",
+    "sourceHash": "2d0a0e08a5d2828b1f441a8d9314b35e"
+  },
+  "_phoneVerification_verifyNoResponse": {
+    "translation": "No se ha podido obtener el resultado de la verificación. Inténtalo de nuevo.",
+    "sourceHash": "be0adac16da7a068a133c2ceccd4249b"
+  },
+  "_phoneVerification_genericError": {
+    "translation": "Se ha producido un error. Inténtalo de nuevo.",
+    "sourceHash": "0e9231647b1304560f9888d4bd297ed0"
+  },
+  "_phoneVerification_loadFailed": {
+    "translation": "No se ha podido cargar la información del teléfono.",
+    "sourceHash": "27dc8be3a3d9d01d09da106e17d29fb8"
+  },
+  "_phoneVerification_linked": {
+    "translation": "Tu número asociado: {{maskedNumber}}",
+    "sourceHash": "2c05924e36b0b903a31502659625f72e"
+  },
   "_homeScreen_loadingMoreContent": {
     "translation": "Cargando más contenido...",
     "sourceHash": "5cb7ac73d47e636bba28daecbf63746e"

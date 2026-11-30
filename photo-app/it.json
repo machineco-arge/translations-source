@@ -723,6 +723,146 @@
     "translation": "Chiedere di nuovo",
     "sourceHash": "1aa5ee8ec8d0977e45f077c44156958d"
   },
+  "_filmScreen_shareConnectContacts": {
+    "translation": "Collega la guida",
+    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+  },
+  "_phoneVerification_title": {
+    "translation": "Collega la guida",
+    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+  },
+  "_phoneVerification_intro": {
+    "translation": "Il tuo numero verrà utilizzato solo per trovare i contatti presenti nella tua rubrica; non è necessario registrarsi. Il codice di verifica ti verrà inviato su WhatsApp a questo numero.",
+    "sourceHash": "dc412d9438383cce53a3329d16b3d461"
+  },
+  "_phoneVerification_countryLabel": {
+    "translation": "Paese",
+    "sourceHash": "015b1faad1256a1b1a4bc290a1bbbaf7"
+  },
+  "_phoneVerification_countryPlaceholder": {
+    "translation": "Seleziona il Paese",
+    "sourceHash": "85a7cedcac9db755bfdfeae89b6d1ba7"
+  },
+  "_phoneVerification_searchPlaceholder": {
+    "translation": "Cerca per paese",
+    "sourceHash": "a164645cbfb2cac1ae31fe252a53355d"
+  },
+  "_phoneVerification_noResults": {
+    "translation": "Non è stato trovato alcun Paese.",
+    "sourceHash": "f74a155a5baf9f39d3a113df6ac7a579"
+  },
+  "_phoneVerification_numberLabel": {
+    "translation": "Numero di telefono",
+    "sourceHash": "6045fc8b75ed5007f40d6251c19b7cda"
+  },
+  "_phoneVerification_selectCountryHint": {
+    "translation": "Per prima cosa, seleziona il tuo Paese.",
+    "sourceHash": "81bb8df2f6ddfeb42c1d343c0b7a23a2"
+  },
+  "_phoneVerification_invalidNumber": {
+    "translation": "Inserisci un numero valido con il prefisso del Paese che hai selezionato.",
+    "sourceHash": "8f6b4c2f6b2f669c0db0a3a7e3fb29df"
+  },
+  "_phoneVerification_sendCode": {
+    "translation": "Invia il codice",
+    "sourceHash": "4e7e7cbd4bba4db374fa0369a975784e"
+  },
+  "_phoneVerification_codeSentTo": {
+    "translation": "Inserisci il codice a 6 cifre ricevuto su WhatsApp al numero {{maskedNumber}} .",
+    "sourceHash": "7e12527d79c2ac446a006b79944720ce"
+  },
+  "_phoneVerification_codeEntryHint": {
+    "translation": "Inserisci il codice a 6 cifre ricevuto su WhatsApp.",
+    "sourceHash": "f0ca19eedbb9a6678920ae978e42c6f9"
+  },
+  "_phoneVerification_codeLabel": {
+    "translation": "Codice di verifica",
+    "sourceHash": "0988a8d21efdb429a87019017d13cc3f"
+  },
+  "_phoneVerification_expiresIn": {
+    "translation": "Periodo di validità del codice: {{time}}",
+    "sourceHash": "1cf62b46abb99d2ae773811780aded88"
+  },
+  "_phoneVerification_expired": {
+    "translation": "Il codice è scaduto. Richiedi un nuovo codice.",
+    "sourceHash": "bea98da7ebb0ebb2e4aa4645bd7bc8b0"
+  },
+  "_phoneVerification_verify": {
+    "translation": "Conferma",
+    "sourceHash": "dd8c40e4ce974135121c4ecd05830536"
+  },
+  "_phoneVerification_resend": {
+    "translation": "Invia di nuovo",
+    "sourceHash": "01ce2ca815379a8a837af246dc5c1306"
+  },
+  "_phoneVerification_resendIn": {
+    "translation": "Invia di nuovo ( {{time}} )",
+    "sourceHash": "8b0f99644d55d18e72358c905ac15054"
+  },
+  "_phoneVerification_retry": {
+    "translation": "Prova di nuovo",
+    "sourceHash": "cb7b79b4fdb58177faacf86d6df60eb7"
+  },
+  "_phoneVerification_changeNumber": {
+    "translation": "Cambia il numero",
+    "sourceHash": "87307e441832c37185cd8de8a93f6536"
+  },
+  "_phoneVerification_sendFailed": {
+    "translation": "Non è stato possibile inviare il codice. Puoi riprovare.",
+    "sourceHash": "a8d2c02733dd2d2870e8bf284e15d324"
+  },
+  "_phoneVerification_sendUnknown": {
+    "translation": "Non è stato possibile verificare l'esito dell'invio. Se hai ricevuto il codice, puoi inserirlo.",
+    "sourceHash": "fafd877e933a1b270d28ed6d8c7bfd60"
+  },
+  "_phoneVerification_sendNoResponse": {
+    "translation": "Non è stato possibile completare l'invio. Se hai ricevuto il codice su WhatsApp, puoi inserirlo.",
+    "sourceHash": "dbf537e23a9964ab4afe07e302b38d10"
+  },
+  "_phoneVerification_rateLimited": {
+    "translation": "Sono stati effettuati troppi tentativi. {{time}} Prova di nuovo.",
+    "sourceHash": "479c3338e735738fd72d52e5cbddc3f2"
+  },
+  "_phoneVerification_invalidPhone": {
+    "translation": "Questo numero non è valido.",
+    "sourceHash": "fa8958201e61cda0cf45a5d1b257ae3f"
+  },
+  "_phoneVerification_alreadyVerified": {
+    "translation": "Questo numero è già associato al tuo account.",
+    "sourceHash": "ace569a1bb70c767be4dee4547b5f9e4"
+  },
+  "_phoneVerification_invalidCode": {
+    "translation": "Il codice è errato.",
+    "sourceHash": "1c68ce6bbd37d99e16d5874e2e605621"
+  },
+  "_phoneVerification_deliveryFailed": {
+    "translation": "Il messaggio di verifica non è stato recapitato. Richiedi nuovamente il codice.",
+    "sourceHash": "8de858593b28704965353a7394101caa"
+  },
+  "_phoneVerification_noPending": {
+    "translation": "Non è stata trovata alcuna verifica attiva. Richiedi un nuovo codice.",
+    "sourceHash": "bf2439f662b9ff09e7655f75bc9649e4"
+  },
+  "_phoneVerification_phoneChanged": {
+    "translation": "Il tuo numero di telefono è cambiato. Richiedi un nuovo codice.",
+    "sourceHash": "2d0a0e08a5d2828b1f441a8d9314b35e"
+  },
+  "_phoneVerification_verifyNoResponse": {
+    "translation": "Impossibile ottenere il risultato della verifica. Riprova.",
+    "sourceHash": "be0adac16da7a068a133c2ceccd4249b"
+  },
+  "_phoneVerification_genericError": {
+    "translation": "Si è verificato un errore. Riprova.",
+    "sourceHash": "0e9231647b1304560f9888d4bd297ed0"
+  },
+  "_phoneVerification_loadFailed": {
+    "translation": "Non è stato possibile caricare i dati del telefono.",
+    "sourceHash": "27dc8be3a3d9d01d09da106e17d29fb8"
+  },
+  "_phoneVerification_linked": {
+    "translation": "Numero associato: {{maskedNumber}}",
+    "sourceHash": "2c05924e36b0b903a31502659625f72e"
+  },
   "_homeScreen_loadingMoreContent": {
     "translation": "Caricamento di altri contenuti...",
     "sourceHash": "5cb7ac73d47e636bba28daecbf63746e"

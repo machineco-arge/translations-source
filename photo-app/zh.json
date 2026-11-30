@@ -723,6 +723,146 @@
     "translation": "再问一次",
     "sourceHash": "1aa5ee8ec8d0977e45f077c44156958d"
   },
+  "_filmScreen_shareConnectContacts": {
+    "translation": "连接向导",
+    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+  },
+  "_phoneVerification_title": {
+    "translation": "连接向导",
+    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+  },
+  "_phoneVerification_intro": {
+    "translation": "该号码仅用于与通讯录中的联系人进行匹配，无需注册。验证码将通过WhatsApp发送至该号码。",
+    "sourceHash": "dc412d9438383cce53a3329d16b3d461"
+  },
+  "_phoneVerification_countryLabel": {
+    "translation": "国家",
+    "sourceHash": "015b1faad1256a1b1a4bc290a1bbbaf7"
+  },
+  "_phoneVerification_countryPlaceholder": {
+    "translation": "选择国家",
+    "sourceHash": "85a7cedcac9db755bfdfeae89b6d1ba7"
+  },
+  "_phoneVerification_searchPlaceholder": {
+    "translation": "按国家搜索",
+    "sourceHash": "a164645cbfb2cac1ae31fe252a53355d"
+  },
+  "_phoneVerification_noResults": {
+    "translation": "未找到国家。",
+    "sourceHash": "f74a155a5baf9f39d3a113df6ac7a579"
+  },
+  "_phoneVerification_numberLabel": {
+    "translation": "电话号码",
+    "sourceHash": "6045fc8b75ed5007f40d6251c19b7cda"
+  },
+  "_phoneVerification_selectCountryHint": {
+    "translation": "请先选择您的国家。",
+    "sourceHash": "81bb8df2f6ddfeb42c1d343c0b7a23a2"
+  },
+  "_phoneVerification_invalidNumber": {
+    "translation": "请输入您所选国家代码下的有效号码。",
+    "sourceHash": "8f6b4c2f6b2f669c0db0a3a7e3fb29df"
+  },
+  "_phoneVerification_sendCode": {
+    "translation": "发送验证码",
+    "sourceHash": "4e7e7cbd4bba4db374fa0369a975784e"
+  },
+  "_phoneVerification_codeSentTo": {
+    "translation": "请输入通过WhatsApp发送到 {{maskedNumber}} 号码的6位验证码。",
+    "sourceHash": "7e12527d79c2ac446a006b79944720ce"
+  },
+  "_phoneVerification_codeEntryHint": {
+    "translation": "请输入WhatsApp发来的6位数验证码。",
+    "sourceHash": "f0ca19eedbb9a6678920ae978e42c6f9"
+  },
+  "_phoneVerification_codeLabel": {
+    "translation": "验证码",
+    "sourceHash": "0988a8d21efdb429a87019017d13cc3f"
+  },
+  "_phoneVerification_expiresIn": {
+    "translation": "代码有效期： {{time}}",
+    "sourceHash": "1cf62b46abb99d2ae773811780aded88"
+  },
+  "_phoneVerification_expired": {
+    "translation": "该代码已过期。请申请新代码。",
+    "sourceHash": "bea98da7ebb0ebb2e4aa4645bd7bc8b0"
+  },
+  "_phoneVerification_verify": {
+    "translation": "验证",
+    "sourceHash": "dd8c40e4ce974135121c4ecd05830536"
+  },
+  "_phoneVerification_resend": {
+    "translation": "重新发送",
+    "sourceHash": "01ce2ca815379a8a837af246dc5c1306"
+  },
+  "_phoneVerification_resendIn": {
+    "translation": "重新发送 ( {{time}} )",
+    "sourceHash": "8b0f99644d55d18e72358c905ac15054"
+  },
+  "_phoneVerification_retry": {
+    "translation": "请重试",
+    "sourceHash": "cb7b79b4fdb58177faacf86d6df60eb7"
+  },
+  "_phoneVerification_changeNumber": {
+    "translation": "更改号码",
+    "sourceHash": "87307e441832c37185cd8de8a93f6536"
+  },
+  "_phoneVerification_sendFailed": {
+    "translation": "无法发送验证码。你可以再试一次。",
+    "sourceHash": "a8d2c02733dd2d2870e8bf284e15d324"
+  },
+  "_phoneVerification_sendUnknown": {
+    "translation": "无法验证发送结果。如果收到了验证码，请输入。",
+    "sourceHash": "fafd877e933a1b270d28ed6d8c7bfd60"
+  },
+  "_phoneVerification_sendNoResponse": {
+    "translation": "未能获取发送结果。如果收到了WhatsApp验证码，你可以输入。",
+    "sourceHash": "dbf537e23a9964ab4afe07e302b38d10"
+  },
+  "_phoneVerification_rateLimited": {
+    "translation": "已经尝试了很多次。 {{time}} 请稍后再试。",
+    "sourceHash": "479c3338e735738fd72d52e5cbddc3f2"
+  },
+  "_phoneVerification_invalidPhone": {
+    "translation": "该号码无效。",
+    "sourceHash": "fa8958201e61cda0cf45a5d1b257ae3f"
+  },
+  "_phoneVerification_alreadyVerified": {
+    "translation": "该号码已与您的账户绑定。",
+    "sourceHash": "ace569a1bb70c767be4dee4547b5f9e4"
+  },
+  "_phoneVerification_invalidCode": {
+    "translation": "代码有误。",
+    "sourceHash": "1c68ce6bbd37d99e16d5874e2e605621"
+  },
+  "_phoneVerification_deliveryFailed": {
+    "translation": "验证消息无法送达。请重新请求验证码。",
+    "sourceHash": "8de858593b28704965353a7394101caa"
+  },
+  "_phoneVerification_noPending": {
+    "translation": "未找到有效的验证码。请重新请求验证码。",
+    "sourceHash": "bf2439f662b9ff09e7655f75bc9649e4"
+  },
+  "_phoneVerification_phoneChanged": {
+    "translation": "您的手机号码已变更。请申请新验证码。",
+    "sourceHash": "2d0a0e08a5d2828b1f441a8d9314b35e"
+  },
+  "_phoneVerification_verifyNoResponse": {
+    "translation": "无法获取验证结果。请重试。",
+    "sourceHash": "be0adac16da7a068a133c2ceccd4249b"
+  },
+  "_phoneVerification_genericError": {
+    "translation": "发生了一个错误。请重试。",
+    "sourceHash": "0e9231647b1304560f9888d4bd297ed0"
+  },
+  "_phoneVerification_loadFailed": {
+    "translation": "无法加载您的手机信息。",
+    "sourceHash": "27dc8be3a3d9d01d09da106e17d29fb8"
+  },
+  "_phoneVerification_linked": {
+    "translation": "关联号码： {{maskedNumber}}",
+    "sourceHash": "2c05924e36b0b903a31502659625f72e"
+  },
   "_homeScreen_loadingMoreContent": {
     "translation": "加载更多内容...",
     "sourceHash": "5cb7ac73d47e636bba28daecbf63746e"
