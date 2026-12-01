@@ -915,10 +915,6 @@
     "translation": "가이드에서 {{count}} FilmCam36 사용자가 발견되었습니다.",
     "sourceHash": "61584f280c78c2c38a221d2f0477fa7d"
   },
-  "_contactsAccess_ambiguous": {
-    "translation": "{{count}} 번호에는 국가 코드가 없습니다. 이 번호들은 당분간 매칭 대상에서 제외되었습니다.",
-    "sourceHash": "9b7c4817227832742f80f69d451e7022"
-  },
   "_contactsAccess_partial": {
     "translation": "{{count}} 번호를 일치시킬 수 없습니다. 다시 시도해 보세요.",
     "sourceHash": "d6faac9bf3a8a9e57a057fefe9f455e1"
@@ -930,6 +926,34 @@
   "_contactsAccess_failed": {
     "translation": "오류가 발생했습니다. 다시 시도해 주세요.",
     "sourceHash": "0e9231647b1304560f9888d4bd297ed0"
+  },
+  "_contactsAccess_ambiguous": {
+    "translation": "{{count}} 번호에 국가 코드가 없습니다. 국가를 선택하면 이 번호들도 매칭됩니다.",
+    "sourceHash": "24276d10da93829476881bfe1de1a0a7"
+  },
+  "_contactsAccess_chooseCountry": {
+    "translation": "국가 코드를 선택하세요",
+    "sourceHash": "617b793363263c15f25b509583dccaac"
+  },
+  "_contactsAccess_changeCountry": {
+    "translation": "국가 변경",
+    "sourceHash": "b61d53d24b11a1ecec1aedaf812321b6"
+  },
+  "_contactsAccess_countryConfirm": {
+    "translation": "국가 코드 없이 등록된 번호는 {{country}} 번호로 인정되어 매칭됩니다. 해당 국가에서 유효하지 않은 번호는 포함되지 않습니다.",
+    "sourceHash": "d8b34e2dcf403be2714466af7c15da18"
+  },
+  "_contactsAccess_confirm": {
+    "translation": "확인",
+    "sourceHash": "42c059efc9ffeeb9426fe1a78f1d84d8"
+  },
+  "_contactsAccess_cancel": {
+    "translation": "포기하다",
+    "sourceHash": "bf814f7c632e88e19215ef4a5cdce4db"
+  },
+  "_contactsAccess_countryApplied": {
+    "translation": "국가 코드가 없는 번호는 {{country}} 번호로 매칭되었습니다.",
+    "sourceHash": "f432b95d66de96c1576e3ea968cb12ae"
   },
   "_homeScreen_loadingMoreContent": {
     "translation": "콘텐츠 더 보기...",

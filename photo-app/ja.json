@@ -915,10 +915,6 @@
     "translation": "ガイドには、 {{count}} の FilmCam36 ユーザーが登録されています。",
     "sourceHash": "61584f280c78c2c38a221d2f0477fa7d"
   },
-  "_contactsAccess_ambiguous": {
-    "translation": "{{count}} の番号には国コードが含まれていません。これらの番号は、現時点では照合の対象外となっています。",
-    "sourceHash": "9b7c4817227832742f80f69d451e7022"
-  },
   "_contactsAccess_partial": {
     "translation": "{{count}} 番号が一致しませんでした。もう一度お試しください。",
     "sourceHash": "d6faac9bf3a8a9e57a057fefe9f455e1"
@@ -930,6 +926,34 @@
   "_contactsAccess_failed": {
     "translation": "エラーが発生しました。もう一度お試しください。",
     "sourceHash": "0e9231647b1304560f9888d4bd297ed0"
+  },
+  "_contactsAccess_ambiguous": {
+    "translation": "{{count}} の番号には国コードが含まれていません。国を選択すると、これらの番号も紐付けられます。",
+    "sourceHash": "24276d10da93829476881bfe1de1a0a7"
+  },
+  "_contactsAccess_chooseCountry": {
+    "translation": "国コードを選択してください",
+    "sourceHash": "617b793363263c15f25b509583dccaac"
+  },
+  "_contactsAccess_changeCountry": {
+    "translation": "国を変更する",
+    "sourceHash": "b61d53d24b11a1ecec1aedaf812321b6"
+  },
+  "_contactsAccess_countryConfirm": {
+    "translation": "国コードなしで登録された番号は、 {{country}} という番号として受け入れられ、照合されます。当該国で有効でない番号は対象外となります。",
+    "sourceHash": "d8b34e2dcf403be2714466af7c15da18"
+  },
+  "_contactsAccess_confirm": {
+    "translation": "確認する",
+    "sourceHash": "42c059efc9ffeeb9426fe1a78f1d84d8"
+  },
+  "_contactsAccess_cancel": {
+    "translation": "やめる",
+    "sourceHash": "bf814f7c632e88e19215ef4a5cdce4db"
+  },
+  "_contactsAccess_countryApplied": {
+    "translation": "国コードのない番号は、 {{country}} という番号として照合されました。",
+    "sourceHash": "f432b95d66de96c1576e3ea968cb12ae"
   },
   "_homeScreen_loadingMoreContent": {
     "translation": "より多くのコンテンツを読み込む...",

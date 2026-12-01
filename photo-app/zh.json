@@ -915,10 +915,6 @@
     "translation": "在您的联系人列表中找到了 FilmCam36 用户 {{count}} 。",
     "sourceHash": "61584f280c78c2c38a221d2f0477fa7d"
   },
-  "_contactsAccess_ambiguous": {
-    "translation": "{{count}} 这些号码中没有国家代码；目前这些号码尚未被纳入匹配范围。",
-    "sourceHash": "9b7c4817227832742f80f69d451e7022"
-  },
   "_contactsAccess_partial": {
     "translation": "{{count}} 无法匹配该号码。你可以重试。",
     "sourceHash": "d6faac9bf3a8a9e57a057fefe9f455e1"
@@ -930,6 +926,34 @@
   "_contactsAccess_failed": {
     "translation": "发生了一个错误。请重试。",
     "sourceHash": "0e9231647b1304560f9888d4bd297ed0"
+  },
+  "_contactsAccess_ambiguous": {
+    "translation": "{{count}} 该号码中没有国家代码。如果您选择国家，这些号码也会被匹配。",
+    "sourceHash": "24276d10da93829476881bfe1de1a0a7"
+  },
+  "_contactsAccess_chooseCountry": {
+    "translation": "选择国家代码",
+    "sourceHash": "617b793363263c15f25b509583dccaac"
+  },
+  "_contactsAccess_changeCountry": {
+    "translation": "更改国家/地区",
+    "sourceHash": "b61d53d24b11a1ecec1aedaf812321b6"
+  },
+  "_contactsAccess_countryConfirm": {
+    "translation": "未包含国家代码的号码 {{country}} 将被接受并进行匹配。该国无效的号码将不被纳入其中。",
+    "sourceHash": "d8b34e2dcf403be2714466af7c15da18"
+  },
+  "_contactsAccess_confirm": {
+    "translation": "确认",
+    "sourceHash": "42c059efc9ffeeb9426fe1a78f1d84d8"
+  },
+  "_contactsAccess_cancel": {
+    "translation": "放弃",
+    "sourceHash": "bf814f7c632e88e19215ef4a5cdce4db"
+  },
+  "_contactsAccess_countryApplied": {
+    "translation": "没有国家代码的号码已被匹配为 {{country}} 号码。",
+    "sourceHash": "f432b95d66de96c1576e3ea968cb12ae"
   },
   "_homeScreen_loadingMoreContent": {
     "translation": "加载更多内容...",

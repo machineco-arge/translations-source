@@ -915,10 +915,6 @@
     "translation": "L'annuaire contient un utilisateur FilmCam36 nommé {{count}} .",
     "sourceHash": "61584f280c78c2c38a221d2f0477fa7d"
   },
-  "_contactsAccess_ambiguous": {
-    "translation": "{{count}} : ces numéros ne comportent pas de code pays ; ils n'ont pour l'instant pas été pris en compte dans le recoupement.",
-    "sourceHash": "9b7c4817227832742f80f69d451e7022"
-  },
   "_contactsAccess_partial": {
     "translation": "{{count}} Le numéro n'a pas pu être associé. Vous pouvez réessayer.",
     "sourceHash": "d6faac9bf3a8a9e57a057fefe9f455e1"
@@ -930,6 +926,34 @@
   "_contactsAccess_failed": {
     "translation": "Une erreur s'est produite. Veuillez réessayer.",
     "sourceHash": "0e9231647b1304560f9888d4bd297ed0"
+  },
+  "_contactsAccess_ambiguous": {
+    "translation": "{{count}} : il n'y a pas de code pays pour ce numéro. Si vous sélectionnez un pays, ces numéros seront également associés.",
+    "sourceHash": "24276d10da93829476881bfe1de1a0a7"
+  },
+  "_contactsAccess_chooseCountry": {
+    "translation": "Sélectionnez le code pays",
+    "sourceHash": "617b793363263c15f25b509583dccaac"
+  },
+  "_contactsAccess_changeCountry": {
+    "translation": "Changer de pays",
+    "sourceHash": "b61d53d24b11a1ecec1aedaf812321b6"
+  },
+  "_contactsAccess_countryConfirm": {
+    "translation": "Les numéros enregistrés sans indicatif de pays {{country}} seront acceptés et mis en correspondance. Les numéros non valides dans ce pays ne seront pas pris en compte.",
+    "sourceHash": "d8b34e2dcf403be2714466af7c15da18"
+  },
+  "_contactsAccess_confirm": {
+    "translation": "Confirmer",
+    "sourceHash": "42c059efc9ffeeb9426fe1a78f1d84d8"
+  },
+  "_contactsAccess_cancel": {
+    "translation": "Abandonner",
+    "sourceHash": "bf814f7c632e88e19215ef4a5cdce4db"
+  },
+  "_contactsAccess_countryApplied": {
+    "translation": "Les numéros sans indicatif de pays ont été associés au numéro {{country}} .",
+    "sourceHash": "f432b95d66de96c1576e3ea968cb12ae"
   },
   "_homeScreen_loadingMoreContent": {
     "translation": "Chargement Plus de contenu...",

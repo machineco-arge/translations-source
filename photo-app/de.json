@@ -915,10 +915,6 @@
     "translation": "In Ihrem Verzeichnis wurde der FilmCam36-Benutzer „ {{count}} “ gefunden.",
     "sourceHash": "61584f280c78c2c38a221d2f0477fa7d"
   },
-  "_contactsAccess_ambiguous": {
-    "translation": "{{count}} – Bei diesen Nummern fehlt die Ländervorwahl; diese Nummern wurden vorerst nicht in die Zuordnung einbezogen.",
-    "sourceHash": "9b7c4817227832742f80f69d451e7022"
-  },
   "_contactsAccess_partial": {
     "translation": "{{count}} Die Nummer konnte nicht zugeordnet werden. Du kannst es erneut versuchen.",
     "sourceHash": "d6faac9bf3a8a9e57a057fefe9f455e1"
@@ -930,6 +926,34 @@
   "_contactsAccess_failed": {
     "translation": "Es ist ein Fehler aufgetreten. Bitte versuche es erneut.",
     "sourceHash": "0e9231647b1304560f9888d4bd297ed0"
+  },
+  "_contactsAccess_ambiguous": {
+    "translation": "{{count}} In diesen Nummern fehlt die Ländervorwahl. Wenn du dein Land auswählst, werden diese Nummern ebenfalls zugeordnet.",
+    "sourceHash": "24276d10da93829476881bfe1de1a0a7"
+  },
+  "_contactsAccess_chooseCountry": {
+    "translation": "Wähle den Ländercode aus",
+    "sourceHash": "617b793363263c15f25b509583dccaac"
+  },
+  "_contactsAccess_changeCountry": {
+    "translation": "Land ändern",
+    "sourceHash": "b61d53d24b11a1ecec1aedaf812321b6"
+  },
+  "_contactsAccess_countryConfirm": {
+    "translation": "Nummern, die ohne Ländercode gespeichert wurden, werden unter der Nummer {{country}} akzeptiert und zugeordnet. Nummern, die in diesem Land nicht gültig sind, werden nicht berücksichtigt.",
+    "sourceHash": "d8b34e2dcf403be2714466af7c15da18"
+  },
+  "_contactsAccess_confirm": {
+    "translation": "Bestätigen",
+    "sourceHash": "42c059efc9ffeeb9426fe1a78f1d84d8"
+  },
+  "_contactsAccess_cancel": {
+    "translation": "Abbrechen",
+    "sourceHash": "bf814f7c632e88e19215ef4a5cdce4db"
+  },
+  "_contactsAccess_countryApplied": {
+    "translation": "Nummern ohne Ländercode wurden der Nummer {{country}} zugeordnet.",
+    "sourceHash": "f432b95d66de96c1576e3ea968cb12ae"
   },
   "_homeScreen_loadingMoreContent": {
     "translation": "Mehr Inhalt laden...",
