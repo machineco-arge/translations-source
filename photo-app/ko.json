@@ -927,18 +927,6 @@
     "translation": "오류가 발생했습니다. 다시 시도해 주세요.",
     "sourceHash": "0e9231647b1304560f9888d4bd297ed0"
   },
-  "_contactsAccess_ambiguous": {
-    "translation": "{{count}} 번호에 국가 코드가 없습니다. 국가를 선택하면 이 번호들도 매칭됩니다.",
-    "sourceHash": "24276d10da93829476881bfe1de1a0a7"
-  },
-  "_contactsAccess_chooseCountry": {
-    "translation": "국가 코드를 선택하세요",
-    "sourceHash": "617b793363263c15f25b509583dccaac"
-  },
-  "_contactsAccess_changeCountry": {
-    "translation": "국가 변경",
-    "sourceHash": "b61d53d24b11a1ecec1aedaf812321b6"
-  },
   "_contactsAccess_countryConfirm": {
     "translation": "국가 코드 없이 등록된 번호는 {{country}} 번호로 인정되어 매칭됩니다. 해당 국가에서 유효하지 않은 번호는 포함되지 않습니다.",
     "sourceHash": "d8b34e2dcf403be2714466af7c15da18"
@@ -954,6 +942,42 @@
   "_contactsAccess_countryApplied": {
     "translation": "국가 코드가 없는 번호는 {{country}} 번호로 매칭되었습니다.",
     "sourceHash": "f432b95d66de96c1576e3ea968cb12ae"
+  },
+  "_contactsAccess_ambiguous": {
+    "translation": "{{count}} 번호에 국가 코드가 없습니다. 국가를 선택하면 이 번호들도 매칭됩니다.",
+    "sourceHash": "f97f177fbbcdb514c200068a5953bca3"
+  },
+  "_contactsAccess_chooseCountry": {
+    "translation": "국가 코드를 선택하세요",
+    "sourceHash": "a59836d5b0a76b44844575d10a574512"
+  },
+  "_contactsAccess_changeCountry": {
+    "translation": "국가 코드 편집",
+    "sourceHash": "cb631122d1a15e34c7caad6b1d9d304f"
+  },
+  "_contactsAccess_nationalIntro": {
+    "translation": "이 번호들은 국가 코드 없이 저장되었습니다. 각 번호의 국가를 선택하세요. 선택한 국가에서만 유효한 번호만 매칭됩니다.",
+    "sourceHash": "d673960b0c55480d9f441ed4118154df"
+  },
+  "_contactsAccess_chooseRowCountry": {
+    "translation": "국가 선택",
+    "sourceHash": "85a7cedcac9db755bfdfeae89b6d1ba7"
+  },
+  "_contactsAccess_applyToUnset": {
+    "translation": "선택되지 않은 항목에 국가 적용",
+    "sourceHash": "337cc42a58b81a4a8c2073316a6ff638"
+  },
+  "_contactsAccess_matchNational": {
+    "translation": "매칭",
+    "sourceHash": "0094b2c113e0fc517465cc905bb90275"
+  },
+  "_contactsAccess_invalidForCountry": {
+    "translation": "{{count}} 번호 {{country}} 에는 적용되지 않으며, 국가가 선택되지 않았습니다.",
+    "sourceHash": "d74aebe68aa9b84a9c8d5f41d4c27d65"
+  },
+  "_contactsAccess_nationalCompleted": {
+    "translation": "국가 코드가 없는 {{count}} 번호가, 귀하가 선택한 국가들과 매칭되었습니다.",
+    "sourceHash": "06e5b4c2954d5bb89bc5adb6d6919209"
   },
   "_homeScreen_loadingMoreContent": {
     "translation": "콘텐츠 더 보기...",

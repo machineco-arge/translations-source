@@ -927,18 +927,6 @@
     "translation": "エラーが発生しました。もう一度お試しください。",
     "sourceHash": "0e9231647b1304560f9888d4bd297ed0"
   },
-  "_contactsAccess_ambiguous": {
-    "translation": "{{count}} の番号には国コードが含まれていません。国を選択すると、これらの番号も紐付けられます。",
-    "sourceHash": "24276d10da93829476881bfe1de1a0a7"
-  },
-  "_contactsAccess_chooseCountry": {
-    "translation": "国コードを選択してください",
-    "sourceHash": "617b793363263c15f25b509583dccaac"
-  },
-  "_contactsAccess_changeCountry": {
-    "translation": "国を変更する",
-    "sourceHash": "b61d53d24b11a1ecec1aedaf812321b6"
-  },
   "_contactsAccess_countryConfirm": {
     "translation": "国コードなしで登録された番号は、 {{country}} という番号として受け入れられ、照合されます。当該国で有効でない番号は対象外となります。",
     "sourceHash": "d8b34e2dcf403be2714466af7c15da18"
@@ -954,6 +942,42 @@
   "_contactsAccess_countryApplied": {
     "translation": "国コードのない番号は、 {{country}} という番号として照合されました。",
     "sourceHash": "f432b95d66de96c1576e3ea968cb12ae"
+  },
+  "_contactsAccess_ambiguous": {
+    "translation": "{{count}} の番号には国コードがありません。国を選択すると、これらの番号も紐付けられます。",
+    "sourceHash": "f97f177fbbcdb514c200068a5953bca3"
+  },
+  "_contactsAccess_chooseCountry": {
+    "translation": "国コードを選択してください",
+    "sourceHash": "a59836d5b0a76b44844575d10a574512"
+  },
+  "_contactsAccess_changeCountry": {
+    "translation": "国コードを編集する",
+    "sourceHash": "cb631122d1a15e34c7caad6b1d9d304f"
+  },
+  "_contactsAccess_nationalIntro": {
+    "translation": "これらの番号は国コードなしで登録されています。各番号の国を選択してください。選択した国で有効な番号のみが照合されます。",
+    "sourceHash": "d673960b0c55480d9f441ed4118154df"
+  },
+  "_contactsAccess_chooseRowCountry": {
+    "translation": "国を選択",
+    "sourceHash": "85a7cedcac9db755bfdfeae89b6d1ba7"
+  },
+  "_contactsAccess_applyToUnset": {
+    "translation": "「選択されていない項目」に国を適用する",
+    "sourceHash": "337cc42a58b81a4a8c2073316a6ff638"
+  },
+  "_contactsAccess_matchNational": {
+    "translation": "マッチング",
+    "sourceHash": "0094b2c113e0fc517465cc905bb90275"
+  },
+  "_contactsAccess_invalidForCountry": {
+    "translation": "{{count}} 番号 {{country}} には適用されません。国が選択されていません。",
+    "sourceHash": "d74aebe68aa9b84a9c8d5f41d4c27d65"
+  },
+  "_contactsAccess_nationalCompleted": {
+    "translation": "国コードのない {{count}} という番号は、選択した国と照合されました。",
+    "sourceHash": "06e5b4c2954d5bb89bc5adb6d6919209"
   },
   "_homeScreen_loadingMoreContent": {
     "translation": "より多くのコンテンツを読み込む...",
