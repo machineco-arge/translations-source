@@ -863,6 +863,74 @@
     "translation": "연동 번호: {{maskedNumber}}",
     "sourceHash": "2c05924e36b0b903a31502659625f72e"
   },
+  "_contactsAccess_disclosure": {
+    "translation": "연락처에 저장된 전화번호는 FilmCam36 사용자를 찾기 위한 목적으로만 서버로 전송되며, 저장되지는 않습니다. 이름 및 기타 정보는 기기를 벗어나지 않습니다.",
+    "sourceHash": "1ee87753c40180288ad33a46d8baf82d"
+  },
+  "_contactsAccess_allow": {
+    "translation": "가이드에 대한 액세스 권한 부여",
+    "sourceHash": "0afcbc3e61adfefe8c0a4924f019876f"
+  },
+  "_contactsAccess_match": {
+    "translation": "가이드 매칭",
+    "sourceHash": "f0a29b2db1db45cdd54e07b6216719a3"
+  },
+  "_contactsAccess_update": {
+    "translation": "가이드 업데이트",
+    "sourceHash": "4bbcd1f01008f76b0d8669e1e7bd9aa4"
+  },
+  "_contactsAccess_pick": {
+    "translation": "사람 선택하기",
+    "sourceHash": "5e2cf41f824d5a7c5a9d32c33fd90a8e"
+  },
+  "_contactsAccess_pickOne": {
+    "translation": "사람 추가하기",
+    "sourceHash": "a7836942dbbc154d5527231f830a8413"
+  },
+  "_contactsAccess_editShared": {
+    "translation": "공유된 사람 수정하기",
+    "sourceHash": "0fefa75be172a88b1bd600d06944a8f9"
+  },
+  "_contactsAccess_openSettings": {
+    "translation": "설정 열기",
+    "sourceHash": "d68b9a8556ed341cea00ebe2ad148122"
+  },
+  "_contactsAccess_retry": {
+    "translation": "나머지는 다시 시도해 보세요",
+    "sourceHash": "51849d3302f2e6b2f01cf36e17a61cc8"
+  },
+  "_contactsAccess_deniedHint": {
+    "translation": "연락처 액세스가 비활성화되어 있습니다. 설정에서 활성화하거나 연락처를 하나씩 선택할 수 있습니다.",
+    "sourceHash": "7049cc0fcecaaa35dc16a2a4c036ac76"
+  },
+  "_contactsAccess_restrictedHint": {
+    "translation": "이 기기에서는 주소록에 대한 접근이 제한되어 있습니다. 연락처를 하나씩 선택할 수 있습니다.",
+    "sourceHash": "5deb13b0597b000f6e944f47fa3e3508"
+  },
+  "_contactsAccess_limitedHint": {
+    "translation": "공유한 사람만 사용할 수 있습니다.",
+    "sourceHash": "c7152c1604f42bb20797c5b2b4f90f6d"
+  },
+  "_contactsAccess_found": {
+    "translation": "가이드에서 {{count}} FilmCam36 사용자가 발견되었습니다.",
+    "sourceHash": "61584f280c78c2c38a221d2f0477fa7d"
+  },
+  "_contactsAccess_ambiguous": {
+    "translation": "{{count}} 번호에는 국가 코드가 없습니다. 이 번호들은 당분간 매칭 대상에서 제외되었습니다.",
+    "sourceHash": "9b7c4817227832742f80f69d451e7022"
+  },
+  "_contactsAccess_partial": {
+    "translation": "{{count}} 번호를 일치시킬 수 없습니다. 다시 시도해 보세요.",
+    "sourceHash": "d6faac9bf3a8a9e57a057fefe9f455e1"
+  },
+  "_contactsAccess_phoneRequired": {
+    "translation": "전화번호가 변경되었습니다. 번호를 다시 확인해야 합니다.",
+    "sourceHash": "b933573ccacd2c8b3689493dc2d69158"
+  },
+  "_contactsAccess_failed": {
+    "translation": "오류가 발생했습니다. 다시 시도해 주세요.",
+    "sourceHash": "0e9231647b1304560f9888d4bd297ed0"
+  },
   "_homeScreen_loadingMoreContent": {
     "translation": "콘텐츠 더 보기...",
     "sourceHash": "5cb7ac73d47e636bba28daecbf63746e"

@@ -863,6 +863,74 @@
     "translation": "Numero associato: {{maskedNumber}}",
     "sourceHash": "2c05924e36b0b903a31502659625f72e"
   },
+  "_contactsAccess_disclosure": {
+    "translation": "I numeri di telefono presenti nella rubrica vengono inviati al server esclusivamente per individuare gli utenti che utilizzano FilmCam36 e non vengono memorizzati. I nomi e le altre informazioni non vengono trasmessi dal tuo dispositivo.",
+    "sourceHash": "1ee87753c40180288ad33a46d8baf82d"
+  },
+  "_contactsAccess_allow": {
+    "translation": "Concedi l'accesso alla guida",
+    "sourceHash": "0afcbc3e61adfefe8c0a4924f019876f"
+  },
+  "_contactsAccess_match": {
+    "translation": "Abbina la guida",
+    "sourceHash": "f0a29b2db1db45cdd54e07b6216719a3"
+  },
+  "_contactsAccess_update": {
+    "translation": "Aggiorna la guida",
+    "sourceHash": "4bbcd1f01008f76b0d8669e1e7bd9aa4"
+  },
+  "_contactsAccess_pick": {
+    "translation": "Seleziona le persone",
+    "sourceHash": "5e2cf41f824d5a7c5a9d32c33fd90a8e"
+  },
+  "_contactsAccess_pickOne": {
+    "translation": "Aggiungi persona",
+    "sourceHash": "a7836942dbbc154d5527231f830a8413"
+  },
+  "_contactsAccess_editShared": {
+    "translation": "Modifica le persone condivise",
+    "sourceHash": "0fefa75be172a88b1bd600d06944a8f9"
+  },
+  "_contactsAccess_openSettings": {
+    "translation": "Apri le impostazioni",
+    "sourceHash": "d68b9a8556ed341cea00ebe2ad148122"
+  },
+  "_contactsAccess_retry": {
+    "translation": "Riprova con quelli rimanenti",
+    "sourceHash": "51849d3302f2e6b2f01cf36e17a61cc8"
+  },
+  "_contactsAccess_deniedHint": {
+    "translation": "L'accesso alla rubrica è disattivato. Puoi attivarlo dalle impostazioni oppure selezionare i contatti uno per uno.",
+    "sourceHash": "7049cc0fcecaaa35dc16a2a4c036ac76"
+  },
+  "_contactsAccess_restrictedHint": {
+    "translation": "L'accesso alla rubrica su questo dispositivo è limitato. Puoi selezionare i contatti uno per uno.",
+    "sourceHash": "5deb13b0597b000f6e944f47fa3e3508"
+  },
+  "_contactsAccess_limitedHint": {
+    "translation": "Vengono utilizzati solo i contatti che hai condiviso.",
+    "sourceHash": "c7152c1604f42bb20797c5b2b4f90f6d"
+  },
+  "_contactsAccess_found": {
+    "translation": "Nella tua rubrica è stato trovato l'utente FilmCam36.",
+    "sourceHash": "61584f280c78c2c38a221d2f0477fa7d"
+  },
+  "_contactsAccess_ambiguous": {
+    "translation": "{{count}} : questi numeri non contengono il codice paese; per il momento non sono stati inclusi nell'abbinamento.",
+    "sourceHash": "9b7c4817227832742f80f69d451e7022"
+  },
+  "_contactsAccess_partial": {
+    "translation": "{{count}} Il numero non è stato riconosciuto. Puoi riprovare.",
+    "sourceHash": "d6faac9bf3a8a9e57a057fefe9f455e1"
+  },
+  "_contactsAccess_phoneRequired": {
+    "translation": "Il tuo numero di telefono è cambiato. Devi confermare nuovamente il tuo numero.",
+    "sourceHash": "b933573ccacd2c8b3689493dc2d69158"
+  },
+  "_contactsAccess_failed": {
+    "translation": "Si è verificato un errore. Riprova.",
+    "sourceHash": "0e9231647b1304560f9888d4bd297ed0"
+  },
   "_homeScreen_loadingMoreContent": {
     "translation": "Caricamento di altri contenuti...",
     "sourceHash": "5cb7ac73d47e636bba28daecbf63746e"

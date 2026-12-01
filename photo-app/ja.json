@@ -863,6 +863,74 @@
     "translation": "関連番号： {{maskedNumber}}",
     "sourceHash": "2c05924e36b0b903a31502659625f72e"
   },
+  "_contactsAccess_disclosure": {
+    "translation": "アドレス帳に登録されている電話番号は、FilmCam36を利用しているユーザーを特定するためにのみサーバーに送信され、保存されることはありません。名前やその他の情報は、お使いの端末から外部に流出することはありません。",
+    "sourceHash": "1ee87753c40180288ad33a46d8baf82d"
+  },
+  "_contactsAccess_allow": {
+    "translation": "ガイドへのアクセス権を付与する",
+    "sourceHash": "0afcbc3e61adfefe8c0a4924f019876f"
+  },
+  "_contactsAccess_match": {
+    "translation": "ガイドを紐付ける",
+    "sourceHash": "f0a29b2db1db45cdd54e07b6216719a3"
+  },
+  "_contactsAccess_update": {
+    "translation": "ガイドを更新する",
+    "sourceHash": "4bbcd1f01008f76b0d8669e1e7bd9aa4"
+  },
+  "_contactsAccess_pick": {
+    "translation": "人物を選択",
+    "sourceHash": "5e2cf41f824d5a7c5a9d32c33fd90a8e"
+  },
+  "_contactsAccess_pickOne": {
+    "translation": "人を追加する",
+    "sourceHash": "a7836942dbbc154d5527231f830a8413"
+  },
+  "_contactsAccess_editShared": {
+    "translation": "共有対象者を編集する",
+    "sourceHash": "0fefa75be172a88b1bd600d06944a8f9"
+  },
+  "_contactsAccess_openSettings": {
+    "translation": "設定を開く",
+    "sourceHash": "d68b9a8556ed341cea00ebe2ad148122"
+  },
+  "_contactsAccess_retry": {
+    "translation": "残りのものをもう一度試してみてください",
+    "sourceHash": "51849d3302f2e6b2f01cf36e17a61cc8"
+  },
+  "_contactsAccess_deniedHint": {
+    "translation": "ガイドへのアクセスはオフになっています。設定からオンにするか、連絡先を1つずつ選択することができます。",
+    "sourceHash": "7049cc0fcecaaa35dc16a2a4c036ac76"
+  },
+  "_contactsAccess_restrictedHint": {
+    "translation": "この端末では、連絡先へのアクセスが制限されています。連絡先は1件ずつ選択できます。",
+    "sourceHash": "5deb13b0597b000f6e944f47fa3e3508"
+  },
+  "_contactsAccess_limitedHint": {
+    "translation": "共有した相手のみが利用できます。",
+    "sourceHash": "c7152c1604f42bb20797c5b2b4f90f6d"
+  },
+  "_contactsAccess_found": {
+    "translation": "ガイドには、 {{count}} の FilmCam36 ユーザーが登録されています。",
+    "sourceHash": "61584f280c78c2c38a221d2f0477fa7d"
+  },
+  "_contactsAccess_ambiguous": {
+    "translation": "{{count}} の番号には国コードが含まれていません。これらの番号は、現時点では照合の対象外となっています。",
+    "sourceHash": "9b7c4817227832742f80f69d451e7022"
+  },
+  "_contactsAccess_partial": {
+    "translation": "{{count}} 番号が一致しませんでした。もう一度お試しください。",
+    "sourceHash": "d6faac9bf3a8a9e57a057fefe9f455e1"
+  },
+  "_contactsAccess_phoneRequired": {
+    "translation": "電話番号が変更されました。電話番号を再確認する必要があります。",
+    "sourceHash": "b933573ccacd2c8b3689493dc2d69158"
+  },
+  "_contactsAccess_failed": {
+    "translation": "エラーが発生しました。もう一度お試しください。",
+    "sourceHash": "0e9231647b1304560f9888d4bd297ed0"
+  },
   "_homeScreen_loadingMoreContent": {
     "translation": "より多くのコンテンツを読み込む...",
     "sourceHash": "5cb7ac73d47e636bba28daecbf63746e"

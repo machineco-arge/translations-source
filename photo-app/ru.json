@@ -863,6 +863,74 @@
     "translation": "Ваш номер: {{maskedNumber}}",
     "sourceHash": "2c05924e36b0b903a31502659625f72e"
   },
+  "_contactsAccess_disclosure": {
+    "translation": "Номера телефонов из вашего адресной книги отправляются на сервер исключительно для поиска пользователей FilmCam36 и не сохраняются. Имена и прочая информация не покидают ваше устройство.",
+    "sourceHash": "1ee87753c40180288ad33a46d8baf82d"
+  },
+  "_contactsAccess_allow": {
+    "translation": "Предоставь доступ к руководству",
+    "sourceHash": "0afcbc3e61adfefe8c0a4924f019876f"
+  },
+  "_contactsAccess_match": {
+    "translation": "Сопоставить руководство",
+    "sourceHash": "f0a29b2db1db45cdd54e07b6216719a3"
+  },
+  "_contactsAccess_update": {
+    "translation": "Обновить справочник",
+    "sourceHash": "4bbcd1f01008f76b0d8669e1e7bd9aa4"
+  },
+  "_contactsAccess_pick": {
+    "translation": "Выбрать людей",
+    "sourceHash": "5e2cf41f824d5a7c5a9d32c33fd90a8e"
+  },
+  "_contactsAccess_pickOne": {
+    "translation": "Добавить человека",
+    "sourceHash": "a7836942dbbc154d5527231f830a8413"
+  },
+  "_contactsAccess_editShared": {
+    "translation": "Редактировать список поделившихся",
+    "sourceHash": "0fefa75be172a88b1bd600d06944a8f9"
+  },
+  "_contactsAccess_openSettings": {
+    "translation": "Открыть настройки",
+    "sourceHash": "d68b9a8556ed341cea00ebe2ad148122"
+  },
+  "_contactsAccess_retry": {
+    "translation": "Попробуй ещё раз",
+    "sourceHash": "51849d3302f2e6b2f01cf36e17a61cc8"
+  },
+  "_contactsAccess_deniedHint": {
+    "translation": "Доступ к списку контактов закрыт. Ты можешь включить его в настройках или выбирать контакты по одному.",
+    "sourceHash": "7049cc0fcecaaa35dc16a2a4c036ac76"
+  },
+  "_contactsAccess_restrictedHint": {
+    "translation": "Доступ к адресной книге на этом устройстве ограничен. Вы можете выбирать контакты по одному.",
+    "sourceHash": "5deb13b0597b000f6e944f47fa3e3508"
+  },
+  "_contactsAccess_limitedHint": {
+    "translation": "Используются только те, с кем вы поделились.",
+    "sourceHash": "c7152c1604f42bb20797c5b2b4f90f6d"
+  },
+  "_contactsAccess_found": {
+    "translation": "В справочнике найден пользователь FilmCam36 с именем {{count}} .",
+    "sourceHash": "61584f280c78c2c38a221d2f0477fa7d"
+  },
+  "_contactsAccess_ambiguous": {
+    "translation": "{{count}} В номерах отсутствует код страны; эти номера пока не включены в сопоставление.",
+    "sourceHash": "9b7c4817227832742f80f69d451e7022"
+  },
+  "_contactsAccess_partial": {
+    "translation": "{{count}} Номер не удалось сопоставить. Попробуй ещё раз.",
+    "sourceHash": "d6faac9bf3a8a9e57a057fefe9f455e1"
+  },
+  "_contactsAccess_phoneRequired": {
+    "translation": "Ваши телефонные данные изменились. Вам необходимо повторно подтвердить свой номер.",
+    "sourceHash": "b933573ccacd2c8b3689493dc2d69158"
+  },
+  "_contactsAccess_failed": {
+    "translation": "Произошла ошибка. Попробуйте ещё раз.",
+    "sourceHash": "0e9231647b1304560f9888d4bd297ed0"
+  },
   "_homeScreen_loadingMoreContent": {
     "translation": "Loading More Content...",
     "sourceHash": "5cb7ac73d47e636bba28daecbf63746e"

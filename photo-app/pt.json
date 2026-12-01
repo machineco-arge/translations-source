@@ -863,6 +863,74 @@
     "translation": "O seu número associado: {{maskedNumber}}",
     "sourceHash": "2c05924e36b0b903a31502659625f72e"
   },
+  "_contactsAccess_disclosure": {
+    "translation": "Os números de telefone da sua lista de contactos são enviados ao servidor apenas para localizar utilizadores do FilmCam36 e não são guardados. Os nomes e outras informações não saem do seu dispositivo.",
+    "sourceHash": "1ee87753c40180288ad33a46d8baf82d"
+  },
+  "_contactsAccess_allow": {
+    "translation": "Conceder acesso ao guia",
+    "sourceHash": "0afcbc3e61adfefe8c0a4924f019876f"
+  },
+  "_contactsAccess_match": {
+    "translation": "Emparelhar o guia",
+    "sourceHash": "f0a29b2db1db45cdd54e07b6216719a3"
+  },
+  "_contactsAccess_update": {
+    "translation": "Atualizar o guia",
+    "sourceHash": "4bbcd1f01008f76b0d8669e1e7bd9aa4"
+  },
+  "_contactsAccess_pick": {
+    "translation": "Selecionar pessoas",
+    "sourceHash": "5e2cf41f824d5a7c5a9d32c33fd90a8e"
+  },
+  "_contactsAccess_pickOne": {
+    "translation": "Adicionar pessoa",
+    "sourceHash": "a7836942dbbc154d5527231f830a8413"
+  },
+  "_contactsAccess_editShared": {
+    "translation": "Editar pessoas partilhadas",
+    "sourceHash": "0fefa75be172a88b1bd600d06944a8f9"
+  },
+  "_contactsAccess_openSettings": {
+    "translation": "Abrir as definições",
+    "sourceHash": "d68b9a8556ed341cea00ebe2ad148122"
+  },
+  "_contactsAccess_retry": {
+    "translation": "Tenta novamente com os restantes",
+    "sourceHash": "51849d3302f2e6b2f01cf36e17a61cc8"
+  },
+  "_contactsAccess_deniedHint": {
+    "translation": "O acesso à lista de contactos está desativado. Podes ativá-lo nas definições ou selecionar os contactos um a um.",
+    "sourceHash": "7049cc0fcecaaa35dc16a2a4c036ac76"
+  },
+  "_contactsAccess_restrictedHint": {
+    "translation": "O acesso à agenda está limitado neste dispositivo. Podes selecionar os contactos um a um.",
+    "sourceHash": "5deb13b0597b000f6e944f47fa3e3508"
+  },
+  "_contactsAccess_limitedHint": {
+    "translation": "Só são utilizadas as pessoas com quem partilhaste.",
+    "sourceHash": "c7152c1604f42bb20797c5b2b4f90f6d"
+  },
+  "_contactsAccess_found": {
+    "translation": "Foi encontrado o utilizador FilmCam36 na sua lista de contactos: {{count}} .",
+    "sourceHash": "61584f280c78c2c38a221d2f0477fa7d"
+  },
+  "_contactsAccess_ambiguous": {
+    "translation": "{{count}} não contêm código de país; estes números não foram, por enquanto, incluídos na correspondência.",
+    "sourceHash": "9b7c4817227832742f80f69d451e7022"
+  },
+  "_contactsAccess_partial": {
+    "translation": "{{count}} não foi possível associar o número. Pode tentar novamente.",
+    "sourceHash": "d6faac9bf3a8a9e57a057fefe9f455e1"
+  },
+  "_contactsAccess_phoneRequired": {
+    "translation": "A tua ligação telefónica mudou. Tens de voltar a confirmar o teu número.",
+    "sourceHash": "b933573ccacd2c8b3689493dc2d69158"
+  },
+  "_contactsAccess_failed": {
+    "translation": "Ocorreu um erro. Tenta novamente.",
+    "sourceHash": "0e9231647b1304560f9888d4bd297ed0"
+  },
   "_homeScreen_loadingMoreContent": {
     "translation": "Carregando mais conteúdo...",
     "sourceHash": "5cb7ac73d47e636bba28daecbf63746e"
