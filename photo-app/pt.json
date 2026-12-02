@@ -979,6 +979,198 @@
     "translation": "O número {{count}} , sem código de país, foi associado aos países que selecionaste.",
     "sourceHash": "06e5b4c2954d5bb89bc5adb6d6919209"
   },
+  "_friends_title": {
+    "translation": "Amigos",
+    "sourceHash": "6d4b0bb33e53ef8170d3dae586b4e2d6"
+  },
+  "_friends_friendsTab": {
+    "translation": "Amigos",
+    "sourceHash": "6d4b0bb33e53ef8170d3dae586b4e2d6"
+  },
+  "_friends_requestsTab": {
+    "translation": "Pedidos",
+    "sourceHash": "5252b252dae3e23b99665ea10b03e062"
+  },
+  "_friends_friendsSection": {
+    "translation": "Os amigos",
+    "sourceHash": "833a33d0c3aa152484f77249307c2dd3"
+  },
+  "_friends_friendsEmpty": {
+    "translation": "Ainda não tens amigos.",
+    "sourceHash": "f8b1e82366d7c4aec434115ca80bef1a"
+  },
+  "_friends_contactsSection": {
+    "translation": "Os utilizadores da sua lista de contactos",
+    "sourceHash": "ffd5fb396f7f95deaa416841c1f39c64"
+  },
+  "_friends_contactsEmpty": {
+    "translation": "Não foi encontrada nenhuma pessoa que possas adicionar como amigo na tua lista de contactos.",
+    "sourceHash": "4a5fac15771f9075918b5d107aa0dcba"
+  },
+  "_friends_contactsHint": {
+    "translation": "Encontra os teus amigos que utilizam o FilmCam36, ligando o teu guia.",
+    "sourceHash": "86bfcc10dd173afa2d4867344f68670d"
+  },
+  "_friends_incomingSection": {
+    "translation": "Pedidos recebidos",
+    "sourceHash": "bd9eeafa4891fff3b81dfa77b30855c3"
+  },
+  "_friends_incomingEmpty": {
+    "translation": "Não há pedidos recebidos.",
+    "sourceHash": "f3d08723550a1b6b65d676cc03138904"
+  },
+  "_friends_outgoingSection": {
+    "translation": "Pedidos enviados",
+    "sourceHash": "1b30744cfcfe83791d375de5f6f0b3e8"
+  },
+  "_friends_outgoingEmpty": {
+    "translation": "Não há pedidos enviados.",
+    "sourceHash": "71b53e5d35f851f0874e691b2b1c51a2"
+  },
+  "_friends_add": {
+    "translation": "Adicionar",
+    "sourceHash": "b9fc42962abe4ab0906b14ef3f18f715"
+  },
+  "_friends_accept": {
+    "translation": "Aceitar",
+    "sourceHash": "b4e5e540731e3d0311f44623ddf650ff"
+  },
+  "_friends_reject": {
+    "translation": "Recusar",
+    "sourceHash": "08b2e3e3ed4fbe72e241e2711dea11c5"
+  },
+  "_friends_withdraw": {
+    "translation": "Recuar",
+    "sourceHash": "7c1208c932ed3facd5425e1250aa6b92"
+  },
+  "_friends_requestSent": {
+    "translation": "O pedido foi enviado",
+    "sourceHash": "b3674240412fbcf4fb416fe751c69c87"
+  },
+  "_friends_remove": {
+    "translation": "Remover da lista de amigos",
+    "sourceHash": "a7d4290cda426f7bdffe100b8e0f969f"
+  },
+  "_friends_removeConfirm": {
+    "translation": "{{name}} deve ser removido da sua lista de amigos? As vossas atividades em comum não serão afetadas.",
+    "sourceHash": "98d7ed9632abab8d41fcc55ae2088310"
+  },
+  "_friends_block": {
+    "translation": "Bloquear",
+    "sourceHash": "54307584a46006baad18bd7576e47a46"
+  },
+  "_friends_blockConfirm": {
+    "translation": "{{name}} deve ser bloqueado? Os pedidos pendentes entre vocês serão cancelados.",
+    "sourceHash": "b38234305e2c3296494cb03df8d48e29"
+  },
+  "_friends_cancel": {
+    "translation": "Desistir",
+    "sourceHash": "bf814f7c632e88e19215ef4a5cdce4db"
+  },
+  "_friends_more": {
+    "translation": "Outras opções",
+    "sourceHash": "13d91d700977e3c9ee5d881d2864df35"
+  },
+  "_friends_loadFailed": {
+    "translation": "Não foi possível carregar a lista.",
+    "sourceHash": "49fb3fa78d950660a7245df71c4cfb96"
+  },
+  "_friends_refreshFailed": {
+    "translation": "Não foi possível atualizar a lista. Toque para tentar novamente.",
+    "sourceHash": "5d68440c1ad9e48fc07700ef782fa444"
+  },
+  "_friends_retry": {
+    "translation": "Tenta novamente",
+    "sourceHash": "cb7b79b4fdb58177faacf86d6df60eb7"
+  },
+  "_friends_connectContacts": {
+    "translation": "Liga o teu guia",
+    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+  },
+  "_friends_actionFailed": {
+    "translation": "A operação não foi concluída. Por favor, tente novamente.",
+    "sourceHash": "85062edd9862e3cf83caec9f5e9c52d6"
+  },
+  "_friends_requestUnavailable": {
+    "translation": "Este pedido já não é válido.",
+    "sourceHash": "fbe11be57956c7aa32e896a8e42f3bb5"
+  },
+  "_friends_incomingExists": {
+    "translation": "Esta pessoa já te enviou um pedido. Para o aceitar, consulta a secção «Pedidos».",
+    "sourceHash": "5e166cefe6fe673a2d7de912a24d6c91"
+  },
+  "_friends_contactChanged": {
+    "translation": "Este número já não pertence à mesma pessoa. Os resultados da lista de contactos estão a ser atualizados.",
+    "sourceHash": "7db54c0d7d6eda121d659a4712d2f457"
+  },
+  "_phoneVerification_changeTitle": {
+    "translation": "Alterar o número",
+    "sourceHash": "87307e441832c37185cd8de8a93f6536"
+  },
+  "_phoneVerification_currentNumber": {
+    "translation": "O seu número atual: {{maskedNumber}} . Este número permanecerá ativo até que o novo número seja confirmado.",
+    "sourceHash": "0b5bc7f1d1386962e4b1761e19f21e0c"
+  },
+  "_phoneVerification_sameNumber": {
+    "translation": "Este número já está associado à sua conta. Introduza um número diferente.",
+    "sourceHash": "6a81675406b40b89a122becdc9cd7f94"
+  },
+  "_phoneVerification_changed": {
+    "translation": "O teu número foi atualizado: {{maskedNumber}} . Podes voltar a sincronizar a tua lista de contactos para encontrares os teus amigos.",
+    "sourceHash": "74cc70141ac82514fd8daa1738c8b760"
+  },
+  "_phoneVerification_done": {
+    "translation": "Está bem",
+    "sourceHash": "4dfd9e31d657bff6d0a4530eaba632cb"
+  },
+  "_settings_socialSettings": {
+    "translation": "Definições sociais",
+    "sourceHash": "f4cd73cab4d54238c388f5437afdcaf8"
+  },
+  "_socialSettings_title": {
+    "translation": "Definições sociais",
+    "sourceHash": "f4cd73cab4d54238c388f5437afdcaf8"
+  },
+  "_socialSettings_phoneSection": {
+    "translation": "O teu número de telefone",
+    "sourceHash": "2e0f6fdd5a124ca60b56b65e407edd03"
+  },
+  "_socialSettings_phoneLoadFailed": {
+    "translation": "Não foi possível carregar os dados do telemóvel.",
+    "sourceHash": "72a7b30a8a12610f5b66b458fb5f8459"
+  },
+  "_socialSettings_phoneNotLinked": {
+    "translation": "Não há nenhum número associado à sua conta.",
+    "sourceHash": "6840778fb1bf9cdbceca761cbca72301"
+  },
+  "_socialSettings_changeNumber": {
+    "translation": "Alterar o número de telefone",
+    "sourceHash": "20d6691db10619a08986efaec3eb269a"
+  },
+  "_socialSettings_linkNumber": {
+    "translation": "Ligue o seu número",
+    "sourceHash": "4066840caf24680418d44472b1bf0678"
+  },
+  "_socialSettings_blockedSection": {
+    "translation": "Utilizadores bloqueados",
+    "sourceHash": "911e1b3903b04685a990bca4896ea50b"
+  },
+  "_socialSettings_blockedEmpty": {
+    "translation": "Não bloqueaste ninguém.",
+    "sourceHash": "7ad9b69457363a32dbdefaab6344debf"
+  },
+  "_socialSettings_unblock": {
+    "translation": "Remover a restrição",
+    "sourceHash": "abffa3e4b9e0dd86508e65aa76f7fb08"
+  },
+  "_socialSettings_unblockConfirm": {
+    "translation": "{{name}} Deseja-se levantar a restrição do utilizador?",
+    "sourceHash": "e9fb307377c0c4c6f823657d7aebf124"
+  },
+  "_socialSettings_unknownUser": {
+    "translation": "Utilizador",
+    "sourceHash": "c86664e7f5d81e24be6283b27a31eb74"
+  },
   "_homeScreen_loadingMoreContent": {
     "translation": "Carregando mais conteúdo...",
     "sourceHash": "5cb7ac73d47e636bba28daecbf63746e"
