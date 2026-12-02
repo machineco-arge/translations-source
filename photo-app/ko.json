@@ -979,6 +979,114 @@
     "translation": "국가 코드가 없는 {{count}} 번호가, 귀하가 선택한 국가들과 매칭되었습니다.",
     "sourceHash": "06e5b4c2954d5bb89bc5adb6d6919209"
   },
+  "_friends_invitationsTab": {
+    "translation": "초대장",
+    "sourceHash": "bf7620162488b14cb7d0f50bf053745b"
+  },
+  "_invite_linkSection": {
+    "translation": "링크로 초대하기",
+    "sourceHash": "5aa77d3cc14613b84bfb13c16cdd7435"
+  },
+  "_invite_linkEmpty": {
+    "translation": "초대할 사람이 없습니다.",
+    "sourceHash": "f66d2c08d5863d36b816aeb0b46cfcf3"
+  },
+  "_invite_whatsapp": {
+    "translation": "WhatsApp",
+    "sourceHash": "8b777ebcc5034ce0fe96dd154bcb370e"
+  },
+  "_invite_whatsappMessage": {
+    "translation": "FilmCam36에서 제가 진행하는 활동에 여러분을 초대합니다: {{link}}",
+    "sourceHash": "89e64ddaef9f2e88d055dabfda66aa81"
+  },
+  "_invite_pickNumber": {
+    "translation": "초대장을 어느 번호로 보내시겠습니까?",
+    "sourceHash": "c96b533009ac9f8d525bf7d89eff5325"
+  },
+  "_invite_send": {
+    "translation": "초대장 보내기 ( {{count}} )",
+    "sourceHash": "fb475acfea1558202f4b7bdd894f5638"
+  },
+  "_invite_ownerOnly": {
+    "translation": "앱 내에서 초대장은 해당 활동의 소유자만 보낼 수 있습니다. 링크를 통해 초대할 수 있습니다.",
+    "sourceHash": "1cd25407169fdf87abf5a770f7d3bc69"
+  },
+  "_invite_sent": {
+    "translation": "초대장이 발송되었습니다.",
+    "sourceHash": "ed98faf4e7c690c4cbb8dc329d3ac315"
+  },
+  "_invite_sendFailed": {
+    "translation": "초대장이 전송되지 않았습니다. 다시 시도해 주세요.",
+    "sourceHash": "f45d3ff18bf60801a723309994215b12"
+  },
+  "_invite_partialFailed": {
+    "translation": "일부 초대장이 전송되지 않았습니다. 선택된 나머지 초대장에 대해 다시 시도해 볼 수 있습니다.",
+    "sourceHash": "1f31ea2b4bd0650956940a6607bca078"
+  },
+  "_invite_contactChanged": {
+    "translation": "해당 번호는 더 이상 같은 사람에게 속하지 않으며, 선택이 해제되었습니다. 주소록 검색 결과가 새로고침 중입니다.",
+    "sourceHash": "7a62eeb70431d01df06e347894326bfb"
+  },
+  "_invite_status_sent": {
+    "translation": "초대가 발송되었습니다",
+    "sourceHash": "54230a139f07b967d5a09270255f0051"
+  },
+  "_invite_status_already_invited": {
+    "translation": "이미 초대받았어요",
+    "sourceHash": "33db7fb9dc0dbc80da92cdf9275a4a89"
+  },
+  "_invite_status_already_member": {
+    "translation": "이미 참가자",
+    "sourceHash": "32207c0e403e963480ce062fb4258374"
+  },
+  "_invite_status_join_pending": {
+    "translation": "참가 신청 대기 중",
+    "sourceHash": "a7606a9327ae5f31ad40a692e1c94a77"
+  },
+  "_invite_status_failed": {
+    "translation": "전송되지 않았습니다",
+    "sourceHash": "87c68b4e7def2cf7d63e319fa2ab0b7d"
+  },
+  "_invitations_incomingSection": {
+    "translation": "수신된 활동 초대장",
+    "sourceHash": "495222abe8b45323d7365bb79bd6a45f"
+  },
+  "_invitations_incomingEmpty": {
+    "translation": "수신된 활동 초대장이 없습니다.",
+    "sourceHash": "e63db1d4e1a8d4cd41ed28d092947c06"
+  },
+  "_invitations_from": {
+    "translation": "{{name}} 가 초대했습니다",
+    "sourceHash": "cdfe1f120c69dbab6f0dbe5f11cf78c1"
+  },
+  "_invitations_join": {
+    "translation": "참여하기",
+    "sourceHash": "020de6817cadc88937eb0eb35ed9892b"
+  },
+  "_invitations_joinRequestsSection": {
+    "translation": "승인을 기다리는 참여 내역",
+    "sourceHash": "9651f9dfca16cbbb93f79d9b1e5db3f1"
+  },
+  "_invitations_joinRequestsEmpty": {
+    "translation": "승인을 기다리는 참여 요청이 없습니다.",
+    "sourceHash": "6fbda4baae6d84957ec03e12ec4cb1f9"
+  },
+  "_invitations_approve": {
+    "translation": "확인",
+    "sourceHash": "42c059efc9ffeeb9426fe1a78f1d84d8"
+  },
+  "_invitations_reject": {
+    "translation": "거절",
+    "sourceHash": "08b2e3e3ed4fbe72e241e2711dea11c5"
+  },
+  "_invitations_joinFailed": {
+    "translation": "참가 요청을 보낼 수 없습니다. 초대 목록에 남아 있으니 다시 시도해 보세요.",
+    "sourceHash": "d928413cabc0da407183967998781cd5"
+  },
+  "_invitations_decisionFailed": {
+    "translation": "처리가 완료되지 않았습니다. 목록이 새로고침되었으니 다시 확인해 주세요.",
+    "sourceHash": "06fa90b8a822ca7b019c9f6761a7df20"
+  },
   "_friends_title": {
     "translation": "친구들",
     "sourceHash": "6d4b0bb33e53ef8170d3dae586b4e2d6"

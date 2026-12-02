@@ -979,6 +979,114 @@
     "translation": "Die Nummer {{count}} ohne Ländercode wurde den von dir ausgewählten Ländern zugeordnet.",
     "sourceHash": "06e5b4c2954d5bb89bc5adb6d6919209"
   },
+  "_friends_invitationsTab": {
+    "translation": "Einladungen",
+    "sourceHash": "bf7620162488b14cb7d0f50bf053745b"
+  },
+  "_invite_linkSection": {
+    "translation": "Über den Link einladen",
+    "sourceHash": "5aa77d3cc14613b84bfb13c16cdd7435"
+  },
+  "_invite_linkEmpty": {
+    "translation": "Es gibt niemanden, der über den Link eingeladen werden soll.",
+    "sourceHash": "f66d2c08d5863d36b816aeb0b46cfcf3"
+  },
+  "_invite_whatsapp": {
+    "translation": "WhatsApp",
+    "sourceHash": "8b777ebcc5034ce0fe96dd154bcb370e"
+  },
+  "_invite_whatsappMessage": {
+    "translation": "Ich lade dich zu meiner Aktivität auf FilmCam36 ein: {{link}}",
+    "sourceHash": "89e64ddaef9f2e88d055dabfda66aa81"
+  },
+  "_invite_pickNumber": {
+    "translation": "An welche Nummer möchtest du die Einladung senden?",
+    "sourceHash": "c96b533009ac9f8d525bf7d89eff5325"
+  },
+  "_invite_send": {
+    "translation": "Einladung versenden ( {{count}} )",
+    "sourceHash": "fb475acfea1558202f4b7bdd894f5638"
+  },
+  "_invite_ownerOnly": {
+    "translation": "Einladungen können innerhalb der App nur vom Ersteller der Aktivität versendet werden. Du kannst über einen Link einladen.",
+    "sourceHash": "1cd25407169fdf87abf5a770f7d3bc69"
+  },
+  "_invite_sent": {
+    "translation": "Die Einladungen wurden verschickt.",
+    "sourceHash": "ed98faf4e7c690c4cbb8dc329d3ac315"
+  },
+  "_invite_sendFailed": {
+    "translation": "Die Einladungen konnten nicht versendet werden. Bitte versuche es erneut.",
+    "sourceHash": "f45d3ff18bf60801a723309994215b12"
+  },
+  "_invite_partialFailed": {
+    "translation": "Einige Einladungen konnten nicht versendet werden. Du kannst es mit den noch ausgewählten Einladungen erneut versuchen.",
+    "sourceHash": "1f31ea2b4bd0650956940a6607bca078"
+  },
+  "_invite_contactChanged": {
+    "translation": "Die Nummer gehört nicht mehr derselben Person, die Auswahl wurde aufgehoben. Die Ergebnisse des Telefonbuchs werden aktualisiert.",
+    "sourceHash": "7a62eeb70431d01df06e347894326bfb"
+  },
+  "_invite_status_sent": {
+    "translation": "Die Einladung wurde verschickt",
+    "sourceHash": "54230a139f07b967d5a09270255f0051"
+  },
+  "_invite_status_already_invited": {
+    "translation": "Er wurde ohnehin eingeladen",
+    "sourceHash": "33db7fb9dc0dbc80da92cdf9275a4a89"
+  },
+  "_invite_status_already_member": {
+    "translation": "bereits Teilnehmer",
+    "sourceHash": "32207c0e403e963480ce062fb4258374"
+  },
+  "_invite_status_join_pending": {
+    "translation": "Die Teilnahmeanfrage steht noch aus",
+    "sourceHash": "a7606a9327ae5f31ad40a692e1c94a77"
+  },
+  "_invite_status_failed": {
+    "translation": "Konnte nicht gesendet werden",
+    "sourceHash": "87c68b4e7def2cf7d63e319fa2ab0b7d"
+  },
+  "_invitations_incomingSection": {
+    "translation": "Eingegangene Einladungen zu Aktivitäten",
+    "sourceHash": "495222abe8b45323d7365bb79bd6a45f"
+  },
+  "_invitations_incomingEmpty": {
+    "translation": "Es liegt keine Einladung zu einer Veranstaltung vor.",
+    "sourceHash": "e63db1d4e1a8d4cd41ed28d092947c06"
+  },
+  "_invitations_from": {
+    "translation": "{{name}} hat eingeladen",
+    "sourceHash": "cdfe1f120c69dbab6f0dbe5f11cf78c1"
+  },
+  "_invitations_join": {
+    "translation": "Teilnehmen",
+    "sourceHash": "020de6817cadc88937eb0eb35ed9892b"
+  },
+  "_invitations_joinRequestsSection": {
+    "translation": "Teilnahmen, die noch auf Bestätigung warten",
+    "sourceHash": "9651f9dfca16cbbb93f79d9b1e5db3f1"
+  },
+  "_invitations_joinRequestsEmpty": {
+    "translation": "Es liegen keine ausstehenden Teilnahmeanfragen vor.",
+    "sourceHash": "6fbda4baae6d84957ec03e12ec4cb1f9"
+  },
+  "_invitations_approve": {
+    "translation": "Bestätigen",
+    "sourceHash": "42c059efc9ffeeb9426fe1a78f1d84d8"
+  },
+  "_invitations_reject": {
+    "translation": "Ablehnen",
+    "sourceHash": "08b2e3e3ed4fbe72e241e2711dea11c5"
+  },
+  "_invitations_joinFailed": {
+    "translation": "Die Teilnahmeanfrage konnte nicht gesendet werden. Sie befindet sich weiterhin auf deiner Einladungsliste; du kannst es erneut versuchen.",
+    "sourceHash": "d928413cabc0da407183967998781cd5"
+  },
+  "_invitations_decisionFailed": {
+    "translation": "Der Vorgang konnte nicht abgeschlossen werden. Die Liste wurde aktualisiert, bitte überprüfe sie.",
+    "sourceHash": "06fa90b8a822ca7b019c9f6761a7df20"
+  },
   "_friends_title": {
     "translation": "Leute",
     "sourceHash": "6d4b0bb33e53ef8170d3dae586b4e2d6"

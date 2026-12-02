@@ -979,6 +979,114 @@
     "translation": "未包含国家代码的 {{count}} 号码已与您选择的国家进行匹配。",
     "sourceHash": "06e5b4c2954d5bb89bc5adb6d6919209"
   },
+  "_friends_invitationsTab": {
+    "translation": "邀请函",
+    "sourceHash": "bf7620162488b14cb7d0f50bf053745b"
+  },
+  "_invite_linkSection": {
+    "translation": "通过链接邀请",
+    "sourceHash": "5aa77d3cc14613b84bfb13c16cdd7435"
+  },
+  "_invite_linkEmpty": {
+    "translation": "没有要通过链接邀请的人。",
+    "sourceHash": "f66d2c08d5863d36b816aeb0b46cfcf3"
+  },
+  "_invite_whatsapp": {
+    "translation": "WhatsApp",
+    "sourceHash": "8b777ebcc5034ce0fe96dd154bcb370e"
+  },
+  "_invite_whatsappMessage": {
+    "translation": "我邀请你参加我在FilmCam36上的活动： {{link}}",
+    "sourceHash": "89e64ddaef9f2e88d055dabfda66aa81"
+  },
+  "_invite_pickNumber": {
+    "translation": "你想把邀请发到哪个号码？",
+    "sourceHash": "c96b533009ac9f8d525bf7d89eff5325"
+  },
+  "_invite_send": {
+    "translation": "发送邀请 ( {{count}} )",
+    "sourceHash": "fb475acfea1558202f4b7bdd894f5638"
+  },
+  "_invite_ownerOnly": {
+    "translation": "只有活动发起人才能在应用内发送邀请。你可以通过链接发送邀请。",
+    "sourceHash": "1cd25407169fdf87abf5a770f7d3bc69"
+  },
+  "_invite_sent": {
+    "translation": "邀请函已发出。",
+    "sourceHash": "ed98faf4e7c690c4cbb8dc329d3ac315"
+  },
+  "_invite_sendFailed": {
+    "translation": "无法发送邀请。请重试。",
+    "sourceHash": "f45d3ff18bf60801a723309994215b12"
+  },
+  "_invite_partialFailed": {
+    "translation": "部分邀请未能发送。你可以重新尝试发送剩余的已选邀请。",
+    "sourceHash": "1f31ea2b4bd0650956940a6607bca078"
+  },
+  "_invite_contactChanged": {
+    "translation": "该号码不再属于同一人，已取消该号码。通讯录结果正在刷新。",
+    "sourceHash": "7a62eeb70431d01df06e347894326bfb"
+  },
+  "_invite_status_sent": {
+    "translation": "邀请已发送",
+    "sourceHash": "54230a139f07b967d5a09270255f0051"
+  },
+  "_invite_status_already_invited": {
+    "translation": "反正已经受邀了",
+    "sourceHash": "33db7fb9dc0dbc80da92cdf9275a4a89"
+  },
+  "_invite_status_already_member": {
+    "translation": "已经是参与者",
+    "sourceHash": "32207c0e403e963480ce062fb4258374"
+  },
+  "_invite_status_join_pending": {
+    "translation": "正在等待加入请求",
+    "sourceHash": "a7606a9327ae5f31ad40a692e1c94a77"
+  },
+  "_invite_status_failed": {
+    "translation": "无法发送",
+    "sourceHash": "87c68b4e7def2cf7d63e319fa2ab0b7d"
+  },
+  "_invitations_incomingSection": {
+    "translation": "收到的活动邀请",
+    "sourceHash": "495222abe8b45323d7365bb79bd6a45f"
+  },
+  "_invitations_incomingEmpty": {
+    "translation": "没有收到的活动邀请。",
+    "sourceHash": "e63db1d4e1a8d4cd41ed28d092947c06"
+  },
+  "_invitations_from": {
+    "translation": "{{name}} 发出了邀请",
+    "sourceHash": "cdfe1f120c69dbab6f0dbe5f11cf78c1"
+  },
+  "_invitations_join": {
+    "translation": "参加",
+    "sourceHash": "020de6817cadc88937eb0eb35ed9892b"
+  },
+  "_invitations_joinRequestsSection": {
+    "translation": "待审核的参与申请",
+    "sourceHash": "9651f9dfca16cbbb93f79d9b1e5db3f1"
+  },
+  "_invitations_joinRequestsEmpty": {
+    "translation": "没有待批准的参与请求。",
+    "sourceHash": "6fbda4baae6d84957ec03e12ec4cb1f9"
+  },
+  "_invitations_approve": {
+    "translation": "确认",
+    "sourceHash": "42c059efc9ffeeb9426fe1a78f1d84d8"
+  },
+  "_invitations_reject": {
+    "translation": "拒绝",
+    "sourceHash": "08b2e3e3ed4fbe72e241e2711dea11c5"
+  },
+  "_invitations_joinFailed": {
+    "translation": "无法发送参加请求。该请求仍保留在你的邀请列表中，你可以重试。",
+    "sourceHash": "d928413cabc0da407183967998781cd5"
+  },
+  "_invitations_decisionFailed": {
+    "translation": "操作未能完成。列表已刷新，请检查。",
+    "sourceHash": "06fa90b8a822ca7b019c9f6761a7df20"
+  },
   "_friends_title": {
     "translation": "朋友们",
     "sourceHash": "6d4b0bb33e53ef8170d3dae586b4e2d6"

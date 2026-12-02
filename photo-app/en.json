@@ -979,6 +979,114 @@
     "translation": "The number {{count}} — which has no country code — has been matched with the countries you selected.",
     "sourceHash": "06e5b4c2954d5bb89bc5adb6d6919209"
   },
+  "_friends_invitationsTab": {
+    "translation": "Invitations",
+    "sourceHash": "bf7620162488b14cb7d0f50bf053745b"
+  },
+  "_invite_linkSection": {
+    "translation": "Invite via link",
+    "sourceHash": "5aa77d3cc14613b84bfb13c16cdd7435"
+  },
+  "_invite_linkEmpty": {
+    "translation": "There is no one to invite via the link.",
+    "sourceHash": "f66d2c08d5863d36b816aeb0b46cfcf3"
+  },
+  "_invite_whatsapp": {
+    "translation": "WhatsApp",
+    "sourceHash": "8b777ebcc5034ce0fe96dd154bcb370e"
+  },
+  "_invite_whatsappMessage": {
+    "translation": "I'm inviting you to my event on FilmCam36: {{link}}",
+    "sourceHash": "89e64ddaef9f2e88d055dabfda66aa81"
+  },
+  "_invite_pickNumber": {
+    "translation": "Which number would you like to send the invitation to?",
+    "sourceHash": "c96b533009ac9f8d525bf7d89eff5325"
+  },
+  "_invite_send": {
+    "translation": "Send an invitation ( {{count}} )",
+    "sourceHash": "fb475acfea1558202f4b7bdd894f5638"
+  },
+  "_invite_ownerOnly": {
+    "translation": "Invitations within the app can only be sent by the activity owner. You can invite others using a link.",
+    "sourceHash": "1cd25407169fdf87abf5a770f7d3bc69"
+  },
+  "_invite_sent": {
+    "translation": "The invitations have been sent.",
+    "sourceHash": "ed98faf4e7c690c4cbb8dc329d3ac315"
+  },
+  "_invite_sendFailed": {
+    "translation": "Invitations could not be sent. Please try again.",
+    "sourceHash": "f45d3ff18bf60801a723309994215b12"
+  },
+  "_invite_partialFailed": {
+    "translation": "Some invitations could not be sent. You can try sending the remaining selected ones again.",
+    "sourceHash": "1f31ea2b4bd0650956940a6607bca078"
+  },
+  "_invite_contactChanged": {
+    "translation": "A phone number no longer belongs to the same person; it has been removed from the list. The directory results are being refreshed.",
+    "sourceHash": "7a62eeb70431d01df06e347894326bfb"
+  },
+  "_invite_status_sent": {
+    "translation": "An invitation has been sent",
+    "sourceHash": "54230a139f07b967d5a09270255f0051"
+  },
+  "_invite_status_already_invited": {
+    "translation": "He had already been invited",
+    "sourceHash": "33db7fb9dc0dbc80da92cdf9275a4a89"
+  },
+  "_invite_status_already_member": {
+    "translation": "Already a participant",
+    "sourceHash": "32207c0e403e963480ce062fb4258374"
+  },
+  "_invite_status_join_pending": {
+    "translation": "Pending participation request",
+    "sourceHash": "a7606a9327ae5f31ad40a692e1c94a77"
+  },
+  "_invite_status_failed": {
+    "translation": "Could not be sent",
+    "sourceHash": "87c68b4e7def2cf7d63e319fa2ab0b7d"
+  },
+  "_invitations_incomingSection": {
+    "translation": "Incoming activity invitations",
+    "sourceHash": "495222abe8b45323d7365bb79bd6a45f"
+  },
+  "_invitations_incomingEmpty": {
+    "translation": "There are no incoming activity invitations.",
+    "sourceHash": "e63db1d4e1a8d4cd41ed28d092947c06"
+  },
+  "_invitations_from": {
+    "translation": "{{name}} invited",
+    "sourceHash": "cdfe1f120c69dbab6f0dbe5f11cf78c1"
+  },
+  "_invitations_join": {
+    "translation": "Join",
+    "sourceHash": "020de6817cadc88937eb0eb35ed9892b"
+  },
+  "_invitations_joinRequestsSection": {
+    "translation": "Submissions Pending Approval",
+    "sourceHash": "9651f9dfca16cbbb93f79d9b1e5db3f1"
+  },
+  "_invitations_joinRequestsEmpty": {
+    "translation": "There are no pending participation requests.",
+    "sourceHash": "6fbda4baae6d84957ec03e12ec4cb1f9"
+  },
+  "_invitations_approve": {
+    "translation": "Confirm",
+    "sourceHash": "42c059efc9ffeeb9426fe1a78f1d84d8"
+  },
+  "_invitations_reject": {
+    "translation": "Reject",
+    "sourceHash": "08b2e3e3ed4fbe72e241e2711dea11c5"
+  },
+  "_invitations_joinFailed": {
+    "translation": "The participation request could not be sent. It's still on your invitation list; you can try again.",
+    "sourceHash": "d928413cabc0da407183967998781cd5"
+  },
+  "_invitations_decisionFailed": {
+    "translation": "The operation could not be completed. The list has been refreshed; please check it.",
+    "sourceHash": "06fa90b8a822ca7b019c9f6761a7df20"
+  },
   "_friends_title": {
     "translation": "Friends",
     "sourceHash": "6d4b0bb33e53ef8170d3dae586b4e2d6"
