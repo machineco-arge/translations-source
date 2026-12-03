@@ -126,5 +126,37 @@
   "_notifications_noFilm1MonthBody": {
     "translation": "月が終わった。アナログフィルムのように今月を思い出そう。",
     "sourceHash": "0df1e1c03ab1beb7563aa6adebf1f6ff"
+  },
+  "_notifications_friendRequestTitle": {
+    "translation": "新しい友達リクエスト",
+    "sourceHash": "8fa4c468a1485fccc8c55bc33e39f3df"
+  },
+  "_notifications_friendRequestBody": {
+    "translation": "{{userName}} があなたに友達リクエストを送りました。",
+    "sourceHash": "afa25c22ec7dd3aaf15b8fcd5e091d51"
+  },
+  "_notifications_friendRequestAcceptedTitle": {
+    "translation": "これで友達になりました！",
+    "sourceHash": "c9703ae2627d7f5a159eeeeb1b94af22"
+  },
+  "_notifications_friendRequestAcceptedBody": {
+    "translation": "{{userName}} は友達リクエストを受け入れました。",
+    "sourceHash": "29f84c427390d12b60ae55d9dab8f55a"
+  },
+  "_notifications_activityInvitationTitle": {
+    "translation": "新作映画の招待状",
+    "sourceHash": "3e126d2f36b694079d29265ee19a04ec"
+  },
+  "_notifications_activityInvitationBody": {
+    "translation": "{{userName}} が、あなたを映画「 {{activityName}} 」に招待しました。",
+    "sourceHash": "b0f518ebeac2bd1d6d2287cd6c6932af"
+  },
+  "_notifications_phoneBindingChangedTitle": {
+    "translation": "電話回線が解約されました",
+    "sourceHash": "2b7b8aa35dece2e1f044aa50b9b0df04"
+  },
+  "_notifications_phoneBindingChangedBody": {
+    "translation": "その電話番号は別のユーザーによって確認されたため、電話接続が解除されました。友達やデータは保護されています。",
+    "sourceHash": "c8d5d7984f73ab923325a4c93608d211"
   }
 }

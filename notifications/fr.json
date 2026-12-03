@@ -126,5 +126,37 @@
   "_notifications_noFilm1MonthBody": {
     "translation": "Le mois est terminé. Souvenez-vous de ce mois comme d'un film analogique.",
     "sourceHash": "0df1e1c03ab1beb7563aa6adebf1f6ff"
+  },
+  "_notifications_friendRequestTitle": {
+    "translation": "Nouvelle demande d'amitié",
+    "sourceHash": "8fa4c468a1485fccc8c55bc33e39f3df"
+  },
+  "_notifications_friendRequestBody": {
+    "translation": "{{userName}} t'a envoyé une demande d'amitié.",
+    "sourceHash": "afa25c22ec7dd3aaf15b8fcd5e091d51"
+  },
+  "_notifications_friendRequestAcceptedTitle": {
+    "translation": "Vous êtes désormais amis !",
+    "sourceHash": "c9703ae2627d7f5a159eeeeb1b94af22"
+  },
+  "_notifications_friendRequestAcceptedBody": {
+    "translation": "{{userName}} a accepté la demande d'amitié.",
+    "sourceHash": "29f84c427390d12b60ae55d9dab8f55a"
+  },
+  "_notifications_activityInvitationTitle": {
+    "translation": "Invitation à la projection d'un nouveau film",
+    "sourceHash": "3e126d2f36b694079d29265ee19a04ec"
+  },
+  "_notifications_activityInvitationBody": {
+    "translation": "{{userName}} t'a invité à voir le film « {{activityName}} ».",
+    "sourceHash": "b0f518ebeac2bd1d6d2287cd6c6932af"
+  },
+  "_notifications_phoneBindingChangedTitle": {
+    "translation": "Votre ligne téléphonique a été résiliée",
+    "sourceHash": "2b7b8aa35dece2e1f044aa50b9b0df04"
+  },
+  "_notifications_phoneBindingChangedBody": {
+    "translation": "Votre numéro a été vérifié par un autre utilisateur ; votre lien avec ce numéro a donc été supprimé. Vos amis et vos données sont protégés.",
+    "sourceHash": "c8d5d7984f73ab923325a4c93608d211"
   }
 }

@@ -126,5 +126,37 @@
   "_notifications_noFilm1MonthBody": {
     "translation": "Месяц закончился. Запомните этот месяц, как аналоговую пленку.",
     "sourceHash": "0df1e1c03ab1beb7563aa6adebf1f6ff"
+  },
+  "_notifications_friendRequestTitle": {
+    "translation": "Новый запрос на добавление в друзья",
+    "sourceHash": "8fa4c468a1485fccc8c55bc33e39f3df"
+  },
+  "_notifications_friendRequestBody": {
+    "translation": "{{userName}} отправил тебе запрос на добавление в друзья.",
+    "sourceHash": "afa25c22ec7dd3aaf15b8fcd5e091d51"
+  },
+  "_notifications_friendRequestAcceptedTitle": {
+    "translation": "Теперь вы друзья!",
+    "sourceHash": "c9703ae2627d7f5a159eeeeb1b94af22"
+  },
+  "_notifications_friendRequestAcceptedBody": {
+    "translation": "{{userName}} принял запрос на добавление в друзья.",
+    "sourceHash": "29f84c427390d12b60ae55d9dab8f55a"
+  },
+  "_notifications_activityInvitationTitle": {
+    "translation": "Приглашение на премьеру нового фильма",
+    "sourceHash": "3e126d2f36b694079d29265ee19a04ec"
+  },
+  "_notifications_activityInvitationBody": {
+    "translation": "{{userName}} пригласил тебя на фильм « {{activityName}} ».",
+    "sourceHash": "b0f518ebeac2bd1d6d2287cd6c6932af"
+  },
+  "_notifications_phoneBindingChangedTitle": {
+    "translation": "Ваше телефонное подключение было отключено",
+    "sourceHash": "2b7b8aa35dece2e1f044aa50b9b0df04"
+  },
+  "_notifications_phoneBindingChangedBody": {
+    "translation": "Ваш номер был подтвержден другим пользователем, поэтому доступ к вашему телефону был отключен. Ваши друзья и данные остаются в безопасности.",
+    "sourceHash": "c8d5d7984f73ab923325a4c93608d211"
   }
 }

@@ -126,5 +126,37 @@
   "_notifications_noFilm1MonthBody": {
     "translation": "The month is over. Remember this month like an analog movie.",
     "sourceHash": "0df1e1c03ab1beb7563aa6adebf1f6ff"
+  },
+  "_notifications_friendRequestTitle": {
+    "translation": "New Friend Request",
+    "sourceHash": "8fa4c468a1485fccc8c55bc33e39f3df"
+  },
+  "_notifications_friendRequestBody": {
+    "translation": "{{userName}} sent you a friend request.",
+    "sourceHash": "afa25c22ec7dd3aaf15b8fcd5e091d51"
+  },
+  "_notifications_friendRequestAcceptedTitle": {
+    "translation": "You're Friends Now!",
+    "sourceHash": "c9703ae2627d7f5a159eeeeb1b94af22"
+  },
+  "_notifications_friendRequestAcceptedBody": {
+    "translation": "{{userName}} accepted the friend request.",
+    "sourceHash": "29f84c427390d12b60ae55d9dab8f55a"
+  },
+  "_notifications_activityInvitationTitle": {
+    "translation": "Invitation to a New Movie",
+    "sourceHash": "3e126d2f36b694079d29265ee19a04ec"
+  },
+  "_notifications_activityInvitationBody": {
+    "translation": "{{userName}} has invited you to the movie “ {{activityName}} .”",
+    "sourceHash": "b0f518ebeac2bd1d6d2287cd6c6932af"
+  },
+  "_notifications_phoneBindingChangedTitle": {
+    "translation": "Your Phone Service Has Been Disconnected",
+    "sourceHash": "2b7b8aa35dece2e1f044aa50b9b0df04"
+  },
+  "_notifications_phoneBindingChangedBody": {
+    "translation": "Your phone number has been verified for another user, so your phone number has been removed. Your friends and data are safe.",
+    "sourceHash": "c8d5d7984f73ab923325a4c93608d211"
   }
 }
