@@ -281,6 +281,9 @@
     "_invitations_reject": "Reddet",
     "_invitations_joinFailed": "Katılım isteği gönderilemedi. Davet listende duruyor, tekrar deneyebilirsin.",
     "_invitations_decisionFailed": "İşlem tamamlanamadı. Liste yenilendi, lütfen kontrol et.",
+    "_invite_notAllowed": "Uygulama içinden davet yalnızca aktivitenin sahibi tarafından gönderilebilir.",
+    "_invite_notJoinable": "Bu aktivite şu an katılıma kapalı, davet gönderilemedi.",
+    "_invite_resultUnknown": "Davetlerin sonucu alınamadı. Gönderilmiş olabilir; tekrar denersen aynı kişiye ikinci davet gitmez.",
 
     "_friends_title": "Arkadaşlar",
     "_friends_friendsTab": "Arkadaşlar",
