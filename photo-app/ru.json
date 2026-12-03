@@ -724,12 +724,12 @@
     "sourceHash": "1aa5ee8ec8d0977e45f077c44156958d"
   },
   "_filmScreen_shareConnectContacts": {
-    "translation": "Подключи свой гид",
-    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+    "translation": "Связать контакты",
+    "sourceHash": "20695a139100825114284d072ec0101f"
   },
   "_phoneVerification_title": {
-    "translation": "Подключи свой гид",
-    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+    "translation": "Связать контакты",
+    "sourceHash": "20695a139100825114284d072ec0101f"
   },
   "_phoneVerification_intro": {
     "translation": "Ваш номер используется только для сопоставления с контактами из вашей адресной книги, регистрироваться не нужно. Код подтверждения будет отправлен на этот номер через WhatsApp.",
@@ -768,7 +768,7 @@
     "sourceHash": "4e7e7cbd4bba4db374fa0369a975784e"
   },
   "_phoneVerification_codeSentTo": {
-    "translation": "{{maskedNumber}} Введите 6-значный код, полученный в WhatsApp на номер {{maskedNumber}} .",
+    "translation": "Введите 6-значный код, отправленный на {{maskedNumber}} через WhatsApp.",
     "sourceHash": "7e12527d79c2ac446a006b79944720ce"
   },
   "_phoneVerification_codeEntryHint": {
@@ -780,7 +780,7 @@
     "sourceHash": "0988a8d21efdb429a87019017d13cc3f"
   },
   "_phoneVerification_expiresIn": {
-    "translation": "Срок действия кода: {{time}}",
+    "translation": "Код истекает через: {{time}}",
     "sourceHash": "1cf62b46abb99d2ae773811780aded88"
   },
   "_phoneVerification_expired": {
@@ -796,7 +796,7 @@
     "sourceHash": "01ce2ca815379a8a837af246dc5c1306"
   },
   "_phoneVerification_resendIn": {
-    "translation": "Отправить заново ( {{time}} )",
+    "translation": "Отправить снова ({{time}})",
     "sourceHash": "8b0f99644d55d18e72358c905ac15054"
   },
   "_phoneVerification_retry": {
@@ -820,7 +820,7 @@
     "sourceHash": "dbf537e23a9964ab4afe07e302b38d10"
   },
   "_phoneVerification_rateLimited": {
-    "translation": "Было сделано слишком много попыток. {{time}} Попробуйте ещё раз.",
+    "translation": "Слишком много попыток. Попробуйте еще раз через {{time}}.",
     "sourceHash": "479c3338e735738fd72d52e5cbddc3f2"
   },
   "_phoneVerification_invalidPhone": {
@@ -860,7 +860,7 @@
     "sourceHash": "27dc8be3a3d9d01d09da106e17d29fb8"
   },
   "_phoneVerification_linked": {
-    "translation": "Ваш номер: {{maskedNumber}}",
+    "translation": "Связанный номер: {{maskedNumber}}",
     "sourceHash": "2c05924e36b0b903a31502659625f72e"
   },
   "_contactsAccess_disclosure": {
@@ -868,16 +868,16 @@
     "sourceHash": "1ee87753c40180288ad33a46d8baf82d"
   },
   "_contactsAccess_allow": {
-    "translation": "Предоставь доступ к руководству",
-    "sourceHash": "0afcbc3e61adfefe8c0a4924f019876f"
+    "translation": "Предоставить доступ к пользователям",
+    "sourceHash": "c2a5e4ac3d69691b3067b1a658eaa94d"
   },
   "_contactsAccess_match": {
-    "translation": "Сопоставить руководство",
-    "sourceHash": "f0a29b2db1db45cdd54e07b6216719a3"
+    "translation": "Сопоставить персонажей",
+    "sourceHash": "721f3dd49469c25ec8f44e28db987b66"
   },
   "_contactsAccess_update": {
-    "translation": "Обновить справочник",
-    "sourceHash": "4bbcd1f01008f76b0d8669e1e7bd9aa4"
+    "translation": "Обновить данные о лицах",
+    "sourceHash": "7e55012355973f6e33a375f7e6f71c10"
   },
   "_contactsAccess_pick": {
     "translation": "Выбрать людей",
@@ -900,23 +900,23 @@
     "sourceHash": "51849d3302f2e6b2f01cf36e17a61cc8"
   },
   "_contactsAccess_deniedHint": {
-    "translation": "Доступ к списку контактов закрыт. Ты можешь включить его в настройках или выбирать контакты по одному.",
-    "sourceHash": "7049cc0fcecaaa35dc16a2a4c036ac76"
+    "translation": "Доступ к контактам заблокирован. Ты можешь разблокировать его в настройках или выбрать контакты по отдельности.",
+    "sourceHash": "aae870f19ae882e0e55c22164521300a"
   },
   "_contactsAccess_restrictedHint": {
-    "translation": "Доступ к адресной книге на этом устройстве ограничен. Вы можете выбирать контакты по одному.",
-    "sourceHash": "5deb13b0597b000f6e944f47fa3e3508"
+    "translation": "Доступ к контактам на этом устройстве ограничен. Вы можете выбирать контакты по одному.",
+    "sourceHash": "5bd9e2c3f36fb6e9f1ccf951a86d3f7a"
   },
   "_contactsAccess_limitedHint": {
     "translation": "Используются только те, с кем вы поделились.",
     "sourceHash": "c7152c1604f42bb20797c5b2b4f90f6d"
   },
   "_contactsAccess_found": {
-    "translation": "В справочнике найден пользователь FilmCam36 с именем {{count}} .",
-    "sourceHash": "61584f280c78c2c38a221d2f0477fa7d"
+    "translation": "{{count}} пользователей FilmCam36 найдены в ваших контактах.",
+    "sourceHash": "0a377fa8fdab084f17eaa1d9a8fb8839"
   },
   "_contactsAccess_partial": {
-    "translation": "{{count}} Номер не удалось сопоставить. Попробуй ещё раз.",
+    "translation": "{{count}} номеров не совпадают. Попробуйте еще раз.",
     "sourceHash": "d6faac9bf3a8a9e57a057fefe9f455e1"
   },
   "_contactsAccess_phoneRequired": {
@@ -928,7 +928,7 @@
     "sourceHash": "0e9231647b1304560f9888d4bd297ed0"
   },
   "_contactsAccess_countryConfirm": {
-    "translation": "Номера, зарегистрированные без кода страны, будут приниматься и сопоставляться с номером {{country}} . Номера, недействительные в данной стране, не будут учитываться.",
+    "translation": "Номера без кода страны будут соответствовать номерам {{country}}. Номера, недействительные для выбранных стран, не будут включены.",
     "sourceHash": "d8b34e2dcf403be2714466af7c15da18"
   },
   "_contactsAccess_confirm": {
@@ -940,11 +940,11 @@
     "sourceHash": "bf814f7c632e88e19215ef4a5cdce4db"
   },
   "_contactsAccess_countryApplied": {
-    "translation": "Номера без кода страны были сопоставлены с номером {{country}} .",
+    "translation": "Номера без кода страны были соответствованы номерам {{country}}.",
     "sourceHash": "f432b95d66de96c1576e3ea968cb12ae"
   },
   "_contactsAccess_ambiguous": {
-    "translation": "{{count}} В номере отсутствует код страны. Если вы выберете свои страны, эти номера также будут сопоставлены.",
+    "translation": "{{count}} номеров не имеют кода страны. Если вы выберете страны, эти номера также будут соответствованы.",
     "sourceHash": "f97f177fbbcdb514c200068a5953bca3"
   },
   "_contactsAccess_chooseCountry": {
@@ -972,12 +972,16 @@
     "sourceHash": "0094b2c113e0fc517465cc905bb90275"
   },
   "_contactsAccess_invalidForCountry": {
-    "translation": "{{count}} номер {{country}} не подходит, страна не выбрана.",
+    "translation": "{{count}} номеров недействительны для выбранных стран.",
     "sourceHash": "d74aebe68aa9b84a9c8d5f41d4c27d65"
   },
   "_contactsAccess_nationalCompleted": {
-    "translation": "Номер {{count}} , не имеющий кода страны, был сопоставлен с выбранными вами странами.",
+    "translation": "{{count}} номеров без кода страны были соответствованы выбранным странам.",
     "sourceHash": "06e5b4c2954d5bb89bc5adb6d6919209"
+  },
+  "_contacts_edit": {
+    "translation": "Управление контактами",
+    "sourceHash": "d1cbd96decb21abde1c242bd02c1c890"
   },
   "_friends_invitationsTab": {
     "translation": "Приглашения",
@@ -996,20 +1000,20 @@
     "sourceHash": "8b777ebcc5034ce0fe96dd154bcb370e"
   },
   "_invite_whatsappMessage": {
-    "translation": "Приглашаю тебя принять участие в моей акции на FilmCam36: {{link}}",
-    "sourceHash": "89e64ddaef9f2e88d055dabfda66aa81"
+    "translation": "Приглашаю тебя посмотреть мой фильм на FilmCam36: {{link}}",
+    "sourceHash": "30d28eab012cbb2450359e3dd4b4b7fe"
   },
   "_invite_pickNumber": {
     "translation": "На какой номер ты хочешь отправить приглашение?",
     "sourceHash": "c96b533009ac9f8d525bf7d89eff5325"
   },
   "_invite_send": {
-    "translation": "Отправить приглашение ( {{count}} )",
+    "translation": "Отправить приглашение ({{count}})",
     "sourceHash": "fb475acfea1558202f4b7bdd894f5638"
   },
   "_invite_ownerOnly": {
-    "translation": "Приглашение из приложения может отправить только создатель мероприятия. Ты можешь пригласить других по ссылке.",
-    "sourceHash": "1cd25407169fdf87abf5a770f7d3bc69"
+    "translation": "Приглашение из приложения может отправить только владелец фильма. Ты можешь пригласить других по ссылке.",
+    "sourceHash": "c63c0dc1f65999527fbaca81dfa6060c"
   },
   "_invite_sent": {
     "translation": "Приглашения отправлены.",
@@ -1024,8 +1028,8 @@
     "sourceHash": "1f31ea2b4bd0650956940a6607bca078"
   },
   "_invite_contactChanged": {
-    "translation": "Номер больше не принадлежит этому человеку, он был удален из списка. Результаты поиска обновляются.",
-    "sourceHash": "7a62eeb70431d01df06e347894326bfb"
+    "translation": "Номер больше не принадлежит этому человеку, он был удален из списка. Список контактов обновляется.",
+    "sourceHash": "bb743a0a59fa80ba1deb2a9fc55aa415"
   },
   "_invite_status_sent": {
     "translation": "Приглашение отправлено",
@@ -1048,15 +1052,15 @@
     "sourceHash": "87c68b4e7def2cf7d63e319fa2ab0b7d"
   },
   "_invitations_incomingSection": {
-    "translation": "Поступившие приглашения на мероприятия",
-    "sourceHash": "495222abe8b45323d7365bb79bd6a45f"
+    "translation": "Поступившие приглашения на просмотр фильмов",
+    "sourceHash": "93c0213e71bab4b0cb1a81d992c387eb"
   },
   "_invitations_incomingEmpty": {
-    "translation": "Приглашений на мероприятия нет.",
-    "sourceHash": "e63db1d4e1a8d4cd41ed28d092947c06"
+    "translation": "Приглашения на просмотр фильма нет.",
+    "sourceHash": "836370a6b164e2b8877de05df964c092"
   },
   "_invitations_from": {
-    "translation": "{{name}} пригласил",
+    "translation": "{{name}} пригласил вас",
     "sourceHash": "cdfe1f120c69dbab6f0dbe5f11cf78c1"
   },
   "_invitations_join": {
@@ -1108,16 +1112,16 @@
     "sourceHash": "f8b1e82366d7c4aec434115ca80bef1a"
   },
   "_friends_contactsSection": {
-    "translation": "Пользователи в вашем списке контактов",
-    "sourceHash": "ffd5fb396f7f95deaa416841c1f39c64"
+    "translation": "Пользователи в своих профилях",
+    "sourceHash": "15064a178ecfcc0ea2cd9165fe45dfa4"
   },
   "_friends_contactsEmpty": {
-    "translation": "В твоем списке контактов не найдено никого, кого ты мог бы добавить в друзья.",
-    "sourceHash": "4a5fac15771f9075918b5d107aa0dcba"
+    "translation": "Среди этих людей не найдено никого, кого ты мог бы добавить в друзья.",
+    "sourceHash": "8f33e6104f352ebbdb98f5e49b076fdc"
   },
   "_friends_contactsHint": {
-    "translation": "Найди своих друзей, которые используют FilmCam36, подключив свой гид.",
-    "sourceHash": "86bfcc10dd173afa2d4867344f68670d"
+    "translation": "Найди своих друзей, которые используют FilmCam36, добавив их в контакты.",
+    "sourceHash": "d0c8acd5738ad8779fcbfaf2cbec60ef"
   },
   "_friends_incomingSection": {
     "translation": "Поступившие запросы",
@@ -1160,15 +1164,15 @@
     "sourceHash": "a7d4290cda426f7bdffe100b8e0f969f"
   },
   "_friends_removeConfirm": {
-    "translation": "{{name}} удалить из списка друзей? Это не повлияет на ваши совместные действия.",
-    "sourceHash": "98d7ed9632abab8d41fcc55ae2088310"
+    "translation": "{{name}} удалить из друзей? Общие фильмы не будут затронуты.",
+    "sourceHash": "12e6143d8fbea25808d564d5f3bb9a12"
   },
   "_friends_block": {
     "translation": "Заблокировать",
     "sourceHash": "54307584a46006baad18bd7576e47a46"
   },
   "_friends_blockConfirm": {
-    "translation": "{{name}} заблокировать? В этом случае все ожидающие запросы между вами будут отменены.",
+    "translation": "{{name}} заблокировать? Запросы между вами и {{name}} будут отменены.",
     "sourceHash": "b38234305e2c3296494cb03df8d48e29"
   },
   "_friends_cancel": {
@@ -1192,8 +1196,8 @@
     "sourceHash": "cb7b79b4fdb58177faacf86d6df60eb7"
   },
   "_friends_connectContacts": {
-    "translation": "Подключи свой гид",
-    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+    "translation": "Связать контакты",
+    "sourceHash": "20695a139100825114284d072ec0101f"
   },
   "_friends_actionFailed": {
     "translation": "Операция не удалась. Пожалуйста, попробуйте ещё раз.",
@@ -1208,15 +1212,15 @@
     "sourceHash": "5e166cefe6fe673a2d7de912a24d6c91"
   },
   "_friends_contactChanged": {
-    "translation": "Этот номер больше не принадлежит тому же человеку. Результаты поиска обновляются.",
-    "sourceHash": "7db54c0d7d6eda121d659a4712d2f457"
+    "translation": "Этот номер больше не принадлежит тому же человеку. Список контактов обновляется.",
+    "sourceHash": "d030c6ee418eb544ad9499b9c7469f45"
   },
   "_phoneVerification_changeTitle": {
     "translation": "Изменить номер",
     "sourceHash": "87307e441832c37185cd8de8a93f6536"
   },
   "_phoneVerification_currentNumber": {
-    "translation": "Текущий номер: {{maskedNumber}} . Этот номер будет действовать до тех пор, пока новый номер не будет подтвержден.",
+    "translation": "Текущий номер: {{maskedNumber}}. Этот номер останется связанным до тех пор, пока не будет подтвержден новый номер.",
     "sourceHash": "0b5bc7f1d1386962e4b1761e19f21e0c"
   },
   "_phoneVerification_sameNumber": {
@@ -1224,8 +1228,8 @@
     "sourceHash": "6a81675406b40b89a122becdc9cd7f94"
   },
   "_phoneVerification_changed": {
-    "translation": "Ваш номер обновлен: {{maskedNumber}} . Вы можете повторно подключить свою адресную книгу, чтобы найти своих друзей.",
-    "sourceHash": "74cc70141ac82514fd8daa1738c8b760"
+    "translation": "Номер обновлен: {{maskedNumber}}. Вы можете переподключить свои контакты, чтобы найти новых друзей.",
+    "sourceHash": "a975d1933e764419fc623e7381f6688d"
   },
   "_phoneVerification_done": {
     "translation": "Хорошо",
@@ -1272,7 +1276,7 @@
     "sourceHash": "abffa3e4b9e0dd86508e65aa76f7fb08"
   },
   "_socialSettings_unblockConfirm": {
-    "translation": "{{name}} Снять блокировку этого пользователя?",
+    "translation": "{{name}} блокировка пользователя удалена?",
     "sourceHash": "e9fb307377c0c4c6f823657d7aebf124"
   },
   "_socialSettings_unknownUser": {

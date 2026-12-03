@@ -724,12 +724,12 @@
     "sourceHash": "1aa5ee8ec8d0977e45f077c44156958d"
   },
   "_filmScreen_shareConnectContacts": {
-    "translation": "Collega la guida",
-    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+    "translation": "Collega i tuoi contatti",
+    "sourceHash": "20695a139100825114284d072ec0101f"
   },
   "_phoneVerification_title": {
-    "translation": "Collega la guida",
-    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+    "translation": "Collega i tuoi contatti",
+    "sourceHash": "20695a139100825114284d072ec0101f"
   },
   "_phoneVerification_intro": {
     "translation": "Il tuo numero verrà utilizzato solo per trovare i contatti presenti nella tua rubrica; non è necessario registrarsi. Il codice di verifica ti verrà inviato su WhatsApp a questo numero.",
@@ -768,7 +768,7 @@
     "sourceHash": "4e7e7cbd4bba4db374fa0369a975784e"
   },
   "_phoneVerification_codeSentTo": {
-    "translation": "Inserisci il codice a 6 cifre ricevuto su WhatsApp al numero {{maskedNumber}} .",
+    "translation": "Inserisci il codice 6 cifre inviato a {{maskedNumber}} via WhatsApp.",
     "sourceHash": "7e12527d79c2ac446a006b79944720ce"
   },
   "_phoneVerification_codeEntryHint": {
@@ -780,7 +780,7 @@
     "sourceHash": "0988a8d21efdb429a87019017d13cc3f"
   },
   "_phoneVerification_expiresIn": {
-    "translation": "Periodo di validità del codice: {{time}}",
+    "translation": "Il codice scade in: {{time}}",
     "sourceHash": "1cf62b46abb99d2ae773811780aded88"
   },
   "_phoneVerification_expired": {
@@ -796,7 +796,7 @@
     "sourceHash": "01ce2ca815379a8a837af246dc5c1306"
   },
   "_phoneVerification_resendIn": {
-    "translation": "Invia di nuovo ( {{time}} )",
+    "translation": "Rinvia ({{time}})",
     "sourceHash": "8b0f99644d55d18e72358c905ac15054"
   },
   "_phoneVerification_retry": {
@@ -820,7 +820,7 @@
     "sourceHash": "dbf537e23a9964ab4afe07e302b38d10"
   },
   "_phoneVerification_rateLimited": {
-    "translation": "Sono stati effettuati troppi tentativi. {{time}} Prova di nuovo.",
+    "translation": "Troppi tentativi. Prova di nuovo in {{time}}.",
     "sourceHash": "479c3338e735738fd72d52e5cbddc3f2"
   },
   "_phoneVerification_invalidPhone": {
@@ -860,7 +860,7 @@
     "sourceHash": "27dc8be3a3d9d01d09da106e17d29fb8"
   },
   "_phoneVerification_linked": {
-    "translation": "Numero associato: {{maskedNumber}}",
+    "translation": "Numero collegato: {{maskedNumber}}",
     "sourceHash": "2c05924e36b0b903a31502659625f72e"
   },
   "_contactsAccess_disclosure": {
@@ -868,16 +868,16 @@
     "sourceHash": "1ee87753c40180288ad33a46d8baf82d"
   },
   "_contactsAccess_allow": {
-    "translation": "Concedi l'accesso alla guida",
-    "sourceHash": "0afcbc3e61adfefe8c0a4924f019876f"
+    "translation": "Concedi l'accesso alle persone",
+    "sourceHash": "c2a5e4ac3d69691b3067b1a658eaa94d"
   },
   "_contactsAccess_match": {
-    "translation": "Abbina la guida",
-    "sourceHash": "f0a29b2db1db45cdd54e07b6216719a3"
+    "translation": "Abbina i personaggi",
+    "sourceHash": "721f3dd49469c25ec8f44e28db987b66"
   },
   "_contactsAccess_update": {
-    "translation": "Aggiorna la guida",
-    "sourceHash": "4bbcd1f01008f76b0d8669e1e7bd9aa4"
+    "translation": "Aggiorna i propri contatti",
+    "sourceHash": "7e55012355973f6e33a375f7e6f71c10"
   },
   "_contactsAccess_pick": {
     "translation": "Seleziona le persone",
@@ -900,23 +900,23 @@
     "sourceHash": "51849d3302f2e6b2f01cf36e17a61cc8"
   },
   "_contactsAccess_deniedHint": {
-    "translation": "L'accesso alla rubrica è disattivato. Puoi attivarlo dalle impostazioni oppure selezionare i contatti uno per uno.",
-    "sourceHash": "7049cc0fcecaaa35dc16a2a4c036ac76"
+    "translation": "L'accesso ai contatti è disattivato. Puoi attivarlo dalle impostazioni oppure selezionare i contatti uno per uno.",
+    "sourceHash": "aae870f19ae882e0e55c22164521300a"
   },
   "_contactsAccess_restrictedHint": {
-    "translation": "L'accesso alla rubrica su questo dispositivo è limitato. Puoi selezionare i contatti uno per uno.",
-    "sourceHash": "5deb13b0597b000f6e944f47fa3e3508"
+    "translation": "L'accesso ai contatti su questo dispositivo è limitato. Puoi selezionare i contatti uno per uno.",
+    "sourceHash": "5bd9e2c3f36fb6e9f1ccf951a86d3f7a"
   },
   "_contactsAccess_limitedHint": {
     "translation": "Vengono utilizzati solo i contatti che hai condiviso.",
     "sourceHash": "c7152c1604f42bb20797c5b2b4f90f6d"
   },
   "_contactsAccess_found": {
-    "translation": "Nella tua rubrica è stato trovato l'utente FilmCam36.",
-    "sourceHash": "61584f280c78c2c38a221d2f0477fa7d"
+    "translation": "{{count}} utenti FilmCam36 trovati ini contatti.",
+    "sourceHash": "0a377fa8fdab084f17eaa1d9a8fb8839"
   },
   "_contactsAccess_partial": {
-    "translation": "{{count}} Il numero non è stato riconosciuto. Puoi riprovare.",
+    "translation": "{{count}} numeri non corrispondenti. Prova di nuovo.",
     "sourceHash": "d6faac9bf3a8a9e57a057fefe9f455e1"
   },
   "_contactsAccess_phoneRequired": {
@@ -928,7 +928,7 @@
     "sourceHash": "0e9231647b1304560f9888d4bd297ed0"
   },
   "_contactsAccess_countryConfirm": {
-    "translation": "I numeri registrati senza codice paese {{country}} saranno accettati e abbinati. Non saranno inclusi i numeri non validi in questo paese.",
+    "translation": "I numeri senza codice paese verranno corrisposti con i numeri {{country}}. I numeri non validi per i paesi selezionati non verranno inclusi.",
     "sourceHash": "d8b34e2dcf403be2714466af7c15da18"
   },
   "_contactsAccess_confirm": {
@@ -940,11 +940,11 @@
     "sourceHash": "bf814f7c632e88e19215ef4a5cdce4db"
   },
   "_contactsAccess_countryApplied": {
-    "translation": "I numeri privi di codice paese sono stati associati al numero {{country}} .",
+    "translation": "I numeri senza codice paese sono stati corrisposti con i numeri {{country}}.",
     "sourceHash": "f432b95d66de96c1576e3ea968cb12ae"
   },
   "_contactsAccess_ambiguous": {
-    "translation": "{{count}} non hanno il codice paese. Se selezioni i paesi, anche questi numeri verranno abbinati.",
+    "translation": "{{count}} numeri non hanno codice paese. Se selezioni paesi, questi numeri verranno anche corrisposti.",
     "sourceHash": "f97f177fbbcdb514c200068a5953bca3"
   },
   "_contactsAccess_chooseCountry": {
@@ -972,12 +972,16 @@
     "sourceHash": "0094b2c113e0fc517465cc905bb90275"
   },
   "_contactsAccess_invalidForCountry": {
-    "translation": "{{count}} numero {{country}} non è valido, il Paese non è stato selezionato.",
+    "translation": "{{count}} numeri non sono validi per i paesi selezionati.",
     "sourceHash": "d74aebe68aa9b84a9c8d5f41d4c27d65"
   },
   "_contactsAccess_nationalCompleted": {
-    "translation": "Il numero {{count}} , privo di codice paese, è stato associato ai paesi da te selezionati.",
+    "translation": "{{count}} numeri senza codice paese sono stati corrisposti con i paesi selezionati.",
     "sourceHash": "06e5b4c2954d5bb89bc5adb6d6919209"
+  },
+  "_contacts_edit": {
+    "translation": "Modifica i contatti",
+    "sourceHash": "d1cbd96decb21abde1c242bd02c1c890"
   },
   "_friends_invitationsTab": {
     "translation": "Inviti",
@@ -996,20 +1000,20 @@
     "sourceHash": "8b777ebcc5034ce0fe96dd154bcb370e"
   },
   "_invite_whatsappMessage": {
-    "translation": "Ti invito a partecipare alla mia attività su FilmCam36: {{link}}",
-    "sourceHash": "89e64ddaef9f2e88d055dabfda66aa81"
+    "translation": "Ti invito a vedere il mio film su FilmCam36: {{link}}",
+    "sourceHash": "30d28eab012cbb2450359e3dd4b4b7fe"
   },
   "_invite_pickNumber": {
     "translation": "A quale numero vuoi inviare l'invito?",
     "sourceHash": "c96b533009ac9f8d525bf7d89eff5325"
   },
   "_invite_send": {
-    "translation": "Invia invito ( {{count}} )",
+    "translation": "Invia invito ({{count}})",
     "sourceHash": "fb475acfea1558202f4b7bdd894f5638"
   },
   "_invite_ownerOnly": {
-    "translation": "All'interno dell'app, l'invito può essere inviato solo dal proprietario dell'attività. Puoi invitare gli altri tramite un link.",
-    "sourceHash": "1cd25407169fdf87abf5a770f7d3bc69"
+    "translation": "All'interno dell'app, gli inviti possono essere inviati solo dal proprietario del filmato. Puoi invitare gli altri tramite link.",
+    "sourceHash": "c63c0dc1f65999527fbaca81dfa6060c"
   },
   "_invite_sent": {
     "translation": "Gli inviti sono stati inviati.",
@@ -1024,8 +1028,8 @@
     "sourceHash": "1f31ea2b4bd0650956940a6607bca078"
   },
   "_invite_contactChanged": {
-    "translation": "Il numero non appartiene più alla stessa persona, la selezione è stata rimossa. I risultati della rubrica vengono aggiornati.",
-    "sourceHash": "7a62eeb70431d01df06e347894326bfb"
+    "translation": "Un numero non appartiene più alla stessa persona, la selezione è stata rimossa. I risultati relativi alle persone vengono aggiornati.",
+    "sourceHash": "bb743a0a59fa80ba1deb2a9fc55aa415"
   },
   "_invite_status_sent": {
     "translation": "L'invito è stato inviato",
@@ -1048,15 +1052,15 @@
     "sourceHash": "87c68b4e7def2cf7d63e319fa2ab0b7d"
   },
   "_invitations_incomingSection": {
-    "translation": "Inviti alle attività ricevuti",
-    "sourceHash": "495222abe8b45323d7365bb79bd6a45f"
+    "translation": "Inviti a vedere film",
+    "sourceHash": "93c0213e71bab4b0cb1a81d992c387eb"
   },
   "_invitations_incomingEmpty": {
-    "translation": "Non ci sono inviti ad attività in arrivo.",
-    "sourceHash": "e63db1d4e1a8d4cd41ed28d092947c06"
+    "translation": "Non hai ricevuto alcun invito per il film.",
+    "sourceHash": "836370a6b164e2b8877de05df964c092"
   },
   "_invitations_from": {
-    "translation": "{{name}} ha invitato",
+    "translation": "{{name}} ti ha invitato",
     "sourceHash": "cdfe1f120c69dbab6f0dbe5f11cf78c1"
   },
   "_invitations_join": {
@@ -1108,16 +1112,16 @@
     "sourceHash": "f8b1e82366d7c4aec434115ca80bef1a"
   },
   "_friends_contactsSection": {
-    "translation": "Gli utenti presenti nella sua rubrica",
-    "sourceHash": "ffd5fb396f7f95deaa416841c1f39c64"
+    "translation": "Gli utenti del proprio account",
+    "sourceHash": "15064a178ecfcc0ea2cd9165fe45dfa4"
   },
   "_friends_contactsEmpty": {
-    "translation": "Non è stato trovato nessuno che tu possa aggiungere come amico nella tua rubrica.",
-    "sourceHash": "4a5fac15771f9075918b5d107aa0dcba"
+    "translation": "Non è stato trovato nessuno tra i tuoi contatti che tu possa aggiungere come amico.",
+    "sourceHash": "8f33e6104f352ebbdb98f5e49b076fdc"
   },
   "_friends_contactsHint": {
-    "translation": "Trova i tuoi amici che utilizzano FilmCam36 collegando la tua guida.",
-    "sourceHash": "86bfcc10dd173afa2d4867344f68670d"
+    "translation": "Trova i tuoi amici che utilizzano FilmCam36 collegando i tuoi contatti.",
+    "sourceHash": "d0c8acd5738ad8779fcbfaf2cbec60ef"
   },
   "_friends_incomingSection": {
     "translation": "Richieste ricevute",
@@ -1160,15 +1164,15 @@
     "sourceHash": "a7d4290cda426f7bdffe100b8e0f969f"
   },
   "_friends_removeConfirm": {
-    "translation": "{{name}} Vuoi che venga rimosso dalla tua lista di amici? Le vostre attività comuni non ne risentiranno.",
-    "sourceHash": "98d7ed9632abab8d41fcc55ae2088310"
+    "translation": "{{name}} eliminare da amici? Le pellicole condivise non saranno influenzate.",
+    "sourceHash": "12e6143d8fbea25808d564d5f3bb9a12"
   },
   "_friends_block": {
     "translation": "Blocca",
     "sourceHash": "54307584a46006baad18bd7576e47a46"
   },
   "_friends_blockConfirm": {
-    "translation": "{{name}} Volete disattivarlo? Le richieste in sospeso tra di voi verranno annullate.",
+    "translation": "{{name}} bloccare? Le richieste in sospeso tra voi saranno annullate.",
     "sourceHash": "b38234305e2c3296494cb03df8d48e29"
   },
   "_friends_cancel": {
@@ -1192,8 +1196,8 @@
     "sourceHash": "cb7b79b4fdb58177faacf86d6df60eb7"
   },
   "_friends_connectContacts": {
-    "translation": "Collega la guida",
-    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+    "translation": "Collega i tuoi contatti",
+    "sourceHash": "20695a139100825114284d072ec0101f"
   },
   "_friends_actionFailed": {
     "translation": "L'operazione non è stata completata. Riprova, per favore.",
@@ -1208,15 +1212,15 @@
     "sourceHash": "5e166cefe6fe673a2d7de912a24d6c91"
   },
   "_friends_contactChanged": {
-    "translation": "Questo numero non appartiene più alla stessa persona. I risultati della rubrica vengono aggiornati.",
-    "sourceHash": "7db54c0d7d6eda121d659a4712d2f457"
+    "translation": "Questo numero non appartiene più alla stessa persona. L'elenco dei contatti viene aggiornato.",
+    "sourceHash": "d030c6ee418eb544ad9499b9c7469f45"
   },
   "_phoneVerification_changeTitle": {
     "translation": "Cambia il numero",
     "sourceHash": "87307e441832c37185cd8de8a93f6536"
   },
   "_phoneVerification_currentNumber": {
-    "translation": "Numero attuale: {{maskedNumber}} . Questo numero rimarrà attivo fino alla verifica del nuovo numero.",
+    "translation": "Numero corrente: {{maskedNumber}}. Questo numero rimarrà collegato fino alla verifica del nuovo numero.",
     "sourceHash": "0b5bc7f1d1386962e4b1761e19f21e0c"
   },
   "_phoneVerification_sameNumber": {
@@ -1224,8 +1228,8 @@
     "sourceHash": "6a81675406b40b89a122becdc9cd7f94"
   },
   "_phoneVerification_changed": {
-    "translation": "Il tuo numero è stato aggiornato: {{maskedNumber}} . Puoi ricollegare la tua rubrica per trovare i tuoi amici.",
-    "sourceHash": "74cc70141ac82514fd8daa1738c8b760"
+    "translation": "Numero aggiornato: {{maskedNumber}}. Puoi riconnetere i tuoi contatti per trovare nuovi amici.",
+    "sourceHash": "a975d1933e764419fc623e7381f6688d"
   },
   "_phoneVerification_done": {
     "translation": "Va bene",
@@ -1272,7 +1276,7 @@
     "sourceHash": "abffa3e4b9e0dd86508e65aa76f7fb08"
   },
   "_socialSettings_unblockConfirm": {
-    "translation": "{{name}} : si desidera sbloccare l'utente?",
+    "translation": "{{name}} blocco utente eliminato?",
     "sourceHash": "e9fb307377c0c4c6f823657d7aebf124"
   },
   "_socialSettings_unknownUser": {

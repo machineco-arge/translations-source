@@ -724,12 +724,12 @@
     "sourceHash": "1aa5ee8ec8d0977e45f077c44156958d"
   },
   "_filmScreen_shareConnectContacts": {
-    "translation": "가이드 연결하기",
-    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+    "translation": "사용자 연결",
+    "sourceHash": "20695a139100825114284d072ec0101f"
   },
   "_phoneVerification_title": {
-    "translation": "가이드 연결하기",
-    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+    "translation": "사용자 연결",
+    "sourceHash": "20695a139100825114284d072ec0101f"
   },
   "_phoneVerification_intro": {
     "translation": "이 번호는 연락처 목록에 있는 사람들과만 연결하는 데 사용되며, 별도로 가입할 필요는 없습니다. 인증 코드는 WhatsApp을 통해 이 번호로 전송됩니다.",
@@ -768,7 +768,7 @@
     "sourceHash": "4e7e7cbd4bba4db374fa0369a975784e"
   },
   "_phoneVerification_codeSentTo": {
-    "translation": "{{maskedNumber}} 번호로 WhatsApp을 통해 전송된 6자리 코드를 입력하세요.",
+    "translation": "{{maskedNumber}} 번호로 전송된 6자리 코드를 입력하세요.",
     "sourceHash": "7e12527d79c2ac446a006b79944720ce"
   },
   "_phoneVerification_codeEntryHint": {
@@ -780,7 +780,7 @@
     "sourceHash": "0988a8d21efdb429a87019017d13cc3f"
   },
   "_phoneVerification_expiresIn": {
-    "translation": "코드 유효 기간: {{time}}",
+    "translation": "코드 만료 시간: {{time}}",
     "sourceHash": "1cf62b46abb99d2ae773811780aded88"
   },
   "_phoneVerification_expired": {
@@ -796,7 +796,7 @@
     "sourceHash": "01ce2ca815379a8a837af246dc5c1306"
   },
   "_phoneVerification_resendIn": {
-    "translation": "다시 보내기 ( {{time}} )",
+    "translation": "재전송 ({{time}})",
     "sourceHash": "8b0f99644d55d18e72358c905ac15054"
   },
   "_phoneVerification_retry": {
@@ -820,7 +820,7 @@
     "sourceHash": "dbf537e23a9964ab4afe07e302b38d10"
   },
   "_phoneVerification_rateLimited": {
-    "translation": "시도가 너무 많이 이루어졌습니다. {{time}} 나중에 다시 시도해 주세요.",
+    "translation": "너무 많은 시도. {{time}} 후에 다시 시도하세요.",
     "sourceHash": "479c3338e735738fd72d52e5cbddc3f2"
   },
   "_phoneVerification_invalidPhone": {
@@ -860,7 +860,7 @@
     "sourceHash": "27dc8be3a3d9d01d09da106e17d29fb8"
   },
   "_phoneVerification_linked": {
-    "translation": "연동 번호: {{maskedNumber}}",
+    "translation": "연결된 번호: {{maskedNumber}}",
     "sourceHash": "2c05924e36b0b903a31502659625f72e"
   },
   "_contactsAccess_disclosure": {
@@ -868,16 +868,16 @@
     "sourceHash": "1ee87753c40180288ad33a46d8baf82d"
   },
   "_contactsAccess_allow": {
-    "translation": "가이드에 대한 액세스 권한 부여",
-    "sourceHash": "0afcbc3e61adfefe8c0a4924f019876f"
+    "translation": "해당 사용자에게 접근 권한을 부여하세요",
+    "sourceHash": "c2a5e4ac3d69691b3067b1a658eaa94d"
   },
   "_contactsAccess_match": {
-    "translation": "가이드 매칭",
-    "sourceHash": "f0a29b2db1db45cdd54e07b6216719a3"
+    "translation": "사용자 매칭",
+    "sourceHash": "721f3dd49469c25ec8f44e28db987b66"
   },
   "_contactsAccess_update": {
-    "translation": "가이드 업데이트",
-    "sourceHash": "4bbcd1f01008f76b0d8669e1e7bd9aa4"
+    "translation": "사용자 정보 업데이트",
+    "sourceHash": "7e55012355973f6e33a375f7e6f71c10"
   },
   "_contactsAccess_pick": {
     "translation": "사람 선택하기",
@@ -900,23 +900,23 @@
     "sourceHash": "51849d3302f2e6b2f01cf36e17a61cc8"
   },
   "_contactsAccess_deniedHint": {
-    "translation": "연락처 액세스가 비활성화되어 있습니다. 설정에서 활성화하거나 연락처를 하나씩 선택할 수 있습니다.",
-    "sourceHash": "7049cc0fcecaaa35dc16a2a4c036ac76"
+    "translation": "연락처에 대한 접근이 차단되어 있습니다. 설정에서 허용하거나 연락처를 하나씩 선택할 수 있습니다.",
+    "sourceHash": "aae870f19ae882e0e55c22164521300a"
   },
   "_contactsAccess_restrictedHint": {
-    "translation": "이 기기에서는 주소록에 대한 접근이 제한되어 있습니다. 연락처를 하나씩 선택할 수 있습니다.",
-    "sourceHash": "5deb13b0597b000f6e944f47fa3e3508"
+    "translation": "이 기기에서는 연락처에 대한 접근이 제한되어 있습니다. 연락처를 하나씩 선택할 수 있습니다.",
+    "sourceHash": "5bd9e2c3f36fb6e9f1ccf951a86d3f7a"
   },
   "_contactsAccess_limitedHint": {
     "translation": "공유한 사람만 사용할 수 있습니다.",
     "sourceHash": "c7152c1604f42bb20797c5b2b4f90f6d"
   },
   "_contactsAccess_found": {
-    "translation": "가이드에서 {{count}} FilmCam36 사용자가 발견되었습니다.",
-    "sourceHash": "61584f280c78c2c38a221d2f0477fa7d"
+    "translation": "{{count}} FilmCam36 사용자가 연락처에 있습니다.",
+    "sourceHash": "0a377fa8fdab084f17eaa1d9a8fb8839"
   },
   "_contactsAccess_partial": {
-    "translation": "{{count}} 번호를 일치시킬 수 없습니다. 다시 시도해 보세요.",
+    "translation": "{{count}} 번호가 일치하지 않습니다. 다시 시도하세요.",
     "sourceHash": "d6faac9bf3a8a9e57a057fefe9f455e1"
   },
   "_contactsAccess_phoneRequired": {
@@ -928,7 +928,7 @@
     "sourceHash": "0e9231647b1304560f9888d4bd297ed0"
   },
   "_contactsAccess_countryConfirm": {
-    "translation": "국가 코드 없이 등록된 번호는 {{country}} 번호로 인정되어 매칭됩니다. 해당 국가에서 유효하지 않은 번호는 포함되지 않습니다.",
+    "translation": "국가 코드가 없는 번호는 {{country}} 번호와 일치합니다. 선택한 국가에서 무효한 번호는 포함되지 않습니다.",
     "sourceHash": "d8b34e2dcf403be2714466af7c15da18"
   },
   "_contactsAccess_confirm": {
@@ -940,11 +940,11 @@
     "sourceHash": "bf814f7c632e88e19215ef4a5cdce4db"
   },
   "_contactsAccess_countryApplied": {
-    "translation": "국가 코드가 없는 번호는 {{country}} 번호로 매칭되었습니다.",
+    "translation": "국가 코드가 없는 번호는 {{country}} 번호와 일치했습니다.",
     "sourceHash": "f432b95d66de96c1576e3ea968cb12ae"
   },
   "_contactsAccess_ambiguous": {
-    "translation": "{{count}} 번호에 국가 코드가 없습니다. 국가를 선택하면 이 번호들도 매칭됩니다.",
+    "translation": "{{count}} 번호에 국가 코드가 없습니다. 국가를 선택하면 이 번호도 일치합니다.",
     "sourceHash": "f97f177fbbcdb514c200068a5953bca3"
   },
   "_contactsAccess_chooseCountry": {
@@ -972,12 +972,16 @@
     "sourceHash": "0094b2c113e0fc517465cc905bb90275"
   },
   "_contactsAccess_invalidForCountry": {
-    "translation": "{{count}} 번호 {{country}} 에는 적용되지 않으며, 국가가 선택되지 않았습니다.",
+    "translation": "{{count}} 번호는 선택한 국가에서 무효합니다.",
     "sourceHash": "d74aebe68aa9b84a9c8d5f41d4c27d65"
   },
   "_contactsAccess_nationalCompleted": {
-    "translation": "국가 코드가 없는 {{count}} 번호가, 귀하가 선택한 국가들과 매칭되었습니다.",
+    "translation": "국가 코드가 없는 {{count}} 번호는 선택한 국가와 일치했습니다.",
     "sourceHash": "06e5b4c2954d5bb89bc5adb6d6919209"
+  },
+  "_contacts_edit": {
+    "translation": "사람들 정리하기",
+    "sourceHash": "d1cbd96decb21abde1c242bd02c1c890"
   },
   "_friends_invitationsTab": {
     "translation": "초대장",
@@ -996,20 +1000,20 @@
     "sourceHash": "8b777ebcc5034ce0fe96dd154bcb370e"
   },
   "_invite_whatsappMessage": {
-    "translation": "FilmCam36에서 제가 진행하는 활동에 여러분을 초대합니다: {{link}}",
-    "sourceHash": "89e64ddaef9f2e88d055dabfda66aa81"
+    "translation": "FilmCam36에서 제 영화에 여러분을 초대합니다: {{link}}",
+    "sourceHash": "30d28eab012cbb2450359e3dd4b4b7fe"
   },
   "_invite_pickNumber": {
     "translation": "초대장을 어느 번호로 보내시겠습니까?",
     "sourceHash": "c96b533009ac9f8d525bf7d89eff5325"
   },
   "_invite_send": {
-    "translation": "초대장 보내기 ( {{count}} )",
+    "translation": "초대 보내기 ({{count}})",
     "sourceHash": "fb475acfea1558202f4b7bdd894f5638"
   },
   "_invite_ownerOnly": {
-    "translation": "앱 내에서 초대장은 해당 활동의 소유자만 보낼 수 있습니다. 링크를 통해 초대할 수 있습니다.",
-    "sourceHash": "1cd25407169fdf87abf5a770f7d3bc69"
+    "translation": "앱 내에서 초대장은 영화 소유자만 보낼 수 있습니다. 링크를 통해 초대할 수 있습니다.",
+    "sourceHash": "c63c0dc1f65999527fbaca81dfa6060c"
   },
   "_invite_sent": {
     "translation": "초대장이 발송되었습니다.",
@@ -1024,8 +1028,8 @@
     "sourceHash": "1f31ea2b4bd0650956940a6607bca078"
   },
   "_invite_contactChanged": {
-    "translation": "해당 번호는 더 이상 같은 사람에게 속하지 않으며, 선택이 해제되었습니다. 주소록 검색 결과가 새로고침 중입니다.",
-    "sourceHash": "7a62eeb70431d01df06e347894326bfb"
+    "translation": "해당 번호는 더 이상 같은 사람에게 속하지 않으며, 선택이 해제되었습니다. 연락처 목록이 새로고침되고 있습니다.",
+    "sourceHash": "bb743a0a59fa80ba1deb2a9fc55aa415"
   },
   "_invite_status_sent": {
     "translation": "초대가 발송되었습니다",
@@ -1048,15 +1052,15 @@
     "sourceHash": "87c68b4e7def2cf7d63e319fa2ab0b7d"
   },
   "_invitations_incomingSection": {
-    "translation": "수신된 활동 초대장",
-    "sourceHash": "495222abe8b45323d7365bb79bd6a45f"
+    "translation": "수신된 영화 초청장",
+    "sourceHash": "93c0213e71bab4b0cb1a81d992c387eb"
   },
   "_invitations_incomingEmpty": {
-    "translation": "수신된 활동 초대장이 없습니다.",
-    "sourceHash": "e63db1d4e1a8d4cd41ed28d092947c06"
+    "translation": "영화 관람 초대장이 없습니다.",
+    "sourceHash": "836370a6b164e2b8877de05df964c092"
   },
   "_invitations_from": {
-    "translation": "{{name}} 가 초대했습니다",
+    "translation": "{{name}} 님이 초대했습니다",
     "sourceHash": "cdfe1f120c69dbab6f0dbe5f11cf78c1"
   },
   "_invitations_join": {
@@ -1108,16 +1112,16 @@
     "sourceHash": "f8b1e82366d7c4aec434115ca80bef1a"
   },
   "_friends_contactsSection": {
-    "translation": "가이드에 등록된 사용자들",
-    "sourceHash": "ffd5fb396f7f95deaa416841c1f39c64"
+    "translation": "해당 계정의 사용자들",
+    "sourceHash": "15064a178ecfcc0ea2cd9165fe45dfa4"
   },
   "_friends_contactsEmpty": {
-    "translation": "네 연락처 목록에서 친구로 추가할 수 있는 사람이 없습니다.",
-    "sourceHash": "4a5fac15771f9075918b5d107aa0dcba"
+    "translation": "이 사람의 친구 목록에서 친구로 추가할 수 있는 사람이 없습니다.",
+    "sourceHash": "8f33e6104f352ebbdb98f5e49b076fdc"
   },
   "_friends_contactsHint": {
-    "translation": "연락처를 연동하여 FilmCam36을 사용하는 친구들을 찾아보세요.",
-    "sourceHash": "86bfcc10dd173afa2d4867344f68670d"
+    "translation": "친구들을 태그하여 FilmCam36을 사용하는 친구들을 찾아보세요.",
+    "sourceHash": "d0c8acd5738ad8779fcbfaf2cbec60ef"
   },
   "_friends_incomingSection": {
     "translation": "수신된 요청",
@@ -1160,15 +1164,15 @@
     "sourceHash": "a7d4290cda426f7bdffe100b8e0f969f"
   },
   "_friends_removeConfirm": {
-    "translation": "{{name}} 친구 목록에서 삭제하시겠습니까? 공동 활동에는 영향을 미치지 않습니다.",
-    "sourceHash": "98d7ed9632abab8d41fcc55ae2088310"
+    "translation": "{{name}} 친구에서 제거하시겠습니까? 공유 필름에는 영향이 없습니다.",
+    "sourceHash": "12e6143d8fbea25808d564d5f3bb9a12"
   },
   "_friends_block": {
     "translation": "차단",
     "sourceHash": "54307584a46006baad18bd7576e47a46"
   },
   "_friends_blockConfirm": {
-    "translation": "{{name}} 차단하시겠습니까? 현재 대기 중인 요청이 모두 취소됩니다.",
+    "translation": "{{name}} 친구를 차단하시겠습니까? 당신과 {{name}} 사이의 보류 중인 요청은 취소됩니다.",
     "sourceHash": "b38234305e2c3296494cb03df8d48e29"
   },
   "_friends_cancel": {
@@ -1192,8 +1196,8 @@
     "sourceHash": "cb7b79b4fdb58177faacf86d6df60eb7"
   },
   "_friends_connectContacts": {
-    "translation": "가이드 연결하기",
-    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+    "translation": "사용자 연결",
+    "sourceHash": "20695a139100825114284d072ec0101f"
   },
   "_friends_actionFailed": {
     "translation": "처리가 완료되지 않았습니다. 다시 시도해 주세요.",
@@ -1208,15 +1212,15 @@
     "sourceHash": "5e166cefe6fe673a2d7de912a24d6c91"
   },
   "_friends_contactChanged": {
-    "translation": "이 번호는 더 이상 같은 사람의 것이 아닙니다. 주소록 검색 결과가 새로고침되고 있습니다.",
-    "sourceHash": "7db54c0d7d6eda121d659a4712d2f457"
+    "translation": "이 번호는 더 이상 같은 사람의 것이 아닙니다. 연락처 목록이 새로 고쳐지고 있습니다.",
+    "sourceHash": "d030c6ee418eb544ad9499b9c7469f45"
   },
   "_phoneVerification_changeTitle": {
     "translation": "번호 변경",
     "sourceHash": "87307e441832c37185cd8de8a93f6536"
   },
   "_phoneVerification_currentNumber": {
-    "translation": "현재 번호: {{maskedNumber}} . 새 번호가 확인될 때까지 이 번호가 유지됩니다.",
+    "translation": "현재 번호: {{maskedNumber}}。이 번호는 새 번호가 확인될 때까지 연결된 상태로 유지됩니다.",
     "sourceHash": "0b5bc7f1d1386962e4b1761e19f21e0c"
   },
   "_phoneVerification_sameNumber": {
@@ -1224,8 +1228,8 @@
     "sourceHash": "6a81675406b40b89a122becdc9cd7f94"
   },
   "_phoneVerification_changed": {
-    "translation": "번호가 업데이트되었습니다: {{maskedNumber}} . 친구를 찾으려면 주소록을 다시 연동할 수 있습니다.",
-    "sourceHash": "74cc70141ac82514fd8daa1738c8b760"
+    "translation": "번호가 업데이트되었습니다: {{maskedNumber}}。새 친구를 찾기 위해 연락처를 다시 연결할 수 있습니다.",
+    "sourceHash": "a975d1933e764419fc623e7381f6688d"
   },
   "_phoneVerification_done": {
     "translation": "알겠습니다",
@@ -1272,7 +1276,7 @@
     "sourceHash": "abffa3e4b9e0dd86508e65aa76f7fb08"
   },
   "_socialSettings_unblockConfirm": {
-    "translation": "{{name}} 사용자의 차단 해제를 원하십니까?",
+    "translation": "{{name}} 사용자의 차단이 해제되었습니까?",
     "sourceHash": "e9fb307377c0c4c6f823657d7aebf124"
   },
   "_socialSettings_unknownUser": {

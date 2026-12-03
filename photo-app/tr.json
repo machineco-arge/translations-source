@@ -724,12 +724,12 @@
     "sourceHash": "1aa5ee8ec8d0977e45f077c44156958d"
   },
   "_filmScreen_shareConnectContacts": {
-    "translation": "Rehberini bağla",
-    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+    "translation": "Kişilerini bağla",
+    "sourceHash": "20695a139100825114284d072ec0101f"
   },
   "_phoneVerification_title": {
-    "translation": "Rehberini bağla",
-    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+    "translation": "Kişilerini bağla",
+    "sourceHash": "20695a139100825114284d072ec0101f"
   },
   "_phoneVerification_intro": {
     "translation": "Numaran yalnızca rehberindeki kişilerle eşleşmek için kullanılır, kayıt olman gerekmez. Doğrulama kodu bu numaraya WhatsApp üzerinden gönderilecek.",
@@ -868,16 +868,16 @@
     "sourceHash": "1ee87753c40180288ad33a46d8baf82d"
   },
   "_contactsAccess_allow": {
-    "translation": "Rehbere erişim ver",
-    "sourceHash": "0afcbc3e61adfefe8c0a4924f019876f"
+    "translation": "Kişilerine erişim ver",
+    "sourceHash": "c2a5e4ac3d69691b3067b1a658eaa94d"
   },
   "_contactsAccess_match": {
-    "translation": "Rehberi eşleştir",
-    "sourceHash": "f0a29b2db1db45cdd54e07b6216719a3"
+    "translation": "Kişilerini eşleştir",
+    "sourceHash": "721f3dd49469c25ec8f44e28db987b66"
   },
   "_contactsAccess_update": {
-    "translation": "Rehberi güncelle",
-    "sourceHash": "4bbcd1f01008f76b0d8669e1e7bd9aa4"
+    "translation": "Kişilerini güncelle",
+    "sourceHash": "7e55012355973f6e33a375f7e6f71c10"
   },
   "_contactsAccess_pick": {
     "translation": "Kişileri seç",
@@ -900,20 +900,20 @@
     "sourceHash": "51849d3302f2e6b2f01cf36e17a61cc8"
   },
   "_contactsAccess_deniedHint": {
-    "translation": "Rehber erişimi kapalı. Ayarlardan açabilir ya da kişileri tek tek seçebilirsin.",
-    "sourceHash": "7049cc0fcecaaa35dc16a2a4c036ac76"
+    "translation": "Kişilerine erişimi kapalı. Ayarlardan açabilir ya da kişileri tek tek seçebilirsin.",
+    "sourceHash": "aae870f19ae882e0e55c22164521300a"
   },
   "_contactsAccess_restrictedHint": {
-    "translation": "Rehber erişimi bu cihazda kısıtlı. Kişileri tek tek seçebilirsin.",
-    "sourceHash": "5deb13b0597b000f6e944f47fa3e3508"
+    "translation": "Kişilerine erişimi bu cihazda kısıtlı. Kişileri tek tek seçebilirsin.",
+    "sourceHash": "5bd9e2c3f36fb6e9f1ccf951a86d3f7a"
   },
   "_contactsAccess_limitedHint": {
     "translation": "Yalnızca paylaştığın kişiler kullanılır.",
     "sourceHash": "c7152c1604f42bb20797c5b2b4f90f6d"
   },
   "_contactsAccess_found": {
-    "translation": "Rehberinde {{count}} FilmCam36 kullanıcısı bulundu.",
-    "sourceHash": "61584f280c78c2c38a221d2f0477fa7d"
+    "translation": "Kişilerinde {{count}} FilmCam36 kullanıcısı bulundu.",
+    "sourceHash": "0a377fa8fdab084f17eaa1d9a8fb8839"
   },
   "_contactsAccess_partial": {
     "translation": "{{count}} numara eşleştirilemedi. Tekrar deneyebilirsin.",
@@ -979,6 +979,10 @@
     "translation": "Ülke kodu olmayan {{count}} numara, seçtiğin ülkelerle eşleştirildi.",
     "sourceHash": "06e5b4c2954d5bb89bc5adb6d6919209"
   },
+  "_contacts_edit": {
+    "translation": "Kişileri düzenle",
+    "sourceHash": "d1cbd96decb21abde1c242bd02c1c890"
+  },
   "_friends_invitationsTab": {
     "translation": "Davetler",
     "sourceHash": "bf7620162488b14cb7d0f50bf053745b"
@@ -996,8 +1000,8 @@
     "sourceHash": "8b777ebcc5034ce0fe96dd154bcb370e"
   },
   "_invite_whatsappMessage": {
-    "translation": "Seni FilmCam36'da aktiviteme davet ediyorum: {{link}}",
-    "sourceHash": "89e64ddaef9f2e88d055dabfda66aa81"
+    "translation": "Seni FilmCam36'da filmime davet ediyorum: {{link}}",
+    "sourceHash": "30d28eab012cbb2450359e3dd4b4b7fe"
   },
   "_invite_pickNumber": {
     "translation": "Daveti hangi numaraya göndermek istersin?",
@@ -1008,8 +1012,8 @@
     "sourceHash": "fb475acfea1558202f4b7bdd894f5638"
   },
   "_invite_ownerOnly": {
-    "translation": "Uygulama içinden davet yalnızca aktivitenin sahibi tarafından gönderilebilir. Bağlantıyla davet edebilirsin.",
-    "sourceHash": "1cd25407169fdf87abf5a770f7d3bc69"
+    "translation": "Uygulama içinden davet yalnızca flim sahibi tarafından gönderilebilir. Bağlantıyla davet edebilirsin.",
+    "sourceHash": "c63c0dc1f65999527fbaca81dfa6060c"
   },
   "_invite_sent": {
     "translation": "Davetler gönderildi.",
@@ -1024,8 +1028,8 @@
     "sourceHash": "1f31ea2b4bd0650956940a6607bca078"
   },
   "_invite_contactChanged": {
-    "translation": "Bir numara artık aynı kişiye ait değil, seçimi kaldırıldı. Rehber sonuçları yenileniyor.",
-    "sourceHash": "7a62eeb70431d01df06e347894326bfb"
+    "translation": "Bir numara artık aynı kişiye ait değil, seçimi kaldırıldı. Kişiler sonuçları yenileniyor.",
+    "sourceHash": "bb743a0a59fa80ba1deb2a9fc55aa415"
   },
   "_invite_status_sent": {
     "translation": "Davet gönderildi",
@@ -1048,12 +1052,12 @@
     "sourceHash": "87c68b4e7def2cf7d63e319fa2ab0b7d"
   },
   "_invitations_incomingSection": {
-    "translation": "Gelen aktivite davetleri",
-    "sourceHash": "495222abe8b45323d7365bb79bd6a45f"
+    "translation": "Gelen film davetleri",
+    "sourceHash": "93c0213e71bab4b0cb1a81d992c387eb"
   },
   "_invitations_incomingEmpty": {
-    "translation": "Gelen aktivite davetin yok.",
-    "sourceHash": "e63db1d4e1a8d4cd41ed28d092947c06"
+    "translation": "Gelen film davetin yok.",
+    "sourceHash": "836370a6b164e2b8877de05df964c092"
   },
   "_invitations_from": {
     "translation": "{{name}} davet etti",
@@ -1108,16 +1112,16 @@
     "sourceHash": "f8b1e82366d7c4aec434115ca80bef1a"
   },
   "_friends_contactsSection": {
-    "translation": "Rehberindeki kullanıcılar",
-    "sourceHash": "ffd5fb396f7f95deaa416841c1f39c64"
+    "translation": "Kişilerindeki kullanıcılar",
+    "sourceHash": "15064a178ecfcc0ea2cd9165fe45dfa4"
   },
   "_friends_contactsEmpty": {
-    "translation": "Rehberinde arkadaş olarak ekleyebileceğin kimse bulunamadı.",
-    "sourceHash": "4a5fac15771f9075918b5d107aa0dcba"
+    "translation": "Kişilerinde arkadaş olarak ekleyebileceğin kimse bulunamadı.",
+    "sourceHash": "8f33e6104f352ebbdb98f5e49b076fdc"
   },
   "_friends_contactsHint": {
-    "translation": "Rehberini bağlayarak FilmCam36 kullanan arkadaşlarını bul.",
-    "sourceHash": "86bfcc10dd173afa2d4867344f68670d"
+    "translation": "Kişilerini bağlayarak FilmCam36 kullanan arkadaşlarını bul.",
+    "sourceHash": "d0c8acd5738ad8779fcbfaf2cbec60ef"
   },
   "_friends_incomingSection": {
     "translation": "Gelen istekler",
@@ -1160,8 +1164,8 @@
     "sourceHash": "a7d4290cda426f7bdffe100b8e0f969f"
   },
   "_friends_removeConfirm": {
-    "translation": "{{name}} arkadaşlarından çıkarılsın mı? Ortak aktiviteleriniz etkilenmez.",
-    "sourceHash": "98d7ed9632abab8d41fcc55ae2088310"
+    "translation": "{{name}} arkadaşlarından çıkarılsın mı? Ortak filmleriniz etkilenmez.",
+    "sourceHash": "12e6143d8fbea25808d564d5f3bb9a12"
   },
   "_friends_block": {
     "translation": "Engelle",
@@ -1192,8 +1196,8 @@
     "sourceHash": "cb7b79b4fdb58177faacf86d6df60eb7"
   },
   "_friends_connectContacts": {
-    "translation": "Rehberini bağla",
-    "sourceHash": "1381efbdc2cbd6fb86d2043ff7d66aaf"
+    "translation": "Kişilerini bağla",
+    "sourceHash": "20695a139100825114284d072ec0101f"
   },
   "_friends_actionFailed": {
     "translation": "İşlem tamamlanamadı. Lütfen tekrar dene.",
@@ -1208,8 +1212,8 @@
     "sourceHash": "5e166cefe6fe673a2d7de912a24d6c91"
   },
   "_friends_contactChanged": {
-    "translation": "Bu numara artık aynı kişiye ait değil. Rehber sonuçları yenileniyor.",
-    "sourceHash": "7db54c0d7d6eda121d659a4712d2f457"
+    "translation": "Bu numara artık aynı kişiye ait değil. Kişiler sonuçları yenileniyor.",
+    "sourceHash": "d030c6ee418eb544ad9499b9c7469f45"
   },
   "_phoneVerification_changeTitle": {
     "translation": "Numarayı değiştir",
@@ -1224,8 +1228,8 @@
     "sourceHash": "6a81675406b40b89a122becdc9cd7f94"
   },
   "_phoneVerification_changed": {
-    "translation": "Numaran güncellendi: {{maskedNumber}}. Arkadaşlarını bulmak için rehberini yeniden bağlayabilirsin.",
-    "sourceHash": "74cc70141ac82514fd8daa1738c8b760"
+    "translation": "Numaran güncellendi: {{maskedNumber}}. Arkadaşlarını bulmak için kişilerini yeniden bağlayabilirsin.",
+    "sourceHash": "a975d1933e764419fc623e7381f6688d"
   },
   "_phoneVerification_done": {
     "translation": "Tamam",
