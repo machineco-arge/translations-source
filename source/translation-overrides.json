@@ -127,7 +127,29 @@
             "subscription_headline_yearly": "Save {{percent}}% with yearly!",
             "subscription_note_yearly": "By choosing an annual subscription, you can save {{percent}}% compared to paying monthly.",
             "subscription_plan_trial_then_price": "7 days free, then {{price}}",
-            "subscription_yearly_savings_badge": "%{{percent}} savings"
+            "subscription_yearly_savings_badge": "%{{percent}} savings",
+            "_phoneVerification_codeSentTo": "Enter the 6-digit code sent to {{maskedNumber}} via WhatsApp.",
+            "_phoneVerification_expiresIn": "Code expires in: {{time}}",
+            "_phoneVerification_resendIn": "Resend ({{time}})",
+            "_phoneVerification_rateLimited": "Too many attempts. Try again in {{time}}.",
+            "_phoneVerification_linked": "Linked number: {{maskedNumber}}",
+            
+            "_contactsAccess_found": "Found {{count}} FilmCam36 users in your contacts.",
+            "_contactsAccess_partial": "{{count}} numbers not matched. Try again.",
+            "_contactsAccess_countryConfirm": "Numbers without country code will be matched to {{country}} numbers. Numbers invalid for the selected countries will not be included.",
+            "_contactsAccess_countryApplied": "Numbers without country code were matched to {{country}} numbers.",
+            "_contactsAccess_ambiguous": "{{count}} numbers have no country code. If you select countries, these numbers will also be matched.",
+            "_contactsAccess_invalidForCountry": "{{count}} numbers are invalid for the selected countries.",
+            "_contactsAccess_nationalCompleted": "{{count}} numbers without country code were matched to the selected countries.",
+            
+            "_invite_send": "Send Invite ({{count}})",
+            "_invitations_from": "{{name}} invited you",
+            
+            "_friends_removeConfirm": "{{name}} remove from friends? Shared films will not be affected.",
+            "_friends_blockConfirm": "{{name}} block? Pending requests between you will be canceled.",
+            "_phoneVerification_currentNumber": "Current number: {{maskedNumber}}. This number will remain linked until the new number is verified.",
+            "_phoneVerification_changed": "Number updated: {{maskedNumber}}. You can reconnect your contacts to find new friends.",
+            "_socialSettings_unblockConfirm": "{{name}} user's block removed?"
         },
         "de": {
             "_selectFilm_activityCooldownHours": "{{hours}} Stunden",
@@ -243,7 +265,29 @@
             "subscription_headline_yearly": "Spare {{percent}}% mit dem Jahresabo!",
             "subscription_note_yearly": "Wenn Sie ein Jahresabo wählen, können Sie im Vergleich zur monatlichen Zahlung {{percent}}% sparen.",
             "subscription_plan_trial_then_price": "7 Tage kostenlos, dann {{price}}",
-            "subscription_yearly_savings_badge": "%{{percent}} Ersparnis"
+            "subscription_yearly_savings_badge": "%{{percent}} Ersparnis",
+            "_phoneVerification_codeSentTo": "Geben Sie den 6-stelligen Code ein, der an {{maskedNumber}} über WhatsApp gesendet wurde.",
+            "_phoneVerification_expiresIn": "Code läuft ab in: {{time}}",
+            "_phoneVerification_resendIn": "Erneut senden ({{time}})",
+            "_phoneVerification_rateLimited": "Zu viele Versuche. Versuchen Sie es in {{time}} erneut.",
+            "_phoneVerification_linked": "Verknüpfte Nummer: {{maskedNumber}}",
+            
+            "_contactsAccess_found": "{{count}} FilmCam36-Benutzer in Ihren Kontakten gefunden.",
+            "_contactsAccess_partial": "{{count}} Nummern nicht übereinstimmen. Nochmal versuchen.",
+            "_contactsAccess_countryConfirm": "Nummern ohne Ländercode werden mit {{country}}-Nummern übereinstimmen. Nummern, die für die ausgewählten Länder ungültig sind, werden nicht eingeschlossen.",
+            "_contactsAccess_countryApplied": "Nummern ohne Ländercode wurden mit {{country}}-Nummern übereinstimmt.",
+            "_contactsAccess_ambiguous": "{{count}} Nummern haben keinen Ländercode. Wenn Sie Länder auswählen, werden diese Nummern auch übereinstimmen.",
+            "_contactsAccess_invalidForCountry": "{{count}} Nummern sind für die ausgewählten Länder ungültig.",
+            "_contactsAccess_nationalCompleted": "{{count}} Nummern ohne Ländercode wurden mit den ausgewählten Ländern übereinstimmt.",
+            
+            "_invite_send": "Einladung senden ({{count}})",
+            "_invitations_from": "{{name}} hat Sie eingeladen",
+            
+            "_friends_removeConfirm": "{{name}} aus Freunden entfernen? Geteilte Filme werden nicht betroffen.",
+            "_friends_blockConfirm": "{{name}} blockieren? Ausstehende Anfragen zwischen Ihnen werden abgebrochen.",
+            "_phoneVerification_currentNumber": "Aktuelle Nummer: {{maskedNumber}}. Diese Nummer bleibt verknüpft, bis die neue Nummer verifiziert ist.",
+            "_phoneVerification_changed": "Nummer aktualisiert: {{maskedNumber}}. Sie können Ihre Kontakte neu verbinden, um neue Freunde zu finden.",
+            "_socialSettings_unblockConfirm": "{{name}} Benutzerblock entfernt?"
         },
         "es": {
             "_selectFilm_activityCooldownHours": "{{hours}} horas",
@@ -359,7 +403,29 @@
             "subscription_headline_yearly": "¡Ahorra un {{percent}}% con el anual!",
             "subscription_note_yearly": "Al elegir una suscripción anual, puedes ahorrar un {{percent}}% en comparación con el pago mensual.",
             "subscription_plan_trial_then_price": "7 días gratis, luego {{price}}",
-            "subscription_yearly_savings_badge": "Ahorro del %{{percent}}"
+            "subscription_yearly_savings_badge": "Ahorro del %{{percent}}",
+            "_phoneVerification_codeSentTo": "Entrez el código 6 dígitos enviado a {{maskedNumber}} via WhatsApp.",
+            "_phoneVerification_expiresIn": "El código expira en: {{time}}",
+            "_phoneVerification_resendIn": "Reenviar ({{time}})",
+            "_phoneVerification_rateLimited": "Demasiadas intentos. Inténtalo de nuevo en {{time}}.",
+            "_phoneVerification_linked": "Número vinculado: {{maskedNumber}}",
+            
+            "_contactsAccess_found": "{{count}} usuarios FilmCam36 encontrados en sus contactos.",
+            "_contactsAccess_partial": "{{count}} números no coinciden. Inténtalo de nuevo.",
+            "_contactsAccess_countryConfirm": "Los números sin código de país se corresponderán con los números {{country}}. Los números inválidos para los países seleccionados no se incluirán.",
+            "_contactsAccess_countryApplied": "Los números sin código de país se han correspondido con los números {{country}}.",
+            "_contactsAccess_ambiguous": "{{count}} números no tienen código de país. Si selecciona países, estos números también se corresponderán.",
+            "_contactsAccess_invalidForCountry": "{{count}} números son inválidos para los países seleccionados.",
+            "_contactsAccess_nationalCompleted": "{{count}} números sin código de país se han correspondido con los países seleccionados.",
+            
+            "_invite_send": "Enviar invitación ({{count}})",
+            "_invitations_from": "{{name}} te ha invitado",
+            
+            "_friends_removeConfirm": "{{name}} eliminar de amigos? Las películas compartidas no serán afectadas.",
+            "_friends_blockConfirm": "{{name}} bloquear? Las solicitudes pendientes entre ustedes serán canceladas.",
+            "_phoneVerification_currentNumber": "Número actual: {{maskedNumber}}. Este número permanecerá vinculado hasta que se verifique el nuevo número.",
+            "_phoneVerification_changed": "Número actualizado: {{maskedNumber}}. Puede reconectar sus contactos para encontrar nuevos amigos.",
+            "_socialSettings_unblockConfirm": "{{name}} bloqueo de usuario eliminado?"
         },
         "fr": {
             "_selectFilm_activityCooldownHours": "{{hours}} heures",
@@ -475,7 +541,29 @@
             "subscription_headline_yearly": "Économisez {{percent}} % avec l'annuel !",
             "subscription_note_yearly": "En choisissant un abonnement annuel, vous pouvez économiser {{percent}} % par rapport au paiement mensuel.",
             "subscription_plan_trial_then_price": "7 jours gratuit, puis {{price}}",
-            "subscription_yearly_savings_badge": "Économies de %{{percent}}"
+            "subscription_yearly_savings_badge": "Économies de %{{percent}}",
+            "_phoneVerification_codeSentTo": "Entrez le code 6 chiffres envoyé à {{maskedNumber}} via WhatsApp.",
+            "_phoneVerification_expiresIn": "Code expire dans: {{time}}",
+            "_phoneVerification_resendIn": "Renvoyer ({{time}})",
+            "_phoneVerification_rateLimited": "Trop de tentatives. Réessayer dans {{time}}.",
+            "_phoneVerification_linked": "Numéro lié: {{maskedNumber}}",
+            
+            "_contactsAccess_found": "{{count}} utilisateurs FilmCam36 trouvés dans vos contacts.",
+            "_contactsAccess_partial": "{{count}} numéros non correspondants. Réessayer.",
+            "_contactsAccess_countryConfirm": "Les numéros sans code pays seront correspondus avec les numéros {{country}}. Les numéros invalides pour les pays sélectionnés ne seront pas inclus.",
+            "_contactsAccess_countryApplied": "Les numéros sans code pays ont été correspondus avec les numéros {{country}}.",
+            "_contactsAccess_ambiguous": "{{count}} numéros n'ont pas de code pays. Si vous sélectionnez des pays, ces numéros seront également correspondus.",
+            "_contactsAccess_invalidForCountry": "{{count}} numéros sont invalides pour les pays sélectionnés.",
+            "_contactsAccess_nationalCompleted": "{{count}} numéros sans code pays ont été correspondus avec les pays sélectionnés.",
+            
+            "_invite_send": "Envoyer une invitation ({{count}})",
+            "_invitations_from": "{{name}} vous a invité",
+            
+            "_friends_removeConfirm": "{{name}} supprimer des amis? Les films partagés ne seront pas affectés.",
+            "_friends_blockConfirm": "{{name}} bloquer? Les demandes en attente entre vous seront annulées.",
+            "_phoneVerification_currentNumber": "Numéro actuel: {{maskedNumber}}. Ce numéro restera lié jusqu'à la vérification du nouveau numéro.",
+            "_phoneVerification_changed": "Numéro mis à jour: {{maskedNumber}}. Vous pouvez reconnecter vos contacts pour trouver de nouveaux amis.",
+            "_socialSettings_unblockConfirm": "{{name}} bloc utilisateur supprimé?"
         },
         "it": {
             "_selectFilm_activityCooldownHours": "{{hours}} ore",
@@ -591,7 +679,29 @@
             "subscription_headline_yearly": "Risparmia il {{percent}}% con l'annuale!",
             "subscription_note_yearly": "Scegliendo un abbonamento annuale, puoi risparmiare il {{percent}}% rispetto al pagamento mensile.",
             "subscription_plan_trial_then_price": "7 giorni gratuiti, poi {{price}}",
-            "subscription_yearly_savings_badge": "Risparmio del %{{percent}}"
+            "subscription_yearly_savings_badge": "Risparmio del %{{percent}}",
+            "_phoneVerification_codeSentTo": "Inserisci il codice 6 cifre inviato a {{maskedNumber}} via WhatsApp.",
+            "_phoneVerification_expiresIn": "Il codice scade in: {{time}}",
+            "_phoneVerification_resendIn": "Rinvia ({{time}})",
+            "_phoneVerification_rateLimited": "Troppi tentativi. Prova di nuovo in {{time}}.",
+            "_phoneVerification_linked": "Numero collegato: {{maskedNumber}}",
+            
+            "_contactsAccess_found": "{{count}} utenti FilmCam36 trovati ini contatti.",
+            "_contactsAccess_partial": "{{count}} numeri non corrispondenti. Prova di nuovo.",
+            "_contactsAccess_countryConfirm": "I numeri senza codice paese verranno corrisposti con i numeri {{country}}. I numeri non validi per i paesi selezionati non verranno inclusi.",
+            "_contactsAccess_countryApplied": "I numeri senza codice paese sono stati corrisposti con i numeri {{country}}.",
+            "_contactsAccess_ambiguous": "{{count}} numeri non hanno codice paese. Se selezioni paesi, questi numeri verranno anche corrisposti.",
+            "_contactsAccess_invalidForCountry": "{{count}} numeri non sono validi per i paesi selezionati.",
+            "_contactsAccess_nationalCompleted": "{{count}} numeri senza codice paese sono stati corrisposti con i paesi selezionati.",
+            
+            "_invite_send": "Invia invito ({{count}})",
+            "_invitations_from": "{{name}} ti ha invitato",
+
+            "_friends_removeConfirm": "{{name}} eliminare da amici? Le pellicole condivise non saranno influenzate.",
+            "_friends_blockConfirm": "{{name}} bloccare? Le richieste in sospeso tra voi saranno annullate.",
+            "_phoneVerification_currentNumber": "Numero corrente: {{maskedNumber}}. Questo numero rimarrà collegato fino alla verifica del nuovo numero.",
+            "_phoneVerification_changed": "Numero aggiornato: {{maskedNumber}}. Puoi riconnetere i tuoi contatti per trovare nuovi amici.",
+            "_socialSettings_unblockConfirm": "{{name}} blocco utente eliminato?"
         },
         "ja": {
             "_selectFilm_activityCooldownHours": "{{hours}} 時間",
@@ -707,7 +817,29 @@
             "subscription_headline_yearly": "年額で{{percent}}%お得！",
             "subscription_note_yearly": "年間サブスクリプションを選ぶと、月額払いと比べて{{percent}}%節約できます。",
             "subscription_plan_trial_then_price": "7日間無料、その後{{price}}",
-            "subscription_yearly_savings_badge": "%{{percent}} 節約"
+            "subscription_yearly_savings_badge": "%{{percent}} 節約",
+            "_phoneVerification_codeSentTo": "{{maskedNumber}} に送信された6桁のコードを入力してください。",
+            "_phoneVerification_expiresIn": "コードの有効期限: {{time}}",
+            "_phoneVerification_resendIn": "再送信 ({{time}})",
+            "_phoneVerification_rateLimited": "試行回数が多すぎます。{{time}} 後に再試行してください。",
+            "_phoneVerification_linked": "リンクされた番号: {{maskedNumber}}",
+            
+            "_contactsAccess_found": "{{count}} FilmCam36 ユーザーがあなたの連絡先に見つかりました。",
+            "_contactsAccess_partial": "{{count}} 番号が一致しません。もう一度試してください。",
+            "_contactsAccess_countryConfirm": "国コードのない番号は {{country}} 番号と一致します。選択した国で無効な番号は含まれません。",
+            "_contactsAccess_countryApplied": "国コードのない番号は {{country}} 番号と一致しました。",
+            "_contactsAccess_ambiguous": "{{count}} 番号に国コードがありません。国を選択すると、これらの番号も一致します。",
+            "_contactsAccess_invalidForCountry": "{{count}} 番号は選択した国で無効です。",
+            "_contactsAccess_nationalCompleted": "国コードのない {{count}} 番号は選択した国と一致しました。",
+            
+            "_invite_send": "招待を送信 ({{count}})",
+            "_invitations_from": "{{name}} から招待されました",
+
+            "_friends_removeConfirm": "{{name}} を友達から削除しますか？共有フィルムには影響ありません。",
+            "_friends_blockConfirm": "{{name}} をブロックしますか？あなたと {{name}} の間の保留中のリクエストはキャンセルされます。",
+            "_phoneVerification_currentNumber": "現在の番号: {{maskedNumber}}。この番号は新しい番号が確認されるまでリンクされたままです。",
+            "_phoneVerification_changed": "番号が更新されました: {{maskedNumber}}。新しい友達を見つけるために連絡先を再接続できます。",
+            "_socialSettings_unblockConfirm": "{{name}} ユーザーのブロックが解除されましたか？"
         },
         "ko": {
             "_selectFilm_activityCooldownHours": "{{hours}} 시간",
@@ -823,7 +955,29 @@
             "subscription_headline_yearly": "연간으로 {{percent}}% 절약!",
             "subscription_note_yearly": "연간 구독을 선택하면 월간 결제보다 {{percent}}% 절약할 수 있습니다.",
             "subscription_plan_trial_then_price": "7일 무료, 그 후 {{price}}",
-            "subscription_yearly_savings_badge": "%{{percent}} 절약"
+            "subscription_yearly_savings_badge": "%{{percent}} 절약",
+            "_phoneVerification_codeSentTo": "{{maskedNumber}} 번호로 전송된 6자리 코드를 입력하세요.",
+            "_phoneVerification_expiresIn": "코드 만료 시간: {{time}}",
+            "_phoneVerification_resendIn": "재전송 ({{time}})",
+            "_phoneVerification_rateLimited": "너무 많은 시도. {{time}} 후에 다시 시도하세요.",
+            "_phoneVerification_linked": "연결된 번호: {{maskedNumber}}",
+            
+            "_contactsAccess_found": "{{count}} FilmCam36 사용자가 연락처에 있습니다.",
+            "_contactsAccess_partial": "{{count}} 번호가 일치하지 않습니다. 다시 시도하세요.",
+            "_contactsAccess_countryConfirm": "국가 코드가 없는 번호는 {{country}} 번호와 일치합니다. 선택한 국가에서 무효한 번호는 포함되지 않습니다.",
+            "_contactsAccess_countryApplied": "국가 코드가 없는 번호는 {{country}} 번호와 일치했습니다.",
+            "_contactsAccess_ambiguous": "{{count}} 번호에 국가 코드가 없습니다. 국가를 선택하면 이 번호도 일치합니다.",
+            "_contactsAccess_invalidForCountry": "{{count}} 번호는 선택한 국가에서 무효합니다.",
+            "_contactsAccess_nationalCompleted": "국가 코드가 없는 {{count}} 번호는 선택한 국가와 일치했습니다.",
+            
+            "_invite_send": "초대 보내기 ({{count}})",
+            "_invitations_from": "{{name}} 님이 초대했습니다",
+
+            "_friends_removeConfirm": "{{name}} 친구에서 제거하시겠습니까? 공유 필름에는 영향이 없습니다.",
+            "_friends_blockConfirm": "{{name}} 친구를 차단하시겠습니까? 당신과 {{name}} 사이의 보류 중인 요청은 취소됩니다.",
+            "_phoneVerification_currentNumber": "현재 번호: {{maskedNumber}}。이 번호는 새 번호가 확인될 때까지 연결된 상태로 유지됩니다.",
+            "_phoneVerification_changed": "번호가 업데이트되었습니다: {{maskedNumber}}。새 친구를 찾기 위해 연락처를 다시 연결할 수 있습니다.",
+            "_socialSettings_unblockConfirm": "{{name}} 사용자의 차단이 해제되었습니까?"
         },
         "pt": {
             "_selectFilm_activityCooldownHours": "{{hours}} horas",
@@ -939,7 +1093,29 @@
             "subscription_headline_yearly": "Economize {{percent}}% no anual!",
             "subscription_note_yearly": "Ao escolher uma assinatura anual, você pode economizar {{percent}}% em comparação com o pagamento mensal.",
             "subscription_plan_trial_then_price": "7 dias gratuitos, então {{price}}",
-            "subscription_yearly_savings_badge": "%{{percent}} economia"
+            "subscription_yearly_savings_badge": "%{{percent}} economia",
+            "_phoneVerification_codeSentTo": "Insira o código 6 dígitos enviado a {{maskedNumber}} via WhatsApp.",
+            "_phoneVerification_expiresIn": "Código expira em: {{time}}",
+            "_phoneVerification_resendIn": "Reenviar ({{time}})",
+            "_phoneVerification_rateLimited": "Muitas tentativas. Tente novamente em {{time}}.",
+            "_phoneVerification_linked": "Número vinculado: {{maskedNumber}}",
+            
+            "_contactsAccess_found": "{{count}} usuários FilmCam36 encontrados em seus contatos.",
+            "_contactsAccess_partial": "{{count}} números não correspondentes. Tente novamente.",
+            "_contactsAccess_countryConfirm": "Números sem código de país serão correspondidos com os números {{country}}. Números inválidos para os países selecionados não serão incluídos.",
+            "_contactsAccess_countryApplied": "Números sem código de país foram correspondidos com os números {{country}}.",
+            "_contactsAccess_ambiguous": "{{count}} números não têm código de país. Se você selecionar países, esses números também serão correspondidos.",
+            "_contactsAccess_invalidForCountry": "{{count}} números são inválidos para os países selecionados.",
+            "_contactsAccess_nationalCompleted": "{{count}} números sem código de país foram correspondidos com os países selecionados.",
+            
+            "_invite_send": "Enviar convite ({{count}})",
+            "_invitations_from": "{{name}} convidou você",
+
+            "_friends_removeConfirm": "{{name}} remover de amigos? Filmes compartilhados não serão afetados.",
+            "_friends_blockConfirm": "{{name}} bloquear? Solicitações pendentes entre você e {{name}} serão canceladas.",
+            "_phoneVerification_currentNumber": "Número atual: {{maskedNumber}}. Este número permanecerá vinculado até que o novo número seja verificado.",
+            "_phoneVerification_changed": "Número atualizado: {{maskedNumber}}. Você pode reconectar seus contatos para encontrar novos amigos.",
+            "_socialSettings_unblockConfirm": "{{name}} bloqueio de usuário removido?"
         },
         "ru": {
             "_selectFilm_activityCooldownHours": "{{hours}} часов",
@@ -1055,7 +1231,29 @@
             "subscription_headline_yearly": "Сэкономьте {{percent}}% с годовой!",
             "subscription_note_yearly": "Выбрав годовую подписку, вы можете сэкономить {{percent}}% по сравнению с ежемесячной оплатой.",
             "subscription_plan_trial_then_price": "7 дней бесплатно, затем {{price}}",
-            "subscription_yearly_savings_badge": "Экономия %{{percent}}"
+            "subscription_yearly_savings_badge": "Экономия %{{percent}}",
+            "_phoneVerification_codeSentTo": "Введите 6-значный код, отправленный на {{maskedNumber}} через WhatsApp.",
+            "_phoneVerification_expiresIn": "Код истекает через: {{time}}",
+            "_phoneVerification_resendIn": "Отправить снова ({{time}})",
+            "_phoneVerification_rateLimited": "Слишком много попыток. Попробуйте еще раз через {{time}}.",
+            "_phoneVerification_linked": "Связанный номер: {{maskedNumber}}",
+            
+            "_contactsAccess_found": "{{count}} пользователей FilmCam36 найдены в ваших контактах.",
+            "_contactsAccess_partial": "{{count}} номеров не совпадают. Попробуйте еще раз.",
+            "_contactsAccess_countryConfirm": "Номера без кода страны будут соответствовать номерам {{country}}. Номера, недействительные для выбранных стран, не будут включены.",
+            "_contactsAccess_countryApplied": "Номера без кода страны были соответствованы номерам {{country}}.",
+            "_contactsAccess_ambiguous": "{{count}} номеров не имеют кода страны. Если вы выберете страны, эти номера также будут соответствованы.",
+            "_contactsAccess_invalidForCountry": "{{count}} номеров недействительны для выбранных стран.",
+            "_contactsAccess_nationalCompleted": "{{count}} номеров без кода страны были соответствованы выбранным странам.",
+            
+            "_invite_send": "Отправить приглашение ({{count}})",
+            "_invitations_from": "{{name}} пригласил вас",
+
+            "_friends_removeConfirm": "{{name}} удалить из друзей? Общие фильмы не будут затронуты.",
+            "_friends_blockConfirm": "{{name}} заблокировать? Запросы между вами и {{name}} будут отменены.",
+            "_phoneVerification_currentNumber": "Текущий номер: {{maskedNumber}}. Этот номер останется связанным до тех пор, пока не будет подтвержден новый номер.",
+            "_phoneVerification_changed": "Номер обновлен: {{maskedNumber}}. Вы можете переподключить свои контакты, чтобы найти новых друзей.",
+            "_socialSettings_unblockConfirm": "{{name}} блокировка пользователя удалена?"
         },
         "zh": {
             "_selectFilm_activityCooldownHours": "{{hours}} 小时",
@@ -1171,7 +1369,29 @@
             "subscription_headline_yearly": "年付立省 {{percent}}%！",
             "subscription_note_yearly": "选择年度订阅，相比按月付费可节省 {{percent}}%。",
             "subscription_plan_trial_then_price": "7天免费，然后{{price}}",
-            "subscription_yearly_savings_badge": "%{{percent}} 节省"
+            "subscription_yearly_savings_badge": "%{{percent}} 节省",
+            "_phoneVerification_codeSentTo": "输入发送到 {{maskedNumber}} 的 6 位验证码。",
+            "_phoneVerification_expiresIn": "验证码将在 {{time}} 后过期。",
+            "_phoneVerification_resendIn": "重新发送 ({{time}})",
+            "_phoneVerification_rateLimited": "尝试次数过多。请在 {{time}} 后重试。",
+            "_phoneVerification_linked": "已关联号码: {{maskedNumber}}",
+            
+            "_contactsAccess_found": "{{count}} FilmCam36 用户在您的联系人中找到。",
+            "_contactsAccess_partial": "{{count}} 号码不匹配。请再试一次。",
+            "_contactsAccess_countryConfirm": "没有国家代码的号码将与 {{country}} 号码匹配。选定的国家中无效的号码将不包括在内。",
+            "_contactsAccess_countryApplied": "没有国家代码的号码与 {{country}} 号码匹配。",
+            "_contactsAccess_ambiguous": "{{count}} 号码没有国家代码。如果您选择国家，这些号码也将匹配。",
+            "_contactsAccess_invalidForCountry": "{{count}} 号码对选定的国家无效。",
+            "_contactsAccess_nationalCompleted": "没有国家代码的 {{count}} 号码与选定的国家匹配。",
+            
+            "_invite_send": "发送邀请 ({{count}})",
+            "_invitations_from": "{{name}} 邀请您",
+
+            "_friends_removeConfirm": "{{name}} 从朋友中删除？共享胶卷将不受影响。",
+            "_friends_blockConfirm": "{{name}} 封锁？您与 {{name}} 之间的待处理请求将被取消。",
+            "_phoneVerification_currentNumber": "当前号码: {{maskedNumber}}。此号码将保持关联，直到新号码验证为止。",
+            "_phoneVerification_changed": "号码已更新: {{maskedNumber}}。您可以重新连接联系人以找到新朋友。",
+            "_socialSettings_unblockConfirm": "{{name}} 用户封锁已解除？"
         },
         "tr": {
             "_common_delete": "Sil",
