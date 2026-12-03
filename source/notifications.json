@@ -45,6 +45,18 @@
     "_notifications_noFilm1WeekBody": "FilmCam36'yı deneyimlemeye devam et.",
 
     "_notifications_noFilm1MonthTitle": "Geriye birkaç güzel kare kalsın.",
-    "_notifications_noFilm1MonthBody": "Ay bitti. Bu ayı analog bir film gibi hatırla."
+    "_notifications_noFilm1MonthBody": "Ay bitti. Bu ayı analog bir film gibi hatırla.",
+
+    "_notifications_friendRequestTitle": "Yeni Arkadaşlık İsteği",
+    "_notifications_friendRequestBody": "{{userName}} sana arkadaşlık isteği gönderdi.",
+
+    "_notifications_friendRequestAcceptedTitle": "Artık Arkadaşsınız!",
+    "_notifications_friendRequestAcceptedBody": "{{userName}} arkadaşlık isteğini kabul etti.",
+
+    "_notifications_activityInvitationTitle": "Yeni Film Daveti",
+    "_notifications_activityInvitationBody": "{{userName}} seni “{{activityName}}” filmine davet etti.",
+
+    "_notifications_phoneBindingChangedTitle": "Telefon Bağlantın Kaldırıldı",
+    "_notifications_phoneBindingChangedBody": "Numaran başka bir kullanıcıda doğrulandığı için telefon bağlantın kaldırıldı. Arkadaşların ve verilerin korunuyor."
 
 }
