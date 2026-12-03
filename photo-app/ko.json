@@ -1091,6 +1091,18 @@
     "translation": "처리가 완료되지 않았습니다. 목록이 새로고침되었으니 다시 확인해 주세요.",
     "sourceHash": "06fa90b8a822ca7b019c9f6761a7df20"
   },
+  "_invite_notAllowed": {
+    "translation": "앱 내에서 초대장은 해당 활동의 소유자만 보낼 수 있습니다.",
+    "sourceHash": "2337048da953eb7dab64a9c7424c0980"
+  },
+  "_invite_notJoinable": {
+    "translation": "이 활동은 현재 참가 신청이 마감되어 초대장을 보낼 수 없습니다.",
+    "sourceHash": "d73ba7659e2ce3d508a6332d9c30cf1a"
+  },
+  "_invite_resultUnknown": {
+    "translation": "초대 결과가 확인되지 않았습니다. 이미 전송되었을 수 있습니다. 다시 시도하더라도 같은 사람에게 두 번째 초대가 전송되지는 않습니다.",
+    "sourceHash": "76f9f09ecbf47d2361abedc3058e0dba"
+  },
   "_friends_title": {
     "translation": "친구들",
     "sourceHash": "6d4b0bb33e53ef8170d3dae586b4e2d6"

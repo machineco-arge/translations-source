@@ -1091,6 +1091,18 @@
     "translation": "Der Vorgang konnte nicht abgeschlossen werden. Die Liste wurde aktualisiert, bitte überprüfe sie.",
     "sourceHash": "06fa90b8a822ca7b019c9f6761a7df20"
   },
+  "_invite_notAllowed": {
+    "translation": "Einladungen können innerhalb der App nur vom Eigentümer der Aktivität versendet werden.",
+    "sourceHash": "2337048da953eb7dab64a9c7424c0980"
+  },
+  "_invite_notJoinable": {
+    "translation": "Diese Aktivität ist derzeit für die Teilnahme geschlossen; es konnten keine Einladungen versendet werden.",
+    "sourceHash": "d73ba7659e2ce3d508a6332d9c30cf1a"
+  },
+  "_invite_resultUnknown": {
+    "translation": "Es konnte keine Rückmeldung auf die Einladungen eingeholt werden. Möglicherweise wurden sie bereits versendet; wenn du es erneut versuchst, wird keine zweite Einladung an dieselbe Person gesendet.",
+    "sourceHash": "76f9f09ecbf47d2361abedc3058e0dba"
+  },
   "_friends_title": {
     "translation": "Leute",
     "sourceHash": "6d4b0bb33e53ef8170d3dae586b4e2d6"

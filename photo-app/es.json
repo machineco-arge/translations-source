@@ -1091,6 +1091,18 @@
     "translation": "No se ha podido completar la operación. Se ha actualizado la lista; por favor, compruébala.",
     "sourceHash": "06fa90b8a822ca7b019c9f6761a7df20"
   },
+  "_invite_notAllowed": {
+    "translation": "Las invitaciones desde la aplicación solo pueden ser enviadas por el propietario de la actividad.",
+    "sourceHash": "2337048da953eb7dab64a9c7424c0980"
+  },
+  "_invite_notJoinable": {
+    "translation": "Esta actividad está cerrada a nuevas inscripciones en este momento; no se ha podido enviar ninguna invitación.",
+    "sourceHash": "d73ba7659e2ce3d508a6332d9c30cf1a"
+  },
+  "_invite_resultUnknown": {
+    "translation": "No se ha podido obtener el resultado de las invitaciones. Es posible que se hayan enviado; si lo intentas de nuevo, no se enviará una segunda invitación a la misma persona.",
+    "sourceHash": "76f9f09ecbf47d2361abedc3058e0dba"
+  },
   "_friends_title": {
     "translation": "Amigos",
     "sourceHash": "6d4b0bb33e53ef8170d3dae586b4e2d6"

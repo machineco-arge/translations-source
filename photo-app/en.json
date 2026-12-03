@@ -1091,6 +1091,18 @@
     "translation": "The operation could not be completed. The list has been refreshed; please check it.",
     "sourceHash": "06fa90b8a822ca7b019c9f6761a7df20"
   },
+  "_invite_notAllowed": {
+    "translation": "Invitations within the app can only be sent by the activity owner.",
+    "sourceHash": "2337048da953eb7dab64a9c7424c0980"
+  },
+  "_invite_notJoinable": {
+    "translation": "This activity is currently closed to new participants; invitations cannot be sent.",
+    "sourceHash": "d73ba7659e2ce3d508a6332d9c30cf1a"
+  },
+  "_invite_resultUnknown": {
+    "translation": "The invitations could not be retrieved. They may have been sent; if you try again, a second invitation will not be sent to the same person.",
+    "sourceHash": "76f9f09ecbf47d2361abedc3058e0dba"
+  },
   "_friends_title": {
     "translation": "Friends",
     "sourceHash": "6d4b0bb33e53ef8170d3dae586b4e2d6"

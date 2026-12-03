@@ -1091,6 +1091,18 @@
     "translation": "操作未能完成。列表已刷新，请检查。",
     "sourceHash": "06fa90b8a822ca7b019c9f6761a7df20"
   },
+  "_invite_notAllowed": {
+    "translation": "只有活动发起人才能在应用内发送邀请。",
+    "sourceHash": "2337048da953eb7dab64a9c7424c0980"
+  },
+  "_invite_notJoinable": {
+    "translation": "该活动目前不接受报名，无法发送邀请。",
+    "sourceHash": "d73ba7659e2ce3d508a6332d9c30cf1a"
+  },
+  "_invite_resultUnknown": {
+    "translation": "未能获取邀请结果。可能已发送；若再次尝试，系统不会向同一人发送第二份邀请。",
+    "sourceHash": "76f9f09ecbf47d2361abedc3058e0dba"
+  },
   "_friends_title": {
     "translation": "朋友们",
     "sourceHash": "6d4b0bb33e53ef8170d3dae586b4e2d6"

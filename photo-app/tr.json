@@ -1091,6 +1091,18 @@
     "translation": "İşlem tamamlanamadı. Liste yenilendi, lütfen kontrol et.",
     "sourceHash": "06fa90b8a822ca7b019c9f6761a7df20"
   },
+  "_invite_notAllowed": {
+    "translation": "Uygulama içinden davet yalnızca aktivitenin sahibi tarafından gönderilebilir.",
+    "sourceHash": "2337048da953eb7dab64a9c7424c0980"
+  },
+  "_invite_notJoinable": {
+    "translation": "Bu aktivite şu an katılıma kapalı, davet gönderilemedi.",
+    "sourceHash": "d73ba7659e2ce3d508a6332d9c30cf1a"
+  },
+  "_invite_resultUnknown": {
+    "translation": "Davetlerin sonucu alınamadı. Gönderilmiş olabilir; tekrar denersen aynı kişiye ikinci davet gitmez.",
+    "sourceHash": "76f9f09ecbf47d2361abedc3058e0dba"
+  },
   "_friends_title": {
     "translation": "Arkadaşlar",
     "sourceHash": "6d4b0bb33e53ef8170d3dae586b4e2d6"
