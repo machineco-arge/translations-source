@@ -931,14 +931,6 @@
     "translation": "Номера без кода страны будут соответствовать номерам {{country}}. Номера, недействительные для выбранных стран, не будут включены.",
     "sourceHash": "d8b34e2dcf403be2714466af7c15da18"
   },
-  "_contactsAccess_confirm": {
-    "translation": "Подтвердить",
-    "sourceHash": "42c059efc9ffeeb9426fe1a78f1d84d8"
-  },
-  "_contactsAccess_cancel": {
-    "translation": "Отказаться",
-    "sourceHash": "bf814f7c632e88e19215ef4a5cdce4db"
-  },
   "_contactsAccess_countryApplied": {
     "translation": "Номера без кода страны были соответствованы номерам {{country}}.",
     "sourceHash": "f432b95d66de96c1576e3ea968cb12ae"
@@ -1186,10 +1178,6 @@
   "_friends_blockConfirm": {
     "translation": "{{name}} заблокировать? Запросы между вами и {{name}} будут отменены.",
     "sourceHash": "b38234305e2c3296494cb03df8d48e29"
-  },
-  "_friends_cancel": {
-    "translation": "Отказаться",
-    "sourceHash": "bf814f7c632e88e19215ef4a5cdce4db"
   },
   "_friends_more": {
     "translation": "Другие варианты",

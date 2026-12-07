@@ -931,14 +931,6 @@
     "translation": "국가 코드가 없는 번호는 {{country}} 번호와 일치합니다. 선택한 국가에서 무효한 번호는 포함되지 않습니다.",
     "sourceHash": "d8b34e2dcf403be2714466af7c15da18"
   },
-  "_contactsAccess_confirm": {
-    "translation": "확인",
-    "sourceHash": "42c059efc9ffeeb9426fe1a78f1d84d8"
-  },
-  "_contactsAccess_cancel": {
-    "translation": "포기하다",
-    "sourceHash": "bf814f7c632e88e19215ef4a5cdce4db"
-  },
   "_contactsAccess_countryApplied": {
     "translation": "국가 코드가 없는 번호는 {{country}} 번호와 일치했습니다.",
     "sourceHash": "f432b95d66de96c1576e3ea968cb12ae"
@@ -1186,10 +1178,6 @@
   "_friends_blockConfirm": {
     "translation": "{{name}} 친구를 차단하시겠습니까? 당신과 {{name}} 사이의 보류 중인 요청은 취소됩니다.",
     "sourceHash": "b38234305e2c3296494cb03df8d48e29"
-  },
-  "_friends_cancel": {
-    "translation": "포기하다",
-    "sourceHash": "bf814f7c632e88e19215ef4a5cdce4db"
   },
   "_friends_more": {
     "translation": "다른 옵션",

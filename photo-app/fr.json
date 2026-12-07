@@ -931,14 +931,6 @@
     "translation": "Les numéros sans code pays seront correspondus avec les numéros {{country}}. Les numéros invalides pour les pays sélectionnés ne seront pas inclus.",
     "sourceHash": "d8b34e2dcf403be2714466af7c15da18"
   },
-  "_contactsAccess_confirm": {
-    "translation": "Confirmer",
-    "sourceHash": "42c059efc9ffeeb9426fe1a78f1d84d8"
-  },
-  "_contactsAccess_cancel": {
-    "translation": "Abandonner",
-    "sourceHash": "bf814f7c632e88e19215ef4a5cdce4db"
-  },
   "_contactsAccess_countryApplied": {
     "translation": "Les numéros sans code pays ont été correspondus avec les numéros {{country}}.",
     "sourceHash": "f432b95d66de96c1576e3ea968cb12ae"
@@ -1186,10 +1178,6 @@
   "_friends_blockConfirm": {
     "translation": "{{name}} bloquer? Les demandes en attente entre vous seront annulées.",
     "sourceHash": "b38234305e2c3296494cb03df8d48e29"
-  },
-  "_friends_cancel": {
-    "translation": "Abandonner",
-    "sourceHash": "bf814f7c632e88e19215ef4a5cdce4db"
   },
   "_friends_more": {
     "translation": "Autres options",

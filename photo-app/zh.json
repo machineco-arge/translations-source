@@ -931,14 +931,6 @@
     "translation": "没有国家代码的号码将与 {{country}} 号码匹配。选定的国家中无效的号码将不包括在内。",
     "sourceHash": "d8b34e2dcf403be2714466af7c15da18"
   },
-  "_contactsAccess_confirm": {
-    "translation": "确认",
-    "sourceHash": "42c059efc9ffeeb9426fe1a78f1d84d8"
-  },
-  "_contactsAccess_cancel": {
-    "translation": "放弃",
-    "sourceHash": "bf814f7c632e88e19215ef4a5cdce4db"
-  },
   "_contactsAccess_countryApplied": {
     "translation": "没有国家代码的号码与 {{country}} 号码匹配。",
     "sourceHash": "f432b95d66de96c1576e3ea968cb12ae"
@@ -1186,10 +1178,6 @@
   "_friends_blockConfirm": {
     "translation": "{{name}} 封锁？您与 {{name}} 之间的待处理请求将被取消。",
     "sourceHash": "b38234305e2c3296494cb03df8d48e29"
-  },
-  "_friends_cancel": {
-    "translation": "放弃",
-    "sourceHash": "bf814f7c632e88e19215ef4a5cdce4db"
   },
   "_friends_more": {
     "translation": "其他选项",

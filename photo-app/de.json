@@ -931,14 +931,6 @@
     "translation": "Nummern ohne Ländercode werden mit {{country}}-Nummern übereinstimmen. Nummern, die für die ausgewählten Länder ungültig sind, werden nicht eingeschlossen.",
     "sourceHash": "d8b34e2dcf403be2714466af7c15da18"
   },
-  "_contactsAccess_confirm": {
-    "translation": "Bestätigen",
-    "sourceHash": "42c059efc9ffeeb9426fe1a78f1d84d8"
-  },
-  "_contactsAccess_cancel": {
-    "translation": "Abbrechen",
-    "sourceHash": "bf814f7c632e88e19215ef4a5cdce4db"
-  },
   "_contactsAccess_countryApplied": {
     "translation": "Nummern ohne Ländercode wurden mit {{country}}-Nummern übereinstimmt.",
     "sourceHash": "f432b95d66de96c1576e3ea968cb12ae"
@@ -1186,10 +1178,6 @@
   "_friends_blockConfirm": {
     "translation": "{{name}} blockieren? Ausstehende Anfragen zwischen Ihnen werden abgebrochen.",
     "sourceHash": "b38234305e2c3296494cb03df8d48e29"
-  },
-  "_friends_cancel": {
-    "translation": "Abbrechen",
-    "sourceHash": "bf814f7c632e88e19215ef4a5cdce4db"
   },
   "_friends_more": {
     "translation": "Weitere Optionen",
