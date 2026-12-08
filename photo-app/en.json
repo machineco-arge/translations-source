@@ -540,8 +540,8 @@
     "sourceHash": "ffe4b299c0d8d08a5b61a45e9359cb1a"
   },
   "_filmScreen_shareChoiceMessage": {
-    "translation": "Would you like to share the invitation via a QR code or via a link?",
-    "sourceHash": "f146df177b97df7295ccb477aaee768f"
+    "translation": "Connect with people to find your friends and invite them directly.",
+    "sourceHash": "42abf93da4603775d014aadc5a763b3b"
   },
   "_filmScreen_shareOthersButtonLabel": {
     "translation": "Link",
@@ -2694,5 +2694,9 @@
   "_common_download": {
     "translation": "Download",
     "sourceHash": "35361958fa862147ff8a86279870f8a2"
+  },
+  "_common_or": {
+    "translation": "Or",
+    "sourceHash": "5014044f9cdb5c0939ef753e19d0b82f"
   }
 }

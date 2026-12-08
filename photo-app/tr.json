@@ -540,8 +540,8 @@
     "sourceHash": "ffe4b299c0d8d08a5b61a45e9359cb1a"
   },
   "_filmScreen_shareChoiceMessage": {
-    "translation": "Daveti QR kodu ile mi paylaşmak istersiniz, yoksa link ile mi paylaşmak istersiniz?",
-    "sourceHash": "f146df177b97df7295ccb477aaee768f"
+    "translation": "Kişilerini bağlayarak arkadaşlarını bul ve doğrudan davet et.",
+    "sourceHash": "42abf93da4603775d014aadc5a763b3b"
   },
   "_filmScreen_shareOthersButtonLabel": {
     "translation": "Link",
@@ -2694,5 +2694,9 @@
   "_common_download": {
     "translation": "İndir",
     "sourceHash": "35361958fa862147ff8a86279870f8a2"
+  },
+  "_common_or": {
+    "translation": "Veya",
+    "sourceHash": "5014044f9cdb5c0939ef753e19d0b82f"
   }
 }

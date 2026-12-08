@@ -540,8 +540,8 @@
     "sourceHash": "ffe4b299c0d8d08a5b61a45e9359cb1a"
   },
   "_filmScreen_shareChoiceMessage": {
-    "translation": "招待状はQRコードで共有しますか、それともリンクで共有しますか？",
-    "sourceHash": "f146df177b97df7295ccb477aaee768f"
+    "translation": "連絡先を連携させて友達を見つけ、直接招待しましょう。",
+    "sourceHash": "42abf93da4603775d014aadc5a763b3b"
   },
   "_filmScreen_shareOthersButtonLabel": {
     "translation": "リンク",
@@ -2694,5 +2694,9 @@
   "_common_download": {
     "translation": "ダウンロード",
     "sourceHash": "35361958fa862147ff8a86279870f8a2"
+  },
+  "_common_or": {
+    "translation": "あるいは",
+    "sourceHash": "5014044f9cdb5c0939ef753e19d0b82f"
   }
 }
