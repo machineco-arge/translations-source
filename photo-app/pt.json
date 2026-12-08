@@ -988,8 +988,8 @@
     "sourceHash": "f66d2c08d5863d36b816aeb0b46cfcf3"
   },
   "_invite_whatsapp": {
-    "translation": "Adicionar",
-    "sourceHash": "b9fc42962abe4ab0906b14ef3f18f715"
+    "translation": "Convidar",
+    "sourceHash": "b4f712420c9d38f76c933b655ff64ce1"
   },
   "_invite_whatsappMessage": {
     "translation": "Convido-te a ver o meu filme no FilmCam36: {{link}}",

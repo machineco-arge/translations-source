@@ -988,8 +988,8 @@
     "sourceHash": "f66d2c08d5863d36b816aeb0b46cfcf3"
   },
   "_invite_whatsapp": {
-    "translation": "添加",
-    "sourceHash": "b9fc42962abe4ab0906b14ef3f18f715"
+    "translation": "邀请",
+    "sourceHash": "b4f712420c9d38f76c933b655ff64ce1"
   },
   "_invite_whatsappMessage": {
     "translation": "我邀请你在FilmCam36上观看我的电影： {{link}}",

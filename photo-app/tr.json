@@ -988,8 +988,8 @@
     "sourceHash": "f66d2c08d5863d36b816aeb0b46cfcf3"
   },
   "_invite_whatsapp": {
-    "translation": "Ekle",
-    "sourceHash": "b9fc42962abe4ab0906b14ef3f18f715"
+    "translation": "Davet Et",
+    "sourceHash": "b4f712420c9d38f76c933b655ff64ce1"
   },
   "_invite_whatsappMessage": {
     "translation": "Seni FilmCam36'da filmime davet ediyorum: {{link}}",
