@@ -1095,6 +1095,14 @@
     "translation": "Il n'a pas été possible d'obtenir le résultat des invitations. Elles ont peut-être été envoyées ; si tu réessaies, une deuxième invitation ne sera pas envoyée à la même personne.",
     "sourceHash": "76f9f09ecbf47d2361abedc3058e0dba"
   },
+  "_invite_searchPlaceholder": {
+    "translation": "Rechercher un nom",
+    "sourceHash": "45d2b0c176c804036f2c302efe1347b2"
+  },
+  "_invite_searchEmpty": {
+    "translation": "Aucun résultat trouvé",
+    "sourceHash": "0e1017b91ff469b725384987abc7e749"
+  },
   "_friends_title": {
     "translation": "Les amis",
     "sourceHash": "6d4b0bb33e53ef8170d3dae586b4e2d6"

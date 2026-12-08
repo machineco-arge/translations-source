@@ -1095,6 +1095,14 @@
     "translation": "Davetlerin sonucu alınamadı. Gönderilmiş olabilir; tekrar denersen aynı kişiye ikinci davet gitmez.",
     "sourceHash": "76f9f09ecbf47d2361abedc3058e0dba"
   },
+  "_invite_searchPlaceholder": {
+    "translation": "İsim ara",
+    "sourceHash": "45d2b0c176c804036f2c302efe1347b2"
+  },
+  "_invite_searchEmpty": {
+    "translation": "Sonuç bulunamadı",
+    "sourceHash": "0e1017b91ff469b725384987abc7e749"
+  },
   "_friends_title": {
     "translation": "Arkadaşlar",
     "sourceHash": "6d4b0bb33e53ef8170d3dae586b4e2d6"

@@ -1095,6 +1095,14 @@
     "translation": "Es konnte keine Rückmeldung auf die Einladungen eingeholt werden. Möglicherweise wurden sie bereits versendet; wenn du es erneut versuchst, wird keine zweite Einladung an dieselbe Person gesendet.",
     "sourceHash": "76f9f09ecbf47d2361abedc3058e0dba"
   },
+  "_invite_searchPlaceholder": {
+    "translation": "Nach Namen suchen",
+    "sourceHash": "45d2b0c176c804036f2c302efe1347b2"
+  },
+  "_invite_searchEmpty": {
+    "translation": "Es wurden keine Ergebnisse gefunden",
+    "sourceHash": "0e1017b91ff469b725384987abc7e749"
+  },
   "_friends_title": {
     "translation": "Leute",
     "sourceHash": "6d4b0bb33e53ef8170d3dae586b4e2d6"
