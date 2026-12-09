@@ -284,6 +284,8 @@
     "_invite_resultUnknown": "Davetlerin sonucu alınamadı. Gönderilmiş olabilir; tekrar denersen aynı kişiye ikinci davet gitmez.",
     "_invite_searchPlaceholder": "İsim ara",
     "_invite_searchEmpty": "Sonuç bulunamadı",
+    "_invite_withdrawFailed": "Davet geri çekilemedi. Tekrar dene.",
+    "_filmScreen_joinedMessage": "Aktiviteye katıldın.",
 
     "_friends_title": "Arkadaşlar",
     "_friends_friendsTab": "Arkadaşlar",
