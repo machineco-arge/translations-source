@@ -158,5 +158,13 @@
   "_notifications_phoneBindingChangedBody": {
     "translation": "해당 번호가 다른 사용자에게 인증되었기 때문에 전화 연결이 해제되었습니다. 친구 목록과 데이터는 안전하게 보관됩니다.",
     "sourceHash": "c8d5d7984f73ab923325a4c93608d211"
+  },
+  "_notifications_invitedFriendJoinedTitle": {
+    "translation": "친구가 참여했습니다",
+    "sourceHash": "a7f0e1773b69508ff24e6aea236ed744"
+  },
+  "_notifications_invitedFriendJoinedBody": {
+    "translation": "{{userName}} 는 “ {{activityName}} ” 영화에 출연했다.",
+    "sourceHash": "5e2afb9d4f31091f849d8207f2ca2fd6"
   }
 }

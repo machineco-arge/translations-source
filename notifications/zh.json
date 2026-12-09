@@ -158,5 +158,13 @@
   "_notifications_phoneBindingChangedBody": {
     "translation": "由于您的号码已在另一位用户处完成验证，因此您的手机绑定已被解除。您的好友和数据均已得到保护。",
     "sourceHash": "c8d5d7984f73ab923325a4c93608d211"
+  },
+  "_notifications_invitedFriendJoinedTitle": {
+    "translation": "你的朋友已加入",
+    "sourceHash": "a7f0e1773b69508ff24e6aea236ed744"
+  },
+  "_notifications_invitedFriendJoinedBody": {
+    "translation": "{{userName}} 参演了电影“ {{activityName}} ”。",
+    "sourceHash": "5e2afb9d4f31091f849d8207f2ca2fd6"
   }
 }

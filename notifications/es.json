@@ -158,5 +158,13 @@
   "_notifications_phoneBindingChangedBody": {
     "translation": "Tu número se ha desactivado porque ya ha sido verificado por otro usuario. Tus amigos y tus datos están a salvo.",
     "sourceHash": "c8d5d7984f73ab923325a4c93608d211"
+  },
+  "_notifications_invitedFriendJoinedTitle": {
+    "translation": "Tu amigo se ha unido",
+    "sourceHash": "a7f0e1773b69508ff24e6aea236ed744"
+  },
+  "_notifications_invitedFriendJoinedBody": {
+    "translation": "{{userName}} participó en la película « {{activityName}} ».",
+    "sourceHash": "5e2afb9d4f31091f849d8207f2ca2fd6"
   }
 }
