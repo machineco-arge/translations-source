@@ -57,6 +57,9 @@
     "_notifications_activityInvitationBody": "{{userName}} seni “{{activityName}}” filmine davet etti.",
 
     "_notifications_phoneBindingChangedTitle": "Telefon Bağlantın Kaldırıldı",
-    "_notifications_phoneBindingChangedBody": "Numaran başka bir kullanıcıda doğrulandığı için telefon bağlantın kaldırıldı. Arkadaşların ve verilerin korunuyor."
+    "_notifications_phoneBindingChangedBody": "Numaran başka bir kullanıcıda doğrulandığı için telefon bağlantın kaldırıldı. Arkadaşların ve verilerin korunuyor.",
+
+    "_notifications_invitedFriendJoinedTitle": "Arkadaşın Katıldı",
+    "_notifications_invitedFriendJoinedBody": "{{userName}} “{{activityName}}” filmine katıldı."
 
 }
