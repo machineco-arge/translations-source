@@ -1103,6 +1103,14 @@
     "translation": "Aucun résultat trouvé",
     "sourceHash": "0e1017b91ff469b725384987abc7e749"
   },
+  "_invite_withdrawFailed": {
+    "translation": "L'invitation n'a pas pu être annulée. Réessayez.",
+    "sourceHash": "cea7a0485653aecce706b3e096b28b08"
+  },
+  "_filmScreen_joinedMessage": {
+    "translation": "Tu as participé à l'activité.",
+    "sourceHash": "0698166ff303d80f6ffa81ee1b163c04"
+  },
   "_friends_title": {
     "translation": "Les amis",
     "sourceHash": "6d4b0bb33e53ef8170d3dae586b4e2d6"

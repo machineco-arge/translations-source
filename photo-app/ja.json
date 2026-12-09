@@ -1103,6 +1103,14 @@
     "translation": "結果が見つかりませんでした",
     "sourceHash": "0e1017b91ff469b725384987abc7e749"
   },
+  "_invite_withdrawFailed": {
+    "translation": "招待は取り消せませんでした。もう一度お試しください。",
+    "sourceHash": "cea7a0485653aecce706b3e096b28b08"
+  },
+  "_filmScreen_joinedMessage": {
+    "translation": "そのアクティビティに参加しました。",
+    "sourceHash": "0698166ff303d80f6ffa81ee1b163c04"
+  },
   "_friends_title": {
     "translation": "みんな",
     "sourceHash": "6d4b0bb33e53ef8170d3dae586b4e2d6"

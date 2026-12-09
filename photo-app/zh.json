@@ -1103,6 +1103,14 @@
     "translation": "未找到结果",
     "sourceHash": "0e1017b91ff469b725384987abc7e749"
   },
+  "_invite_withdrawFailed": {
+    "translation": "无法撤回邀请。请重试。",
+    "sourceHash": "cea7a0485653aecce706b3e096b28b08"
+  },
+  "_filmScreen_joinedMessage": {
+    "translation": "你参加了该活动。",
+    "sourceHash": "0698166ff303d80f6ffa81ee1b163c04"
+  },
   "_friends_title": {
     "translation": "朋友们",
     "sourceHash": "6d4b0bb33e53ef8170d3dae586b4e2d6"
