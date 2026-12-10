@@ -96,15 +96,15 @@
     "sourceHash": "cec9382bde6bd51397d3f351c1f6675f"
   },
   "_notifications_noFilmAfterOnboardingTitle": {
-    "translation": "Comienza tu primera película ✨",
+    "translation": "Empieza tu primer film ✨",
     "sourceHash": "55103fd4f0ee0c6e165f49dad5ead4eb"
   },
   "_notifications_noFilmAfterOnboardingBody": {
-    "translation": "Recuerda el día de hoy con unos cuantos fotogramas. Empieza tu primera película.",
+    "translation": "Recuerda tu día en unos pocos fotogramas. Empieza tu primer film.",
     "sourceHash": "d2f2dce87c569177d143780dba7ab6bf"
   },
   "_notifications_noFilm3DaysInactivityTitle": {
-    "translation": "Incluso un día normal puede parecer de película.",
+    "translation": "Incluso un día cualquiera puede parecer una película.",
     "sourceHash": "02cf05c33277a1d9e18e0ee516653403"
   },
   "_notifications_noFilm3DaysInactivityBody": {
@@ -112,7 +112,7 @@
     "sourceHash": "466cff5381282f2c5f88f81e80c8ad35"
   },
   "_notifications_noFilm1WeekTitle": {
-    "translation": "Queda una película de esta semana.",
+    "translation": "Que de esta semana quede un film.",
     "sourceHash": "bbdae0e72cc3cd196cb804cdd3cb326c"
   },
   "_notifications_noFilm1WeekBody": {
@@ -124,7 +124,7 @@
     "sourceHash": "b2542425283e52e43578fc98daeb4ce3"
   },
   "_notifications_noFilm1MonthBody": {
-    "translation": "Se acabó el mes. Recuerda este mes como una película analógica.",
+    "translation": "El mes terminó. Recuérdalo como un film analógico.",
     "sourceHash": "0df1e1c03ab1beb7563aa6adebf1f6ff"
   },
   "_notifications_friendRequestTitle": {
@@ -132,7 +132,7 @@
     "sourceHash": "8fa4c468a1485fccc8c55bc33e39f3df"
   },
   "_notifications_friendRequestBody": {
-    "translation": "{{userName}} te ha enviado una solicitud de amistad.",
+    "translation": "{{userName}} te envió una solicitud de amistad.",
     "sourceHash": "afa25c22ec7dd3aaf15b8fcd5e091d51"
   },
   "_notifications_friendRequestAcceptedTitle": {
@@ -140,15 +140,15 @@
     "sourceHash": "c9703ae2627d7f5a159eeeeb1b94af22"
   },
   "_notifications_friendRequestAcceptedBody": {
-    "translation": "{{userName}} ha aceptado la solicitud de amistad.",
+    "translation": "{{userName}} aceptó tu solicitud de amistad.",
     "sourceHash": "29f84c427390d12b60ae55d9dab8f55a"
   },
   "_notifications_activityInvitationTitle": {
-    "translation": "Invitación a la nueva película",
+    "translation": "Nueva invitación a un film",
     "sourceHash": "3e126d2f36b694079d29265ee19a04ec"
   },
   "_notifications_activityInvitationBody": {
-    "translation": "{{userName}} te ha invitado a ver la película « {{activityName}} ».",
+    "translation": "{{userName}} te invitó al film \"{{activityName}}\".",
     "sourceHash": "b0f518ebeac2bd1d6d2287cd6c6932af"
   },
   "_notifications_phoneBindingChangedTitle": {
@@ -164,7 +164,7 @@
     "sourceHash": "a7f0e1773b69508ff24e6aea236ed744"
   },
   "_notifications_invitedFriendJoinedBody": {
-    "translation": "{{userName}} participó en la película « {{activityName}} ».",
+    "translation": "{{userName}} se unió al film \"{{activityName}}\".",
     "sourceHash": "5e2afb9d4f31091f849d8207f2ca2fd6"
   }
 }

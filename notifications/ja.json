@@ -96,15 +96,15 @@
     "sourceHash": "cec9382bde6bd51397d3f351c1f6675f"
   },
   "_notifications_noFilmAfterOnboardingTitle": {
-    "translation": "初監督作品スタート",
+    "translation": "最初のフィルムを始めよう ✨",
     "sourceHash": "55103fd4f0ee0c6e165f49dad5ead4eb"
   },
   "_notifications_noFilmAfterOnboardingBody": {
-    "translation": "数フレームで今日の思い出を。最初の映画を始めよう。",
+    "translation": "今日を数枚の写真で残そう。最初のフィルムを始めよう。",
     "sourceHash": "d2f2dce87c569177d143780dba7ab6bf"
   },
   "_notifications_noFilm3DaysInactivityTitle": {
-    "translation": "平凡な一日が映画のように思えることもある。",
+    "translation": "ありふれた一日も、フィルムのように見えるかもしれません。",
     "sourceHash": "02cf05c33277a1d9e18e0ee516653403"
   },
   "_notifications_noFilm3DaysInactivityBody": {
@@ -112,7 +112,7 @@
     "sourceHash": "466cff5381282f2c5f88f81e80c8ad35"
   },
   "_notifications_noFilm1WeekTitle": {
-    "translation": "今週は残り1本。",
+    "translation": "今週の思い出をフィルムに残そう。",
     "sourceHash": "bbdae0e72cc3cd196cb804cdd3cb326c"
   },
   "_notifications_noFilm1WeekBody": {
@@ -124,7 +124,7 @@
     "sourceHash": "b2542425283e52e43578fc98daeb4ce3"
   },
   "_notifications_noFilm1MonthBody": {
-    "translation": "月が終わった。アナログフィルムのように今月を思い出そう。",
+    "translation": "今月が終わりました。この1か月をアナログフィルムのように振り返ろう。",
     "sourceHash": "0df1e1c03ab1beb7563aa6adebf1f6ff"
   },
   "_notifications_friendRequestTitle": {
@@ -132,7 +132,7 @@
     "sourceHash": "8fa4c468a1485fccc8c55bc33e39f3df"
   },
   "_notifications_friendRequestBody": {
-    "translation": "{{userName}} があなたに友達リクエストを送りました。",
+    "translation": "{{userName}} から友達リクエストが届きました。",
     "sourceHash": "afa25c22ec7dd3aaf15b8fcd5e091d51"
   },
   "_notifications_friendRequestAcceptedTitle": {
@@ -140,15 +140,15 @@
     "sourceHash": "c9703ae2627d7f5a159eeeeb1b94af22"
   },
   "_notifications_friendRequestAcceptedBody": {
-    "translation": "{{userName}} は友達リクエストを受け入れました。",
+    "translation": "{{userName}} が友達リクエストを承認しました。",
     "sourceHash": "29f84c427390d12b60ae55d9dab8f55a"
   },
   "_notifications_activityInvitationTitle": {
-    "translation": "新作映画の招待状",
+    "translation": "新しいフィルムへの招待",
     "sourceHash": "3e126d2f36b694079d29265ee19a04ec"
   },
   "_notifications_activityInvitationBody": {
-    "translation": "{{userName}} が、あなたを映画「 {{activityName}} 」に招待しました。",
+    "translation": "{{userName}} からフィルム「{{activityName}}」に招待されました。",
     "sourceHash": "b0f518ebeac2bd1d6d2287cd6c6932af"
   },
   "_notifications_phoneBindingChangedTitle": {
@@ -164,7 +164,7 @@
     "sourceHash": "a7f0e1773b69508ff24e6aea236ed744"
   },
   "_notifications_invitedFriendJoinedBody": {
-    "translation": "{{userName}} は、映画「 {{activityName}} 」に出演した。",
+    "translation": "{{userName}} がフィルム「{{activityName}}」に参加しました。",
     "sourceHash": "5e2afb9d4f31091f849d8207f2ca2fd6"
   }
 }
