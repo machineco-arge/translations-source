@@ -1083,6 +1083,26 @@
     "translation": "処理を完了できませんでした。リストが更新されましたので、ご確認ください。",
     "sourceHash": "06fa90b8a822ca7b019c9f6761a7df20"
   },
+  "_invitations_hide": {
+    "translation": "招待を非表示にする",
+    "sourceHash": "acb9130c8d586c8eeb4a8e6a7f6f1126"
+  },
+  "_invitations_unhide": {
+    "translation": "招待状を表示する",
+    "sourceHash": "4e9c518a658e422421fb6a5f76241848"
+  },
+  "_invitations_hiddenCount": {
+    "translation": "非表示の招待 {{count}} 件",
+    "sourceHash": "520036f6d84c3215ed0ef0afd9772ef0"
+  },
+  "_invitations_showHidden": {
+    "translation": "表示",
+    "sourceHash": "312f87606352c2d2e458f6d749d766b7"
+  },
+  "_invitations_collapseHidden": {
+    "translation": "閉じる",
+    "sourceHash": "43364e71c6c542b73570f359aa108eff"
+  },
   "_invite_notAllowed": {
     "translation": "アプリ内からの招待は、フィルムの所有者のみが送信できます。",
     "sourceHash": "9c95d297d9dca9cf112cc4dff52760e6"
