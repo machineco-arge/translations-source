@@ -326,7 +326,7 @@
     "_friends_emptyTitle": "Arkadaşlarını bul",
     "_friends_emptyMessage": "Arkadaşlarını bularak, onlarla kolayca birlikte fotoğraf çekebilme şansını yakala!",
     "_friends_requestHint": "Seninle arkadaş olmak istiyor",
-    "_friendFilm_confirmMessage": "{{name}} ile ortak film oluşturmak ister misin?",
+    "_friendFilm_confirmMessage": "{{name}} ile birlikte bir film oluşturmak ister misiniz?",
     "_friendFilm_start": "Başlat",
     "_friendFilm_shareFailed": "Film oluşturuldu ama paylaşılamadı. Filmlerim ekranından tekrar paylaşabilirsin.",
     "_friendFilm_inviteFailed": "Film oluşturuldu ama {{name}} davet edilemedi. Filmdeki kişi ekle ikonundan tekrar deneyebilirsin.",
