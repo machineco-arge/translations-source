@@ -1268,8 +1268,8 @@
     "sourceHash": "1febc8604b1de1aa621f498ef5d72c70"
   },
   "_friendFilm_confirmMessage": {
-    "translation": "要与 {{name}} 创建共享胶卷吗？",
-    "sourceHash": "f58c14dc736380fece5fb46554aec1c2"
+    "translation": "要和 {{name}} 一起创建胶卷吗？",
+    "sourceHash": "5d857bd79bdee354fbe889f4e51da13f"
   },
   "_friendFilm_start": {
     "translation": "开始",

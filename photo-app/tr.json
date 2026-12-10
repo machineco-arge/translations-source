@@ -1268,8 +1268,8 @@
     "sourceHash": "1febc8604b1de1aa621f498ef5d72c70"
   },
   "_friendFilm_confirmMessage": {
-    "translation": "{{name}} ile ortak film oluşturmak ister misin?",
-    "sourceHash": "f58c14dc736380fece5fb46554aec1c2"
+    "translation": "{{name}} ile birlikte bir film oluşturmak ister misiniz?",
+    "sourceHash": "5d857bd79bdee354fbe889f4e51da13f"
   },
   "_friendFilm_start": {
     "translation": "Başlat",

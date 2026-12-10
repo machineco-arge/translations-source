@@ -1268,8 +1268,8 @@
     "sourceHash": "1febc8604b1de1aa621f498ef5d72c70"
   },
   "_friendFilm_confirmMessage": {
-    "translation": "{{name}}님과 공유 필름을 만들까요?",
-    "sourceHash": "f58c14dc736380fece5fb46554aec1c2"
+    "translation": "{{name}}님과 함께 필름을 만드시겠어요?",
+    "sourceHash": "5d857bd79bdee354fbe889f4e51da13f"
   },
   "_friendFilm_start": {
     "translation": "시작",
