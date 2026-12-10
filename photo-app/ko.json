@@ -1084,12 +1084,12 @@
     "sourceHash": "06fa90b8a822ca7b019c9f6761a7df20"
   },
   "_invite_notAllowed": {
-    "translation": "앱 내에서 초대장은 해당 활동의 소유자만 보낼 수 있습니다.",
-    "sourceHash": "2337048da953eb7dab64a9c7424c0980"
+    "translation": "앱 내 초대는 필름 소유자만 보낼 수 있습니다.",
+    "sourceHash": "9c95d297d9dca9cf112cc4dff52760e6"
   },
   "_invite_notJoinable": {
-    "translation": "이 활동은 현재 참가 신청이 마감되어 초대장을 보낼 수 없습니다.",
-    "sourceHash": "d73ba7659e2ce3d508a6332d9c30cf1a"
+    "translation": "이 필름은 현재 참가가 닫혀 있어 초대를 보내지 못했습니다.",
+    "sourceHash": "bf72fc76a27ab406b45a5d733e9804bd"
   },
   "_invite_resultUnknown": {
     "translation": "초대 결과가 확인되지 않았습니다. 이미 전송되었을 수 있습니다. 다시 시도하더라도 같은 사람에게 두 번째 초대가 전송되지는 않습니다.",
@@ -1108,8 +1108,8 @@
     "sourceHash": "cea7a0485653aecce706b3e096b28b08"
   },
   "_filmScreen_joinedMessage": {
-    "translation": "활동에 참여했다.",
-    "sourceHash": "0698166ff303d80f6ffa81ee1b163c04"
+    "translation": "필름에 참가했습니다.",
+    "sourceHash": "6a5ee4afc3843e6edcafa51cfabd90bd"
   },
   "_friends_title": {
     "translation": "친구들",
@@ -1230,6 +1230,50 @@
   "_friends_contactChanged": {
     "translation": "이 번호는 더 이상 같은 사람의 것이 아닙니다. 연락처 목록이 새로 고쳐지고 있습니다.",
     "sourceHash": "d030c6ee418eb544ad9499b9c7469f45"
+  },
+  "_friends_seeAll": {
+    "translation": "전체",
+    "sourceHash": "ff12f847c070f2f1ed0f616ab16d6753"
+  },
+  "_friends_emptyTitle": {
+    "translation": "친구 찾기",
+    "sourceHash": "984ffa7d0d09b37473b004ed2e5fae71"
+  },
+  "_friends_emptyMessage": {
+    "translation": "친구들을 찾아서, 그들과 함께 손쉽게 사진을 찍을 기회를 잡아보세요!",
+    "sourceHash": "53ed7eb10ceed81c194a05b357095646"
+  },
+  "_friends_requestHint": {
+    "translation": "너와 친구가 되고 싶어",
+    "sourceHash": "1febc8604b1de1aa621f498ef5d72c70"
+  },
+  "_friendFilm_confirmMessage": {
+    "translation": "{{name}}님과 공유 필름을 만들까요?",
+    "sourceHash": "f58c14dc736380fece5fb46554aec1c2"
+  },
+  "_friendFilm_start": {
+    "translation": "시작",
+    "sourceHash": "8b9bf5c83c10601953b26a0dd149fc2b"
+  },
+  "_friendFilm_shareFailed": {
+    "translation": "필름은 생성되었지만 공유하지 못했습니다. 내 필름 화면에서 다시 공유할 수 있습니다.",
+    "sourceHash": "2ed72f1c48b34483d042952fac06ec35"
+  },
+  "_friendFilm_inviteFailed": {
+    "translation": "필름은 생성되었지만 {{name}}님을 초대하지 못했습니다. 필름의 사람 추가 아이콘에서 다시 시도할 수 있습니다.",
+    "sourceHash": "3d516e6b7ec8c0d93dc6992ff50d0f34"
+  },
+  "_friendFilm_openCamera": {
+    "translation": "카메라로 이동",
+    "sourceHash": "afd5ee3c8c90204f945e13dc827b949b"
+  },
+  "_friendFilm_cameras": {
+    "translation": "카메라",
+    "sourceHash": "cdb58b85086d36f6331f2732811396ab"
+  },
+  "_friendFilm_filmRolls": {
+    "translation": "필름 롤",
+    "sourceHash": "43543c6f27290a0122cc25a6622e0d61"
   },
   "_phoneVerification_changeTitle": {
     "translation": "번호 변경",

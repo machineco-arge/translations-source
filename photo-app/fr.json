@@ -1084,12 +1084,12 @@
     "sourceHash": "06fa90b8a822ca7b019c9f6761a7df20"
   },
   "_invite_notAllowed": {
-    "translation": "Dans l'application, seul le créateur de l'activité peut envoyer une invitation.",
-    "sourceHash": "2337048da953eb7dab64a9c7424c0980"
+    "translation": "Les invitations depuis l'application ne peuvent être envoyées que par le propriétaire du film.",
+    "sourceHash": "9c95d297d9dca9cf112cc4dff52760e6"
   },
   "_invite_notJoinable": {
-    "translation": "Cette activité n'est actuellement pas ouverte aux inscriptions ; aucune invitation n'a pu être envoyée.",
-    "sourceHash": "d73ba7659e2ce3d508a6332d9c30cf1a"
+    "translation": "Ce film est actuellement fermé aux inscriptions, l'invitation n'a pas pu être envoyée.",
+    "sourceHash": "bf72fc76a27ab406b45a5d733e9804bd"
   },
   "_invite_resultUnknown": {
     "translation": "Il n'a pas été possible d'obtenir le résultat des invitations. Elles ont peut-être été envoyées ; si tu réessaies, une deuxième invitation ne sera pas envoyée à la même personne.",
@@ -1108,8 +1108,8 @@
     "sourceHash": "cea7a0485653aecce706b3e096b28b08"
   },
   "_filmScreen_joinedMessage": {
-    "translation": "Tu as participé à l'activité.",
-    "sourceHash": "0698166ff303d80f6ffa81ee1b163c04"
+    "translation": "Vous avez rejoint le film.",
+    "sourceHash": "6a5ee4afc3843e6edcafa51cfabd90bd"
   },
   "_friends_title": {
     "translation": "Les amis",
@@ -1230,6 +1230,50 @@
   "_friends_contactChanged": {
     "translation": "Ce numéro n'appartient plus à la même personne. La liste des contacts est en cours d'actualisation.",
     "sourceHash": "d030c6ee418eb544ad9499b9c7469f45"
+  },
+  "_friends_seeAll": {
+    "translation": "Tout",
+    "sourceHash": "ff12f847c070f2f1ed0f616ab16d6753"
+  },
+  "_friends_emptyTitle": {
+    "translation": "Retrouve tes amis",
+    "sourceHash": "984ffa7d0d09b37473b004ed2e5fae71"
+  },
+  "_friends_emptyMessage": {
+    "translation": "Retrouve tes amis et profite de l'occasion pour prendre facilement des photos avec eux !",
+    "sourceHash": "53ed7eb10ceed81c194a05b357095646"
+  },
+  "_friends_requestHint": {
+    "translation": "Il aimerait être ton ami",
+    "sourceHash": "1febc8604b1de1aa621f498ef5d72c70"
+  },
+  "_friendFilm_confirmMessage": {
+    "translation": "Veux-tu créer un film commun avec {{name}} ?",
+    "sourceHash": "f58c14dc736380fece5fb46554aec1c2"
+  },
+  "_friendFilm_start": {
+    "translation": "Démarrer",
+    "sourceHash": "8b9bf5c83c10601953b26a0dd149fc2b"
+  },
+  "_friendFilm_shareFailed": {
+    "translation": "Le film a été créé mais n'a pas pu être partagé. Tu peux le partager à nouveau depuis l'écran Mes films.",
+    "sourceHash": "2ed72f1c48b34483d042952fac06ec35"
+  },
+  "_friendFilm_inviteFailed": {
+    "translation": "Le film a été créé mais {{name}} n'a pas pu être invité. Tu peux réessayer via l'icône d'ajout de personne dans le film.",
+    "sourceHash": "3d516e6b7ec8c0d93dc6992ff50d0f34"
+  },
+  "_friendFilm_openCamera": {
+    "translation": "Aller à la caméra",
+    "sourceHash": "afd5ee3c8c90204f945e13dc827b949b"
+  },
+  "_friendFilm_cameras": {
+    "translation": "Caméra",
+    "sourceHash": "cdb58b85086d36f6331f2732811396ab"
+  },
+  "_friendFilm_filmRolls": {
+    "translation": "Rouleau de film",
+    "sourceHash": "43543c6f27290a0122cc25a6622e0d61"
   },
   "_phoneVerification_changeTitle": {
     "translation": "Changer le numéro",

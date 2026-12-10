@@ -1084,12 +1084,12 @@
     "sourceHash": "06fa90b8a822ca7b019c9f6761a7df20"
   },
   "_invite_notAllowed": {
-    "translation": "All'interno dell'app, gli inviti possono essere inviati solo dal proprietario dell'attività.",
-    "sourceHash": "2337048da953eb7dab64a9c7424c0980"
+    "translation": "Gli inviti dall'app possono essere inviati solo dal proprietario del film.",
+    "sourceHash": "9c95d297d9dca9cf112cc4dff52760e6"
   },
   "_invite_notJoinable": {
-    "translation": "Questa attività è attualmente chiusa alle iscrizioni, non è stato possibile inviare un invito.",
-    "sourceHash": "d73ba7659e2ce3d508a6332d9c30cf1a"
+    "translation": "Questo film è attualmente chiuso alle iscrizioni, l'invito non è stato inviato.",
+    "sourceHash": "bf72fc76a27ab406b45a5d733e9804bd"
   },
   "_invite_resultUnknown": {
     "translation": "Non è stato possibile ottenere il risultato degli inviti. Potrebbero essere stati inviati; se riprovi, non verrà inviato un secondo invito alla stessa persona.",
@@ -1108,8 +1108,8 @@
     "sourceHash": "cea7a0485653aecce706b3e096b28b08"
   },
   "_filmScreen_joinedMessage": {
-    "translation": "Hai partecipato all'attività.",
-    "sourceHash": "0698166ff303d80f6ffa81ee1b163c04"
+    "translation": "Ti sei unito al film.",
+    "sourceHash": "6a5ee4afc3843e6edcafa51cfabd90bd"
   },
   "_friends_title": {
     "translation": "Ragazzi",
@@ -1230,6 +1230,50 @@
   "_friends_contactChanged": {
     "translation": "Questo numero non appartiene più alla stessa persona. L'elenco dei contatti viene aggiornato.",
     "sourceHash": "d030c6ee418eb544ad9499b9c7469f45"
+  },
+  "_friends_seeAll": {
+    "translation": "Tutto",
+    "sourceHash": "ff12f847c070f2f1ed0f616ab16d6753"
+  },
+  "_friends_emptyTitle": {
+    "translation": "Trova i tuoi amici",
+    "sourceHash": "984ffa7d0d09b37473b004ed2e5fae71"
+  },
+  "_friends_emptyMessage": {
+    "translation": "Trova i tuoi amici e cogli l'occasione di scattare facilmente delle foto insieme a loro!",
+    "sourceHash": "53ed7eb10ceed81c194a05b357095646"
+  },
+  "_friends_requestHint": {
+    "translation": "Vuole essere tuo amico",
+    "sourceHash": "1febc8604b1de1aa621f498ef5d72c70"
+  },
+  "_friendFilm_confirmMessage": {
+    "translation": "Vuoi creare un film condiviso con {{name}}?",
+    "sourceHash": "f58c14dc736380fece5fb46554aec1c2"
+  },
+  "_friendFilm_start": {
+    "translation": "Avvia",
+    "sourceHash": "8b9bf5c83c10601953b26a0dd149fc2b"
+  },
+  "_friendFilm_shareFailed": {
+    "translation": "Il film è stato creato ma non è stato possibile condividerlo. Puoi condividerlo di nuovo dalla schermata I miei film.",
+    "sourceHash": "2ed72f1c48b34483d042952fac06ec35"
+  },
+  "_friendFilm_inviteFailed": {
+    "translation": "Il film è stato creato ma non è stato possibile invitare {{name}}. Puoi riprovare dall'icona aggiungi persona nel film.",
+    "sourceHash": "3d516e6b7ec8c0d93dc6992ff50d0f34"
+  },
+  "_friendFilm_openCamera": {
+    "translation": "Vai alla telecamera",
+    "sourceHash": "afd5ee3c8c90204f945e13dc827b949b"
+  },
+  "_friendFilm_cameras": {
+    "translation": "Fotocamera",
+    "sourceHash": "cdb58b85086d36f6331f2732811396ab"
+  },
+  "_friendFilm_filmRolls": {
+    "translation": "Rullo di pellicola",
+    "sourceHash": "43543c6f27290a0122cc25a6622e0d61"
   },
   "_phoneVerification_changeTitle": {
     "translation": "Cambia il numero",
