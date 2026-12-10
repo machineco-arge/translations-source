@@ -1482,7 +1482,17 @@
             "_notifications_specialRequestRejectedTitle": "Your Join Request Was Rejected",
             "_notifications_specialRequestRejectedBody": "Your request to join the film \"{{activityName}}\" was not accepted.",
             "_notifications_specialParticipantRemovedTitle": "You Were Removed from the Film",
-            "_notifications_specialParticipantRemovedBody": "You were removed from the film \"{{activityName}}\"."
+            "_notifications_specialParticipantRemovedBody": "You were removed from the film \"{{activityName}}\".",
+            "_notifications_noFilmAfterOnboardingTitle": "Start Your First Film ✨",
+            "_notifications_noFilmAfterOnboardingBody": "Remember your day in a few frames. Start your first film.",
+            "_notifications_noFilm3DaysInactivityTitle": "Even an ordinary day can look like a film.",
+            "_notifications_noFilm1WeekTitle": "Let this week leave a film behind.",
+            "_notifications_noFilm1MonthBody": "The month is over. Remember it like an analog film.",
+            "_notifications_friendRequestBody": "{{userName}} sent you a friend request.",
+            "_notifications_friendRequestAcceptedBody": "{{userName}} accepted your friend request.",
+            "_notifications_activityInvitationTitle": "New Film Invitation",
+            "_notifications_activityInvitationBody": "{{userName}} invited you to the film \"{{activityName}}\".",
+            "_notifications_invitedFriendJoinedBody": "{{userName}} joined the film \"{{activityName}}\"."
         },
         "de": {
             "_notifications_albumReadyTitle": "Dein Film ist fertig! 🎉",
@@ -1500,7 +1510,17 @@
             "_notifications_specialRequestRejectedTitle": "Deine Beitrittsanfrage wurde abgelehnt",
             "_notifications_specialRequestRejectedBody": "Deine Anfrage, dem Film \"{{activityName}}\" beizutreten, wurde nicht akzeptiert.",
             "_notifications_specialParticipantRemovedTitle": "Du wurdest aus dem Film entfernt",
-            "_notifications_specialParticipantRemovedBody": "Du wurdest aus dem Film \"{{activityName}}\" entfernt."
+            "_notifications_specialParticipantRemovedBody": "Du wurdest aus dem Film \"{{activityName}}\" entfernt.",
+            "_notifications_noFilmAfterOnboardingTitle": "Starte deinen ersten Film ✨",
+            "_notifications_noFilmAfterOnboardingBody": "Halte deinen Tag in ein paar Bildern fest. Starte deinen ersten Film.",
+            "_notifications_noFilm3DaysInactivityTitle": "Selbst ein gewöhnlicher Tag kann wie ein Film aussehen.",
+            "_notifications_noFilm1WeekTitle": "Lass von dieser Woche einen Film bleiben.",
+            "_notifications_noFilm1MonthBody": "Der Monat ist vorbei. Erinnere dich an ihn wie an einen analogen Film.",
+            "_notifications_friendRequestBody": "{{userName}} hat dir eine Freundschaftsanfrage gesendet.",
+            "_notifications_friendRequestAcceptedBody": "{{userName}} hat deine Freundschaftsanfrage angenommen.",
+            "_notifications_activityInvitationTitle": "Neue Filmeinladung",
+            "_notifications_activityInvitationBody": "{{userName}} hat dich zum Film \"{{activityName}}\" eingeladen.",
+            "_notifications_invitedFriendJoinedBody": "{{userName}} ist dem Film \"{{activityName}}\" beigetreten."
         },
         "es": {
             "_notifications_albumReadyTitle": "¡Tu film está listo! 🎉",
@@ -1518,7 +1538,17 @@
             "_notifications_specialRequestRejectedTitle": "Tu solicitud de unión fue rechazada",
             "_notifications_specialRequestRejectedBody": "Tu solicitud para unirte al film \"{{activityName}}\" no fue aceptada.",
             "_notifications_specialParticipantRemovedTitle": "Te eliminaron del film",
-            "_notifications_specialParticipantRemovedBody": "Te eliminaron del film \"{{activityName}}\"."
+            "_notifications_specialParticipantRemovedBody": "Te eliminaron del film \"{{activityName}}\".",
+            "_notifications_noFilmAfterOnboardingTitle": "Empieza tu primer film ✨",
+            "_notifications_noFilmAfterOnboardingBody": "Recuerda tu día en unos pocos fotogramas. Empieza tu primer film.",
+            "_notifications_noFilm3DaysInactivityTitle": "Incluso un día cualquiera puede parecer una película.",
+            "_notifications_noFilm1WeekTitle": "Que de esta semana quede un film.",
+            "_notifications_noFilm1MonthBody": "El mes terminó. Recuérdalo como un film analógico.",
+            "_notifications_friendRequestBody": "{{userName}} te envió una solicitud de amistad.",
+            "_notifications_friendRequestAcceptedBody": "{{userName}} aceptó tu solicitud de amistad.",
+            "_notifications_activityInvitationTitle": "Nueva invitación a un film",
+            "_notifications_activityInvitationBody": "{{userName}} te invitó al film \"{{activityName}}\".",
+            "_notifications_invitedFriendJoinedBody": "{{userName}} se unió al film \"{{activityName}}\"."
         },
         "fr": {
             "_notifications_albumReadyTitle": "Ton film est prêt ! 🎉",
@@ -1536,7 +1566,17 @@
             "_notifications_specialRequestRejectedTitle": "Ta demande d'adhésion a été refusée",
             "_notifications_specialRequestRejectedBody": "Ta demande pour rejoindre le film « {{activityName}} » n'a pas été acceptée.",
             "_notifications_specialParticipantRemovedTitle": "Tu as été retiré du film",
-            "_notifications_specialParticipantRemovedBody": "Tu as été retiré du film « {{activityName}} »."
+            "_notifications_specialParticipantRemovedBody": "Tu as été retiré du film « {{activityName}} ».",
+            "_notifications_noFilmAfterOnboardingTitle": "Lance ton premier film ✨",
+            "_notifications_noFilmAfterOnboardingBody": "Garde le souvenir de ta journée en quelques images. Lance ton premier film.",
+            "_notifications_noFilm3DaysInactivityTitle": "Même une journée ordinaire peut ressembler à un film.",
+            "_notifications_noFilm1WeekTitle": "Garde un film de cette semaine.",
+            "_notifications_noFilm1MonthBody": "Le mois est terminé. Souviens-toi de ce mois comme d'un film argentique.",
+            "_notifications_friendRequestBody": "{{userName}} t'a envoyé une demande d'ami.",
+            "_notifications_friendRequestAcceptedBody": "{{userName}} a accepté ta demande d'ami.",
+            "_notifications_activityInvitationTitle": "Nouvelle invitation à un film",
+            "_notifications_activityInvitationBody": "{{userName}} t'a invité au film « {{activityName}} ».",
+            "_notifications_invitedFriendJoinedBody": "{{userName}} a rejoint le film « {{activityName}} »."
         },
         "it": {
             "_notifications_albumReadyTitle": "Il tuo film è pronto! 🎉",
@@ -1554,7 +1594,17 @@
             "_notifications_specialRequestRejectedTitle": "La tua richiesta di unione è stata rifiutata",
             "_notifications_specialRequestRejectedBody": "La tua richiesta di unirti al film \"{{activityName}}\" non è stata accettata.",
             "_notifications_specialParticipantRemovedTitle": "Sei stato rimosso dal film",
-            "_notifications_specialParticipantRemovedBody": "Sei stato rimosso dal film \"{{activityName}}\"."
+            "_notifications_specialParticipantRemovedBody": "Sei stato rimosso dal film \"{{activityName}}\".",
+            "_notifications_noFilmAfterOnboardingTitle": "Inizia il tuo primo film ✨",
+            "_notifications_noFilmAfterOnboardingBody": "Ricorda la tua giornata in pochi scatti. Inizia il tuo primo film.",
+            "_notifications_noFilm3DaysInactivityTitle": "Anche una giornata qualunque può sembrare un film.",
+            "_notifications_noFilm1WeekTitle": "Lascia che di questa settimana resti un film.",
+            "_notifications_noFilm1MonthBody": "Il mese è finito. Ricordalo come un film analogico.",
+            "_notifications_friendRequestBody": "{{userName}} ti ha inviato una richiesta di amicizia.",
+            "_notifications_friendRequestAcceptedBody": "{{userName}} ha accettato la tua richiesta di amicizia.",
+            "_notifications_activityInvitationTitle": "Nuovo invito a un film",
+            "_notifications_activityInvitationBody": "{{userName}} ti ha invitato al film \"{{activityName}}\".",
+            "_notifications_invitedFriendJoinedBody": "{{userName}} si è unito al film \"{{activityName}}\"."
         },
         "ja": {
             "_notifications_albumReadyTitle": "フィルムの準備ができました！🎉",
@@ -1572,7 +1622,17 @@
             "_notifications_specialRequestRejectedTitle": "参加リクエストが拒否されました",
             "_notifications_specialRequestRejectedBody": "フィルム「{{activityName}}」への参加リクエストは承認されませんでした。",
             "_notifications_specialParticipantRemovedTitle": "フィルムから削除されました",
-            "_notifications_specialParticipantRemovedBody": "フィルム「{{activityName}}」から削除されました。"
+            "_notifications_specialParticipantRemovedBody": "フィルム「{{activityName}}」から削除されました。",
+            "_notifications_noFilmAfterOnboardingTitle": "最初のフィルムを始めよう ✨",
+            "_notifications_noFilmAfterOnboardingBody": "今日を数枚の写真で残そう。最初のフィルムを始めよう。",
+            "_notifications_noFilm3DaysInactivityTitle": "ありふれた一日も、フィルムのように見えるかもしれません。",
+            "_notifications_noFilm1WeekTitle": "今週の思い出をフィルムに残そう。",
+            "_notifications_noFilm1MonthBody": "今月が終わりました。この1か月をアナログフィルムのように振り返ろう。",
+            "_notifications_friendRequestBody": "{{userName}} から友達リクエストが届きました。",
+            "_notifications_friendRequestAcceptedBody": "{{userName}} が友達リクエストを承認しました。",
+            "_notifications_activityInvitationTitle": "新しいフィルムへの招待",
+            "_notifications_activityInvitationBody": "{{userName}} からフィルム「{{activityName}}」に招待されました。",
+            "_notifications_invitedFriendJoinedBody": "{{userName}} がフィルム「{{activityName}}」に参加しました。"
         },
         "ko": {
             "_notifications_albumReadyTitle": "필름이 준비됐어요! 🎉",
@@ -1590,7 +1650,17 @@
             "_notifications_specialRequestRejectedTitle": "참가 요청이 거절됐어요",
             "_notifications_specialRequestRejectedBody": "필름 \"{{activityName}}\" 참가 요청이 수락되지 않았어요.",
             "_notifications_specialParticipantRemovedTitle": "필름에서 제외됐어요",
-            "_notifications_specialParticipantRemovedBody": "필름 \"{{activityName}}\"에서 제외됐어요."
+            "_notifications_specialParticipantRemovedBody": "필름 \"{{activityName}}\"에서 제외됐어요.",
+            "_notifications_noFilmAfterOnboardingTitle": "첫 필름을 시작해 보세요 ✨",
+            "_notifications_noFilmAfterOnboardingBody": "오늘 하루를 몇 장의 사진으로 기억해 보세요. 첫 필름을 시작해 보세요.",
+            "_notifications_noFilm3DaysInactivityTitle": "평범한 하루도 필름처럼 보일 수 있어요.",
+            "_notifications_noFilm1WeekTitle": "이번 주를 필름으로 남겨 보세요.",
+            "_notifications_noFilm1MonthBody": "한 달이 끝났어요. 이번 달을 아날로그 필름처럼 기억해 보세요.",
+            "_notifications_friendRequestBody": "{{userName}}님이 친구 요청을 보냈어요.",
+            "_notifications_friendRequestAcceptedBody": "{{userName}}님이 친구 요청을 수락했어요.",
+            "_notifications_activityInvitationTitle": "새 필름 초대",
+            "_notifications_activityInvitationBody": "{{userName}}님이 필름 \"{{activityName}}\"에 초대했어요.",
+            "_notifications_invitedFriendJoinedBody": "{{userName}}님이 필름 \"{{activityName}}\"에 참여했어요."
         },
         "nl": {
             "_notifications_albumReadyTitle": "Je film is klaar! 🎉",
@@ -1644,7 +1714,17 @@
             "_notifications_specialRequestRejectedTitle": "Sua solicitação de entrada foi rejeitada",
             "_notifications_specialRequestRejectedBody": "Sua solicitação para entrar no filme \"{{activityName}}\" não foi aceita.",
             "_notifications_specialParticipantRemovedTitle": "Você foi removido do filme",
-            "_notifications_specialParticipantRemovedBody": "Você foi removido do filme \"{{activityName}}\"."
+            "_notifications_specialParticipantRemovedBody": "Você foi removido do filme \"{{activityName}}\".",
+            "_notifications_noFilmAfterOnboardingTitle": "Comece seu primeiro filme ✨",
+            "_notifications_noFilmAfterOnboardingBody": "Guarde seu dia em alguns cliques. Comece seu primeiro filme.",
+            "_notifications_noFilm3DaysInactivityTitle": "Até um dia comum pode parecer um filme.",
+            "_notifications_noFilm1WeekTitle": "Deixe um filme desta semana.",
+            "_notifications_noFilm1MonthBody": "O mês acabou. Relembre este mês como um filme analógico.",
+            "_notifications_friendRequestBody": "{{userName}} enviou uma solicitação de amizade para você.",
+            "_notifications_friendRequestAcceptedBody": "{{userName}} aceitou sua solicitação de amizade.",
+            "_notifications_activityInvitationTitle": "Novo convite para filme",
+            "_notifications_activityInvitationBody": "{{userName}} convidou você para o filme \"{{activityName}}\".",
+            "_notifications_invitedFriendJoinedBody": "{{userName}} entrou no filme \"{{activityName}}\"."
         },
         "ru": {
             "_notifications_albumReadyTitle": "Твой фильм готов! 🎉",
@@ -1662,7 +1742,17 @@
             "_notifications_specialRequestRejectedTitle": "Твой запрос на присоединение отклонён",
             "_notifications_specialRequestRejectedBody": "Твой запрос на присоединение к фильму «{{activityName}}» не был принят.",
             "_notifications_specialParticipantRemovedTitle": "Тебя удалили из фильма",
-            "_notifications_specialParticipantRemovedBody": "Тебя удалили из фильма «{{activityName}}»."
+            "_notifications_specialParticipantRemovedBody": "Тебя удалили из фильма «{{activityName}}».",
+            "_notifications_noFilmAfterOnboardingTitle": "Начни свой первый фильм ✨",
+            "_notifications_noFilmAfterOnboardingBody": "Запомни свой день в нескольких кадрах. Начни свой первый фильм.",
+            "_notifications_noFilm3DaysInactivityTitle": "Даже обычный день может выглядеть как фильм.",
+            "_notifications_noFilm1WeekTitle": "Пусть от этой недели останется фильм.",
+            "_notifications_noFilm1MonthBody": "Месяц закончился. Вспомни его как аналоговый фильм.",
+            "_notifications_friendRequestBody": "{{userName}} отправил(а) тебе заявку в друзья.",
+            "_notifications_friendRequestAcceptedBody": "{{userName}} принял(а) твою заявку в друзья.",
+            "_notifications_activityInvitationTitle": "Новое приглашение в фильм",
+            "_notifications_activityInvitationBody": "{{userName}} пригласил(а) тебя в фильм «{{activityName}}».",
+            "_notifications_invitedFriendJoinedBody": "{{userName}} присоединился(-ась) к фильму «{{activityName}}»."
         },
         "zh": {
             "_notifications_albumReadyTitle": "你的胶卷已就绪！🎉",
@@ -1680,7 +1770,17 @@
             "_notifications_specialRequestRejectedTitle": "你的加入请求被拒绝",
             "_notifications_specialRequestRejectedBody": "你加入胶卷「{{activityName}}」的请求未被接受。",
             "_notifications_specialParticipantRemovedTitle": "你已被移出胶卷",
-            "_notifications_specialParticipantRemovedBody": "你已被移出胶卷「{{activityName}}」。"
+            "_notifications_specialParticipantRemovedBody": "你已被移出胶卷「{{activityName}}」。",
+            "_notifications_noFilmAfterOnboardingTitle": "开始你的第一卷胶卷 ✨",
+            "_notifications_noFilmAfterOnboardingBody": "用几张照片记住今天。开始你的第一卷胶卷吧。",
+            "_notifications_noFilm3DaysInactivityTitle": "即使平凡的一天，也能看起来像一卷胶卷。",
+            "_notifications_noFilm1WeekTitle": "为这一周留下一卷胶卷吧。",
+            "_notifications_noFilm1MonthBody": "这个月结束了。像回看一卷胶片那样回忆这个月吧。",
+            "_notifications_friendRequestBody": "{{userName}} 向你发送了好友请求。",
+            "_notifications_friendRequestAcceptedBody": "{{userName}} 接受了你的好友请求。",
+            "_notifications_activityInvitationTitle": "新的胶卷邀请",
+            "_notifications_activityInvitationBody": "{{userName}} 邀请你加入胶卷「{{activityName}}」。",
+            "_notifications_invitedFriendJoinedBody": "{{userName}} 加入了胶卷「{{activityName}}」。"
         }
     }
 }
