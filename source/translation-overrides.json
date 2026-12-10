@@ -149,7 +149,13 @@
             "_friends_blockConfirm": "{{name}} block? Pending requests between you will be canceled.",
             "_phoneVerification_currentNumber": "Current number: {{maskedNumber}}. This number will remain linked until the new number is verified.",
             "_phoneVerification_changed": "Number updated: {{maskedNumber}}. You can reconnect your contacts to find new friends.",
-            "_socialSettings_unblockConfirm": "{{name}} user's block removed?"
+            "_socialSettings_unblockConfirm": "{{name}} user's block removed?",
+            "_invite_notAllowed": "In-app invites can only be sent by the film owner.",
+            "_invite_notJoinable": "This film is currently closed to joining, so the invite could not be sent.",
+            "_filmScreen_joinedMessage": "You joined the film.",
+            "_friendFilm_confirmMessage": "Would you like to create a shared film with {{name}}?",
+            "_friendFilm_shareFailed": "The film was created but couldn't be shared. You can share it again from the My Films screen.",
+            "_friendFilm_inviteFailed": "The film was created but {{name}} couldn't be invited. You can try again using the add person icon in the film."
         },
         "de": {
             "_selectFilm_activityCooldownHours": "{{hours}} Stunden",
@@ -287,7 +293,13 @@
             "_friends_blockConfirm": "{{name}} blockieren? Ausstehende Anfragen zwischen Ihnen werden abgebrochen.",
             "_phoneVerification_currentNumber": "Aktuelle Nummer: {{maskedNumber}}. Diese Nummer bleibt verknüpft, bis die neue Nummer verifiziert ist.",
             "_phoneVerification_changed": "Nummer aktualisiert: {{maskedNumber}}. Sie können Ihre Kontakte neu verbinden, um neue Freunde zu finden.",
-            "_socialSettings_unblockConfirm": "{{name}} Benutzerblock entfernt?"
+            "_socialSettings_unblockConfirm": "{{name}} Benutzerblock entfernt?",
+            "_invite_notAllowed": "Einladungen in der App können nur vom Filminhaber gesendet werden.",
+            "_invite_notJoinable": "Dieser Film ist derzeit für den Beitritt geschlossen, die Einladung konnte nicht gesendet werden.",
+            "_filmScreen_joinedMessage": "Sie sind dem Film beigetreten.",
+            "_friendFilm_confirmMessage": "Möchtest du einen gemeinsamen Film mit {{name}} erstellen?",
+            "_friendFilm_shareFailed": "Der Film wurde erstellt, konnte aber nicht geteilt werden. Du kannst ihn über den Bildschirm „Meine Filme“ erneut teilen.",
+            "_friendFilm_inviteFailed": "Der Film wurde erstellt, aber {{name}} konnte nicht eingeladen werden. Du kannst es über das Symbol „Person hinzufügen“ im Film erneut versuchen."
         },
         "es": {
             "_selectFilm_activityCooldownHours": "{{hours}} horas",
@@ -425,7 +437,13 @@
             "_friends_blockConfirm": "{{name}} bloquear? Las solicitudes pendientes entre ustedes serán canceladas.",
             "_phoneVerification_currentNumber": "Número actual: {{maskedNumber}}. Este número permanecerá vinculado hasta que se verifique el nuevo número.",
             "_phoneVerification_changed": "Número actualizado: {{maskedNumber}}. Puede reconectar sus contactos para encontrar nuevos amigos.",
-            "_socialSettings_unblockConfirm": "{{name}} bloqueo de usuario eliminado?"
+            "_socialSettings_unblockConfirm": "{{name}} bloqueo de usuario eliminado?",
+            "_invite_notAllowed": "Las invitaciones desde la app solo las puede enviar el propietario del film.",
+            "_invite_notJoinable": "Este film está cerrado a nuevas uniones en este momento, no se pudo enviar la invitación.",
+            "_filmScreen_joinedMessage": "Te uniste al film.",
+            "_friendFilm_confirmMessage": "¿Quieres crear un film compartido con {{name}}?",
+            "_friendFilm_shareFailed": "El film se creó, pero no se pudo compartir. Puedes volver a compartirlo desde la pantalla Mis films.",
+            "_friendFilm_inviteFailed": "El film se creó, pero no se pudo invitar a {{name}}. Puedes intentarlo de nuevo con el icono de añadir persona en el film."
         },
         "fr": {
             "_selectFilm_activityCooldownHours": "{{hours}} heures",
@@ -563,7 +581,13 @@
             "_friends_blockConfirm": "{{name}} bloquer? Les demandes en attente entre vous seront annulées.",
             "_phoneVerification_currentNumber": "Numéro actuel: {{maskedNumber}}. Ce numéro restera lié jusqu'à la vérification du nouveau numéro.",
             "_phoneVerification_changed": "Numéro mis à jour: {{maskedNumber}}. Vous pouvez reconnecter vos contacts pour trouver de nouveaux amis.",
-            "_socialSettings_unblockConfirm": "{{name}} bloc utilisateur supprimé?"
+            "_socialSettings_unblockConfirm": "{{name}} bloc utilisateur supprimé?",
+            "_invite_notAllowed": "Les invitations depuis l'application ne peuvent être envoyées que par le propriétaire du film.",
+            "_invite_notJoinable": "Ce film est actuellement fermé aux inscriptions, l'invitation n'a pas pu être envoyée.",
+            "_filmScreen_joinedMessage": "Vous avez rejoint le film.",
+            "_friendFilm_confirmMessage": "Veux-tu créer un film commun avec {{name}} ?",
+            "_friendFilm_shareFailed": "Le film a été créé mais n'a pas pu être partagé. Tu peux le partager à nouveau depuis l'écran Mes films.",
+            "_friendFilm_inviteFailed": "Le film a été créé mais {{name}} n'a pas pu être invité. Tu peux réessayer via l'icône d'ajout de personne dans le film."
         },
         "it": {
             "_selectFilm_activityCooldownHours": "{{hours}} ore",
@@ -701,7 +725,13 @@
             "_friends_blockConfirm": "{{name}} bloccare? Le richieste in sospeso tra voi saranno annullate.",
             "_phoneVerification_currentNumber": "Numero corrente: {{maskedNumber}}. Questo numero rimarrà collegato fino alla verifica del nuovo numero.",
             "_phoneVerification_changed": "Numero aggiornato: {{maskedNumber}}. Puoi riconnetere i tuoi contatti per trovare nuovi amici.",
-            "_socialSettings_unblockConfirm": "{{name}} blocco utente eliminato?"
+            "_socialSettings_unblockConfirm": "{{name}} blocco utente eliminato?",
+            "_invite_notAllowed": "Gli inviti dall'app possono essere inviati solo dal proprietario del film.",
+            "_invite_notJoinable": "Questo film è attualmente chiuso alle iscrizioni, l'invito non è stato inviato.",
+            "_filmScreen_joinedMessage": "Ti sei unito al film.",
+            "_friendFilm_confirmMessage": "Vuoi creare un film condiviso con {{name}}?",
+            "_friendFilm_shareFailed": "Il film è stato creato ma non è stato possibile condividerlo. Puoi condividerlo di nuovo dalla schermata I miei film.",
+            "_friendFilm_inviteFailed": "Il film è stato creato ma non è stato possibile invitare {{name}}. Puoi riprovare dall'icona aggiungi persona nel film."
         },
         "ja": {
             "_selectFilm_activityCooldownHours": "{{hours}} 時間",
@@ -839,7 +869,13 @@
             "_friends_blockConfirm": "{{name}} をブロックしますか？あなたと {{name}} の間の保留中のリクエストはキャンセルされます。",
             "_phoneVerification_currentNumber": "現在の番号: {{maskedNumber}}。この番号は新しい番号が確認されるまでリンクされたままです。",
             "_phoneVerification_changed": "番号が更新されました: {{maskedNumber}}。新しい友達を見つけるために連絡先を再接続できます。",
-            "_socialSettings_unblockConfirm": "{{name}} ユーザーのブロックが解除されましたか？"
+            "_socialSettings_unblockConfirm": "{{name}} ユーザーのブロックが解除されましたか？",
+            "_invite_notAllowed": "アプリ内からの招待は、フィルムの所有者のみが送信できます。",
+            "_invite_notJoinable": "このフィルムは現在参加を受け付けていないため、招待を送信できませんでした。",
+            "_filmScreen_joinedMessage": "フィルムに参加しました。",
+            "_friendFilm_confirmMessage": "{{name}} と共有フィルムを作成しますか？",
+            "_friendFilm_shareFailed": "フィルムは作成されましたが、共有できませんでした。「マイフィルム」画面から再度共有できます。",
+            "_friendFilm_inviteFailed": "フィルムは作成されましたが、{{name}} を招待できませんでした。フィルム内の人物追加アイコンから再度お試しください。"
         },
         "ko": {
             "_selectFilm_activityCooldownHours": "{{hours}} 시간",
@@ -977,7 +1013,13 @@
             "_friends_blockConfirm": "{{name}} 친구를 차단하시겠습니까? 당신과 {{name}} 사이의 보류 중인 요청은 취소됩니다.",
             "_phoneVerification_currentNumber": "현재 번호: {{maskedNumber}}。이 번호는 새 번호가 확인될 때까지 연결된 상태로 유지됩니다.",
             "_phoneVerification_changed": "번호가 업데이트되었습니다: {{maskedNumber}}。새 친구를 찾기 위해 연락처를 다시 연결할 수 있습니다.",
-            "_socialSettings_unblockConfirm": "{{name}} 사용자의 차단이 해제되었습니까?"
+            "_socialSettings_unblockConfirm": "{{name}} 사용자의 차단이 해제되었습니까?",
+            "_invite_notAllowed": "앱 내 초대는 필름 소유자만 보낼 수 있습니다.",
+            "_invite_notJoinable": "이 필름은 현재 참가가 닫혀 있어 초대를 보내지 못했습니다.",
+            "_filmScreen_joinedMessage": "필름에 참가했습니다.",
+            "_friendFilm_confirmMessage": "{{name}}님과 공유 필름을 만들까요?",
+            "_friendFilm_shareFailed": "필름은 생성되었지만 공유하지 못했습니다. 내 필름 화면에서 다시 공유할 수 있습니다.",
+            "_friendFilm_inviteFailed": "필름은 생성되었지만 {{name}}님을 초대하지 못했습니다. 필름의 사람 추가 아이콘에서 다시 시도할 수 있습니다."
         },
         "pt": {
             "_selectFilm_activityCooldownHours": "{{hours}} horas",
@@ -1115,7 +1157,13 @@
             "_friends_blockConfirm": "{{name}} bloquear? Solicitações pendentes entre você e {{name}} serão canceladas.",
             "_phoneVerification_currentNumber": "Número atual: {{maskedNumber}}. Este número permanecerá vinculado até que o novo número seja verificado.",
             "_phoneVerification_changed": "Número atualizado: {{maskedNumber}}. Você pode reconectar seus contatos para encontrar novos amigos.",
-            "_socialSettings_unblockConfirm": "{{name}} bloqueio de usuário removido?"
+            "_socialSettings_unblockConfirm": "{{name}} bloqueio de usuário removido?",
+            "_invite_notAllowed": "Convites pelo app só podem ser enviados pelo proprietário do filme.",
+            "_invite_notJoinable": "Este filme está fechado para novas entradas no momento, o convite não pôde ser enviado.",
+            "_filmScreen_joinedMessage": "Você entrou no filme.",
+            "_friendFilm_confirmMessage": "Quer criar um filme compartilhado com {{name}}?",
+            "_friendFilm_shareFailed": "O filme foi criado, mas não pôde ser compartilhado. Você pode compartilhá-lo novamente na tela Meus filmes.",
+            "_friendFilm_inviteFailed": "O filme foi criado, mas não foi possível convidar {{name}}. Você pode tentar novamente pelo ícone de adicionar pessoa no filme."
         },
         "ru": {
             "_selectFilm_activityCooldownHours": "{{hours}} часов",
@@ -1253,7 +1301,13 @@
             "_friends_blockConfirm": "{{name}} заблокировать? Запросы между вами и {{name}} будут отменены.",
             "_phoneVerification_currentNumber": "Текущий номер: {{maskedNumber}}. Этот номер останется связанным до тех пор, пока не будет подтвержден новый номер.",
             "_phoneVerification_changed": "Номер обновлен: {{maskedNumber}}. Вы можете переподключить свои контакты, чтобы найти новых друзей.",
-            "_socialSettings_unblockConfirm": "{{name}} блокировка пользователя удалена?"
+            "_socialSettings_unblockConfirm": "{{name}} блокировка пользователя удалена?",
+            "_invite_notAllowed": "Приглашения из приложения может отправлять только владелец фильма.",
+            "_invite_notJoinable": "Этот фильм сейчас закрыт для присоединения, приглашение не отправлено.",
+            "_filmScreen_joinedMessage": "Вы присоединились к фильму.",
+            "_friendFilm_confirmMessage": "Хотите создать общий фильм с {{name}}?",
+            "_friendFilm_shareFailed": "Фильм создан, но поделиться им не удалось. Вы можете поделиться им снова на экране «Мои фильмы».",
+            "_friendFilm_inviteFailed": "Фильм создан, но пригласить {{name}} не удалось. Вы можете попробовать снова с помощью значка добавления человека в фильме."
         },
         "zh": {
             "_selectFilm_activityCooldownHours": "{{hours}} 小时",
@@ -1391,7 +1445,13 @@
             "_friends_blockConfirm": "{{name}} 封锁？您与 {{name}} 之间的待处理请求将被取消。",
             "_phoneVerification_currentNumber": "当前号码: {{maskedNumber}}。此号码将保持关联，直到新号码验证为止。",
             "_phoneVerification_changed": "号码已更新: {{maskedNumber}}。您可以重新连接联系人以找到新朋友。",
-            "_socialSettings_unblockConfirm": "{{name}} 用户封锁已解除？"
+            "_socialSettings_unblockConfirm": "{{name}} 用户封锁已解除？",
+            "_invite_notAllowed": "应用内邀请只能由胶卷所有者发送。",
+            "_invite_notJoinable": "此胶卷目前不接受加入，邀请未能发送。",
+            "_filmScreen_joinedMessage": "您已加入此胶卷。",
+            "_friendFilm_confirmMessage": "要与 {{name}} 创建共享胶卷吗？",
+            "_friendFilm_shareFailed": "胶卷已创建，但分享失败。你可以在“我的胶卷”页面重新分享。",
+            "_friendFilm_inviteFailed": "胶卷已创建，但未能邀请 {{name}}。你可以通过胶卷中的添加成员图标重试。"
         },
         "tr": {
             "_common_delete": "Sil",
