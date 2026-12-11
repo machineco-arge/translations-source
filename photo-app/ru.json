@@ -732,8 +732,8 @@
     "sourceHash": "20695a139100825114284d072ec0101f"
   },
   "_phoneVerification_intro": {
-    "translation": "Ваш номер используется только для сопоставления с контактами из вашей адресной книги, регистрироваться не нужно. Код подтверждения будет отправлен на этот номер через WhatsApp.",
-    "sourceHash": "dc412d9438383cce53a3329d16b3d461"
+    "translation": "Ваш номер используется исключительно для сопоставления с пользователями из списка контактов; регистрироваться не нужно. Код подтверждения будет отправлен на этот номер через WhatsApp.",
+    "sourceHash": "d6618cd154d35f02fc24f6eafbc5062d"
   },
   "_phoneVerification_countryLabel": {
     "translation": "Страна",
@@ -864,8 +864,8 @@
     "sourceHash": "2c05924e36b0b903a31502659625f72e"
   },
   "_contactsAccess_disclosure": {
-    "translation": "Номера телефонов из вашего адресной книги отправляются на сервер исключительно для поиска пользователей FilmCam36 и не сохраняются. Имена и прочая информация не покидают ваше устройство.",
-    "sourceHash": "1ee87753c40180288ad33a46d8baf82d"
+    "translation": "Номера телефонов пользователей передаются исключительно для поиска тех, кто использует FilmCam36, и не сохраняются.",
+    "sourceHash": "41f2626af85bd229bb2e835c5e661eb3"
   },
   "_contactsAccess_allow": {
     "translation": "Предоставить доступ к пользователям",
@@ -1302,6 +1302,10 @@
   "_friendFilm_filmRolls": {
     "translation": "Рулон пленки",
     "sourceHash": "43543c6f27290a0122cc25a6622e0d61"
+  },
+  "_friends_newRequests": {
+    "translation": "Поступил новый запрос на добавление в друзья",
+    "sourceHash": "6db20bda14c62764602a46edd5c1c462"
   },
   "_phoneVerification_changeTitle": {
     "translation": "Изменить номер",
@@ -2818,5 +2822,9 @@
   "_common_or": {
     "translation": "Или",
     "sourceHash": "5014044f9cdb5c0939ef753e19d0b82f"
+  },
+  "_common_back": {
+    "translation": "Вернуться",
+    "sourceHash": "4b565b27f137a3ebf23bb188c5e34cab"
   }
 }

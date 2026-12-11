@@ -732,8 +732,8 @@
     "sourceHash": "20695a139100825114284d072ec0101f"
   },
   "_phoneVerification_intro": {
-    "translation": "Your number is used only to match with contacts in your address book; you don't need to sign up. The verification code will be sent to this number via WhatsApp.",
-    "sourceHash": "dc412d9438383cce53a3329d16b3d461"
+    "translation": "Your number is used only to match users in your contacts; you don't need to sign up. A verification code will be sent to this number via WhatsApp.",
+    "sourceHash": "d6618cd154d35f02fc24f6eafbc5062d"
   },
   "_phoneVerification_countryLabel": {
     "translation": "Country",
@@ -864,8 +864,8 @@
     "sourceHash": "2c05924e36b0b903a31502659625f72e"
   },
   "_contactsAccess_disclosure": {
-    "translation": "The phone numbers in your contacts are sent to the server solely to find people who use FilmCam36 and are not stored. Names and other information do not leave your device.",
-    "sourceHash": "1ee87753c40180288ad33a46d8baf82d"
+    "translation": "The phone numbers in their contacts are sent solely to find other FilmCam36 users; they are not stored.",
+    "sourceHash": "41f2626af85bd229bb2e835c5e661eb3"
   },
   "_contactsAccess_allow": {
     "translation": "Grant access to your contacts",
@@ -1302,6 +1302,10 @@
   "_friendFilm_filmRolls": {
     "translation": "Film Roll",
     "sourceHash": "43543c6f27290a0122cc25a6622e0d61"
+  },
+  "_friends_newRequests": {
+    "translation": "You have a new friend request",
+    "sourceHash": "6db20bda14c62764602a46edd5c1c462"
   },
   "_phoneVerification_changeTitle": {
     "translation": "Change the number",
@@ -2818,5 +2822,9 @@
   "_common_or": {
     "translation": "Or",
     "sourceHash": "5014044f9cdb5c0939ef753e19d0b82f"
+  },
+  "_common_back": {
+    "translation": "Back",
+    "sourceHash": "4b565b27f137a3ebf23bb188c5e34cab"
   }
 }

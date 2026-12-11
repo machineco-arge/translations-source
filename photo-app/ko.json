@@ -732,8 +732,8 @@
     "sourceHash": "20695a139100825114284d072ec0101f"
   },
   "_phoneVerification_intro": {
-    "translation": "이 번호는 연락처 목록에 있는 사람들과만 연결하는 데 사용되며, 별도로 가입할 필요는 없습니다. 인증 코드는 WhatsApp을 통해 이 번호로 전송됩니다.",
-    "sourceHash": "dc412d9438383cce53a3329d16b3d461"
+    "translation": "이 번호는 연락처 목록에 있는 사용자와만 매칭하는 데 사용되며, 별도로 가입할 필요는 없습니다. 인증 코드는 WhatsApp을 통해 이 번호로 전송됩니다.",
+    "sourceHash": "d6618cd154d35f02fc24f6eafbc5062d"
   },
   "_phoneVerification_countryLabel": {
     "translation": "국가",
@@ -864,8 +864,8 @@
     "sourceHash": "2c05924e36b0b903a31502659625f72e"
   },
   "_contactsAccess_disclosure": {
-    "translation": "연락처에 저장된 전화번호는 FilmCam36 사용자를 찾기 위한 목적으로만 서버로 전송되며, 저장되지는 않습니다. 이름 및 기타 정보는 기기를 벗어나지 않습니다.",
-    "sourceHash": "1ee87753c40180288ad33a46d8baf82d"
+    "translation": "연락처에 저장된 번호는 FilmCam36 사용자를 찾기 위한 목적으로만 전송되며, 저장되지는 않습니다.",
+    "sourceHash": "41f2626af85bd229bb2e835c5e661eb3"
   },
   "_contactsAccess_allow": {
     "translation": "해당 사용자에게 접근 권한을 부여하세요",
@@ -1302,6 +1302,10 @@
   "_friendFilm_filmRolls": {
     "translation": "필름 롤",
     "sourceHash": "43543c6f27290a0122cc25a6622e0d61"
+  },
+  "_friends_newRequests": {
+    "translation": "새로운 친구 요청이 있습니다",
+    "sourceHash": "6db20bda14c62764602a46edd5c1c462"
   },
   "_phoneVerification_changeTitle": {
     "translation": "번호 변경",
@@ -2818,5 +2822,9 @@
   "_common_or": {
     "translation": "또는",
     "sourceHash": "5014044f9cdb5c0939ef753e19d0b82f"
+  },
+  "_common_back": {
+    "translation": "뒤로 가기",
+    "sourceHash": "4b565b27f137a3ebf23bb188c5e34cab"
   }
 }

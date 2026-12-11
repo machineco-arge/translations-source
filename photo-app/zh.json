@@ -732,8 +732,8 @@
     "sourceHash": "20695a139100825114284d072ec0101f"
   },
   "_phoneVerification_intro": {
-    "translation": "该号码仅用于与通讯录中的联系人进行匹配，无需注册。验证码将通过WhatsApp发送至该号码。",
-    "sourceHash": "dc412d9438383cce53a3329d16b3d461"
+    "translation": "该号码仅用于匹配“联系人”中的用户，无需注册。验证码将通过WhatsApp发送至该号码。",
+    "sourceHash": "d6618cd154d35f02fc24f6eafbc5062d"
   },
   "_phoneVerification_countryLabel": {
     "translation": "国家",
@@ -864,8 +864,8 @@
     "sourceHash": "2c05924e36b0b903a31502659625f72e"
   },
   "_contactsAccess_disclosure": {
-    "translation": "通讯录中的电话号码仅用于向服务器发送以查找使用FilmCam36的用户，不会被保存。姓名及其他信息不会从您的设备中流出。",
-    "sourceHash": "1ee87753c40180288ad33a46d8baf82d"
+    "translation": "您通讯录中的号码仅用于查找FilmCam36用户，不会被保存。",
+    "sourceHash": "41f2626af85bd229bb2e835c5e661eb3"
   },
   "_contactsAccess_allow": {
     "translation": "授予其访问权限",
@@ -1302,6 +1302,10 @@
   "_friendFilm_filmRolls": {
     "translation": "胶卷",
     "sourceHash": "43543c6f27290a0122cc25a6622e0d61"
+  },
+  "_friends_newRequests": {
+    "translation": "有新的好友请求",
+    "sourceHash": "6db20bda14c62764602a46edd5c1c462"
   },
   "_phoneVerification_changeTitle": {
     "translation": "更改号码",
@@ -2818,5 +2822,9 @@
   "_common_or": {
     "translation": "或者",
     "sourceHash": "5014044f9cdb5c0939ef753e19d0b82f"
+  },
+  "_common_back": {
+    "translation": "返回",
+    "sourceHash": "4b565b27f137a3ebf23bb188c5e34cab"
   }
 }

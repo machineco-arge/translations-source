@@ -732,8 +732,8 @@
     "sourceHash": "20695a139100825114284d072ec0101f"
   },
   "_phoneVerification_intro": {
-    "translation": "この電話番号は、連絡先リストに登録されている相手と照合するためにのみ使用されます。登録は必要ありません。認証コードはこの電話番号にWhatsApp経由で送信されます。",
-    "sourceHash": "dc412d9438383cce53a3329d16b3d461"
+    "translation": "この電話番号は、連絡先リストに登録されているユーザーとのマッチングにのみ使用されます。登録は必要ありません。認証コードはこの電話番号にWhatsApp経由で送信されます。",
+    "sourceHash": "d6618cd154d35f02fc24f6eafbc5062d"
   },
   "_phoneVerification_countryLabel": {
     "translation": "国",
@@ -864,8 +864,8 @@
     "sourceHash": "2c05924e36b0b903a31502659625f72e"
   },
   "_contactsAccess_disclosure": {
-    "translation": "アドレス帳に登録されている電話番号は、FilmCam36を利用しているユーザーを特定するためにのみサーバーに送信され、保存されることはありません。名前やその他の情報は、お使いの端末から外部に流出することはありません。",
-    "sourceHash": "1ee87753c40180288ad33a46d8baf82d"
+    "translation": "連絡先にある電話番号は、FilmCam36のユーザーを見つける目的でのみ送信され、保存されることはありません。",
+    "sourceHash": "41f2626af85bd229bb2e835c5e661eb3"
   },
   "_contactsAccess_allow": {
     "translation": "その人物へのアクセス権を付与する",
@@ -1302,6 +1302,10 @@
   "_friendFilm_filmRolls": {
     "translation": "フィルムロール",
     "sourceHash": "43543c6f27290a0122cc25a6622e0d61"
+  },
+  "_friends_newRequests": {
+    "translation": "新しい友達リクエストが届きました",
+    "sourceHash": "6db20bda14c62764602a46edd5c1c462"
   },
   "_phoneVerification_changeTitle": {
     "translation": "番号を変更する",
@@ -2818,5 +2822,9 @@
   "_common_or": {
     "translation": "あるいは",
     "sourceHash": "5014044f9cdb5c0939ef753e19d0b82f"
+  },
+  "_common_back": {
+    "translation": "戻る",
+    "sourceHash": "4b565b27f137a3ebf23bb188c5e34cab"
   }
 }

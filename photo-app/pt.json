@@ -732,8 +732,8 @@
     "sourceHash": "20695a139100825114284d072ec0101f"
   },
   "_phoneVerification_intro": {
-    "translation": "O teu número só será utilizado para associar os contactos da tua lista de contactos; não é necessário registar-te. O código de verificação será enviado para esse número através do WhatsApp.",
-    "sourceHash": "dc412d9438383cce53a3329d16b3d461"
+    "translation": "O teu número é utilizado apenas para identificar os utilizadores na tua lista de contactos; não é necessário registar-te. O código de verificação será enviado para esse número através do WhatsApp.",
+    "sourceHash": "d6618cd154d35f02fc24f6eafbc5062d"
   },
   "_phoneVerification_countryLabel": {
     "translation": "País",
@@ -864,8 +864,8 @@
     "sourceHash": "2c05924e36b0b903a31502659625f72e"
   },
   "_contactsAccess_disclosure": {
-    "translation": "Os números de telefone da sua lista de contactos são enviados ao servidor apenas para localizar utilizadores do FilmCam36 e não são guardados. Os nomes e outras informações não saem do seu dispositivo.",
-    "sourceHash": "1ee87753c40180288ad33a46d8baf82d"
+    "translation": "Os números dos contactos são enviados apenas para localizar os utilizadores do FilmCam36 e não são guardados.",
+    "sourceHash": "41f2626af85bd229bb2e835c5e661eb3"
   },
   "_contactsAccess_allow": {
     "translation": "Conceder acesso aos seus contactos",
@@ -1302,6 +1302,10 @@
   "_friendFilm_filmRolls": {
     "translation": "Rolo de película",
     "sourceHash": "43543c6f27290a0122cc25a6622e0d61"
+  },
+  "_friends_newRequests": {
+    "translation": "Há um novo pedido de amizade",
+    "sourceHash": "6db20bda14c62764602a46edd5c1c462"
   },
   "_phoneVerification_changeTitle": {
     "translation": "Alterar o número",
@@ -2818,5 +2822,9 @@
   "_common_or": {
     "translation": "Ou",
     "sourceHash": "5014044f9cdb5c0939ef753e19d0b82f"
+  },
+  "_common_back": {
+    "translation": "Voltar",
+    "sourceHash": "4b565b27f137a3ebf23bb188c5e34cab"
   }
 }

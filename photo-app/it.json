@@ -732,8 +732,8 @@
     "sourceHash": "20695a139100825114284d072ec0101f"
   },
   "_phoneVerification_intro": {
-    "translation": "Il tuo numero verrà utilizzato solo per trovare i contatti presenti nella tua rubrica; non è necessario registrarsi. Il codice di verifica ti verrà inviato su WhatsApp a questo numero.",
-    "sourceHash": "dc412d9438383cce53a3329d16b3d461"
+    "translation": "Il tuo numero verrà utilizzato esclusivamente per trovare corrispondenze tra gli utenti presenti nella rubrica; non è necessario registrarsi. Il codice di verifica verrà inviato a questo numero tramite WhatsApp.",
+    "sourceHash": "d6618cd154d35f02fc24f6eafbc5062d"
   },
   "_phoneVerification_countryLabel": {
     "translation": "Paese",
@@ -864,8 +864,8 @@
     "sourceHash": "2c05924e36b0b903a31502659625f72e"
   },
   "_contactsAccess_disclosure": {
-    "translation": "I numeri di telefono presenti nella rubrica vengono inviati al server esclusivamente per individuare gli utenti che utilizzano FilmCam36 e non vengono memorizzati. I nomi e le altre informazioni non vengono trasmessi dal tuo dispositivo.",
-    "sourceHash": "1ee87753c40180288ad33a46d8baf82d"
+    "translation": "I numeri presenti nei profili vengono inviati esclusivamente per individuare gli utenti che utilizzano FilmCam36 e non vengono conservati.",
+    "sourceHash": "41f2626af85bd229bb2e835c5e661eb3"
   },
   "_contactsAccess_allow": {
     "translation": "Concedi l'accesso alle persone",
@@ -1302,6 +1302,10 @@
   "_friendFilm_filmRolls": {
     "translation": "Rullo di pellicola",
     "sourceHash": "43543c6f27290a0122cc25a6622e0d61"
+  },
+  "_friends_newRequests": {
+    "translation": "C'è una nuova richiesta di amicizia",
+    "sourceHash": "6db20bda14c62764602a46edd5c1c462"
   },
   "_phoneVerification_changeTitle": {
     "translation": "Cambia il numero",
@@ -2818,5 +2822,9 @@
   "_common_or": {
     "translation": "Oppure",
     "sourceHash": "5014044f9cdb5c0939ef753e19d0b82f"
+  },
+  "_common_back": {
+    "translation": "Torna indietro",
+    "sourceHash": "4b565b27f137a3ebf23bb188c5e34cab"
   }
 }

@@ -732,8 +732,8 @@
     "sourceHash": "20695a139100825114284d072ec0101f"
   },
   "_phoneVerification_intro": {
-    "translation": "Deine Nummer wird ausschließlich dazu verwendet, um sie mit den Kontakten in deinem Adressbuch abzugleichen; eine Registrierung ist nicht erforderlich. Der Bestätigungscode wird über WhatsApp an diese Nummer gesendet.",
-    "sourceHash": "dc412d9438383cce53a3329d16b3d461"
+    "translation": "Deine Nummer wird ausschließlich dazu verwendet, Nutzer aus deinen Kontakten abzugleichen; du musst dich nicht registrieren. Der Bestätigungscode wird über WhatsApp an diese Nummer gesendet.",
+    "sourceHash": "d6618cd154d35f02fc24f6eafbc5062d"
   },
   "_phoneVerification_countryLabel": {
     "translation": "Land",
@@ -864,8 +864,8 @@
     "sourceHash": "2c05924e36b0b903a31502659625f72e"
   },
   "_contactsAccess_disclosure": {
-    "translation": "Die Telefonnummern in Ihrem Adressbuch werden ausschließlich an den Server gesendet, um Nutzer von FilmCam36 zu finden, und werden nicht gespeichert. Namen und andere Informationen verlassen Ihr Gerät nicht.",
-    "sourceHash": "1ee87753c40180288ad33a46d8baf82d"
+    "translation": "Die in den Profilen angegebenen Nummern werden ausschließlich dazu verwendet, andere FilmCam36-Nutzer zu finden, und werden nicht gespeichert.",
+    "sourceHash": "41f2626af85bd229bb2e835c5e661eb3"
   },
   "_contactsAccess_allow": {
     "translation": "Gewähre den Personen Zugriff",
@@ -1302,6 +1302,10 @@
   "_friendFilm_filmRolls": {
     "translation": "Filmrolle",
     "sourceHash": "43543c6f27290a0122cc25a6622e0d61"
+  },
+  "_friends_newRequests": {
+    "translation": "Es liegt eine neue Freundschaftsanfrage vor",
+    "sourceHash": "6db20bda14c62764602a46edd5c1c462"
   },
   "_phoneVerification_changeTitle": {
     "translation": "Nummer ändern",
@@ -2818,5 +2822,9 @@
   "_common_or": {
     "translation": "Oder",
     "sourceHash": "5014044f9cdb5c0939ef753e19d0b82f"
+  },
+  "_common_back": {
+    "translation": "Zurück",
+    "sourceHash": "4b565b27f137a3ebf23bb188c5e34cab"
   }
 }
