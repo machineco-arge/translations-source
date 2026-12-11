@@ -189,7 +189,7 @@
 
     "_filmScreen_shareConnectContacts": "Kişilerini bağla",
     "_phoneVerification_title": "Kişilerini bağla",
-    "_phoneVerification_intro": "Numaran yalnızca rehberindeki kişilerle eşleşmek için kullanılır, kayıt olman gerekmez. Doğrulama kodu bu numaraya WhatsApp üzerinden gönderilecek.",
+    "_phoneVerification_intro": "Numaran yalnızca kişilerindeki kullanıcıları eşleşmek için kullanılır, kayıt olman gerekmez. Doğrulama kodu bu numaraya WhatsApp üzerinden gönderilecek.",
     "_phoneVerification_countryLabel": "Ülke",
     "_phoneVerification_countryPlaceholder": "Ülke seç",
     "_phoneVerification_searchPlaceholder": "Ülke ara",
@@ -223,7 +223,7 @@
     "_phoneVerification_loadFailed": "Telefon bilgin yüklenemedi.",
     "_phoneVerification_linked": "Bağlı numaran: {{maskedNumber}}",
     
-    "_contactsAccess_disclosure": "Rehberindeki telefon numaraları yalnızca FilmCam36 kullanan kişileri bulmak için sunucuya gönderilir ve saklanmaz. İsimler ve diğer bilgiler cihazından çıkmaz.",
+    "_contactsAccess_disclosure": "Kişilerindeki numaralar yalnızca FilmCam36 kullananları bulmak için gönderilir, saklanmaz.",
     "_contactsAccess_allow": "Kişilerine erişim ver",
     "_contactsAccess_match": "Kişilerini eşleştir",
     "_contactsAccess_update": "Kişilerini güncelle",
@@ -335,6 +335,7 @@
     "_friendFilm_openCamera": "Kameraya git",
     "_friendFilm_cameras": "Kamera",
     "_friendFilm_filmRolls": "Film Rulosu",
+    "_friends_newRequests": "Yeni arkadaşlık isteği var",
     "_phoneVerification_changeTitle": "Numarayı değiştir",
     "_phoneVerification_currentNumber": "Mevcut numaran: {{maskedNumber}}. Yeni numara doğrulanana kadar bu numara bağlı kalır.",
     "_phoneVerification_sameNumber": "Bu numara zaten hesabına bağlı. Farklı bir numara gir.",
@@ -753,5 +754,6 @@
     "_common_continue": "Devam Et",
     "_common_share": "Paylaş",
     "_common_download": "İndir",
-    "_common_or": "Veya"
+    "_common_or": "Veya",
+    "_common_back": "Geri Dön"
 }
