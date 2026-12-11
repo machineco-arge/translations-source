@@ -1084,12 +1084,12 @@
     "sourceHash": "06fa90b8a822ca7b019c9f6761a7df20"
   },
   "_invitations_hide": {
-    "translation": "초대 숨기기",
-    "sourceHash": "acb9130c8d586c8eeb4a8e6a7f6f1126"
+    "translation": "숨기기",
+    "sourceHash": "3a93098d2a96372ab6c703fc2363db60"
   },
   "_invitations_unhide": {
-    "translation": "초대장 보기",
-    "sourceHash": "4e9c518a658e422421fb6a5f76241848"
+    "translation": "표시",
+    "sourceHash": "312f87606352c2d2e458f6d749d766b7"
   },
   "_invitations_hiddenCount": {
     "translation": "숨긴 초대 {{count}}개",
@@ -1102,6 +1102,14 @@
   "_invitations_collapseHidden": {
     "translation": "닫기",
     "sourceHash": "43364e71c6c542b73570f359aa108eff"
+  },
+  "_invitations_deleteTitle": {
+    "translation": "초대 삭제",
+    "sourceHash": "09153f8578585285608f7226c3f6c9e9"
+  },
+  "_invitations_deleteMessage": {
+    "translation": "{{name}}님의 초대를 삭제할까요? 이 초대는 다시 표시되지 않습니다.",
+    "sourceHash": "c52d78e31b2c2128cc71bc2b46994b0f"
   },
   "_invite_notAllowed": {
     "translation": "앱 내 초대는 필름 소유자만 보낼 수 있습니다.",
@@ -1362,6 +1370,46 @@
   "_socialSettings_unknownUser": {
     "translation": "사용자",
     "sourceHash": "c86664e7f5d81e24be6283b27a31eb74"
+  },
+  "_guestName_title": {
+    "translation": "이름이 뭐야?",
+    "sourceHash": "c07a97af721e67c66979d1a02609c6c3"
+  },
+  "_guestName_message": {
+    "translation": "친구들은 이 이름으로 너를 볼 거야.",
+    "sourceHash": "298a8b0fb961143d9483e3e74e0e37ca"
+  },
+  "_guestName_placeholder": {
+    "translation": "이름",
+    "sourceHash": "5e5e3789bc2ecc84aa19cf31f3350f4d"
+  },
+  "_guestName_save": {
+    "translation": "저장",
+    "sourceHash": "a92701f6bf95000192f6130b6c337d38"
+  },
+  "_guestName_skip": {
+    "translation": "건너뛰기",
+    "sourceHash": "b7c50b1c2497e336c873a13f03d34b8e"
+  },
+  "_guestName_failed": {
+    "translation": "이름을 저장할 수 없습니다. 다시 시도해 주세요.",
+    "sourceHash": "137ef57e1380714788a60da3ea968150"
+  },
+  "_guestName_editTitle": {
+    "translation": "이름 변경",
+    "sourceHash": "dc0ed5260a95794ddaf6edcc11164bae"
+  },
+  "_profile_changePhoto": {
+    "translation": "프로필 사진 변경하기",
+    "sourceHash": "fe2605fd7d17d9845575707f9219a85e"
+  },
+  "_profile_photoFailedTitle": {
+    "translation": "사진을 저장할 수 없습니다",
+    "sourceHash": "c80ed319652151040023ddca2733960c"
+  },
+  "_profile_photoFailedMessage": {
+    "translation": "프로필 사진을 저장할 수 없습니다. 다시 시도해 주세요.",
+    "sourceHash": "b6e30dad7bab2680f4ac4a4c54a9c224"
   },
   "_homeScreen_loadingMoreContent": {
     "translation": "콘텐츠 더 보기...",

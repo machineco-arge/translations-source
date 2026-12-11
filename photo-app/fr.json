@@ -1084,12 +1084,12 @@
     "sourceHash": "06fa90b8a822ca7b019c9f6761a7df20"
   },
   "_invitations_hide": {
-    "translation": "Masquer l'invitation",
-    "sourceHash": "acb9130c8d586c8eeb4a8e6a7f6f1126"
+    "translation": "Masquer",
+    "sourceHash": "3a93098d2a96372ab6c703fc2363db60"
   },
   "_invitations_unhide": {
-    "translation": "Afficher l'invitation",
-    "sourceHash": "4e9c518a658e422421fb6a5f76241848"
+    "translation": "Afficher",
+    "sourceHash": "312f87606352c2d2e458f6d749d766b7"
   },
   "_invitations_hiddenCount": {
     "translation": "{{count}} invitations masquées",
@@ -1102,6 +1102,14 @@
   "_invitations_collapseHidden": {
     "translation": "Fermer",
     "sourceHash": "43364e71c6c542b73570f359aa108eff"
+  },
+  "_invitations_deleteTitle": {
+    "translation": "Supprimer l'invitation",
+    "sourceHash": "09153f8578585285608f7226c3f6c9e9"
+  },
+  "_invitations_deleteMessage": {
+    "translation": "Voulez-vous supprimer l'invitation de {{name}} ? Cette invitation ne s'affichera plus.",
+    "sourceHash": "c52d78e31b2c2128cc71bc2b46994b0f"
   },
   "_invite_notAllowed": {
     "translation": "Les invitations depuis l'application ne peuvent être envoyées que par le propriétaire du film.",
@@ -1362,6 +1370,46 @@
   "_socialSettings_unknownUser": {
     "translation": "Utilisateur",
     "sourceHash": "c86664e7f5d81e24be6283b27a31eb74"
+  },
+  "_guestName_title": {
+    "translation": "Comment tu t'appelles ?",
+    "sourceHash": "c07a97af721e67c66979d1a02609c6c3"
+  },
+  "_guestName_message": {
+    "translation": "Tes amis te verront sous ce nom.",
+    "sourceHash": "298a8b0fb961143d9483e3e74e0e37ca"
+  },
+  "_guestName_placeholder": {
+    "translation": "Ton nom",
+    "sourceHash": "5e5e3789bc2ecc84aa19cf31f3350f4d"
+  },
+  "_guestName_save": {
+    "translation": "Enregistrer",
+    "sourceHash": "a92701f6bf95000192f6130b6c337d38"
+  },
+  "_guestName_skip": {
+    "translation": "Passer",
+    "sourceHash": "b7c50b1c2497e336c873a13f03d34b8e"
+  },
+  "_guestName_failed": {
+    "translation": "Le nom n'a pas pu être enregistré. Veuillez réessayer.",
+    "sourceHash": "137ef57e1380714788a60da3ea968150"
+  },
+  "_guestName_editTitle": {
+    "translation": "Changer de nom",
+    "sourceHash": "dc0ed5260a95794ddaf6edcc11164bae"
+  },
+  "_profile_changePhoto": {
+    "translation": "Changer la photo de profil",
+    "sourceHash": "fe2605fd7d17d9845575707f9219a85e"
+  },
+  "_profile_photoFailedTitle": {
+    "translation": "La photo n'a pas pu être enregistrée",
+    "sourceHash": "c80ed319652151040023ddca2733960c"
+  },
+  "_profile_photoFailedMessage": {
+    "translation": "La photo de profil n'a pas pu être enregistrée. Réessayez.",
+    "sourceHash": "b6e30dad7bab2680f4ac4a4c54a9c224"
   },
   "_homeScreen_loadingMoreContent": {
     "translation": "Chargement Plus de contenu...",

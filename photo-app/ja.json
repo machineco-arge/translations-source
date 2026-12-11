@@ -1084,12 +1084,12 @@
     "sourceHash": "06fa90b8a822ca7b019c9f6761a7df20"
   },
   "_invitations_hide": {
-    "translation": "招待を非表示にする",
-    "sourceHash": "acb9130c8d586c8eeb4a8e6a7f6f1126"
+    "translation": "非表示",
+    "sourceHash": "3a93098d2a96372ab6c703fc2363db60"
   },
   "_invitations_unhide": {
-    "translation": "招待状を表示する",
-    "sourceHash": "4e9c518a658e422421fb6a5f76241848"
+    "translation": "表示",
+    "sourceHash": "312f87606352c2d2e458f6d749d766b7"
   },
   "_invitations_hiddenCount": {
     "translation": "非表示の招待 {{count}} 件",
@@ -1102,6 +1102,14 @@
   "_invitations_collapseHidden": {
     "translation": "閉じる",
     "sourceHash": "43364e71c6c542b73570f359aa108eff"
+  },
+  "_invitations_deleteTitle": {
+    "translation": "招待を削除する",
+    "sourceHash": "09153f8578585285608f7226c3f6c9e9"
+  },
+  "_invitations_deleteMessage": {
+    "translation": "{{name}} からの招待を削除しますか？この招待は今後表示されません。",
+    "sourceHash": "c52d78e31b2c2128cc71bc2b46994b0f"
   },
   "_invite_notAllowed": {
     "translation": "アプリ内からの招待は、フィルムの所有者のみが送信できます。",
@@ -1362,6 +1370,46 @@
   "_socialSettings_unknownUser": {
     "translation": "ユーザー",
     "sourceHash": "c86664e7f5d81e24be6283b27a31eb74"
+  },
+  "_guestName_title": {
+    "translation": "名前は？",
+    "sourceHash": "c07a97af721e67c66979d1a02609c6c3"
+  },
+  "_guestName_message": {
+    "translation": "友達はこの名前であなたを見るようになります。",
+    "sourceHash": "298a8b0fb961143d9483e3e74e0e37ca"
+  },
+  "_guestName_placeholder": {
+    "translation": "イスマン",
+    "sourceHash": "5e5e3789bc2ecc84aa19cf31f3350f4d"
+  },
+  "_guestName_save": {
+    "translation": "保存",
+    "sourceHash": "a92701f6bf95000192f6130b6c337d38"
+  },
+  "_guestName_skip": {
+    "translation": "スキップ",
+    "sourceHash": "b7c50b1c2497e336c873a13f03d34b8e"
+  },
+  "_guestName_failed": {
+    "translation": "名前を登録できませんでした。もう一度お試しください。",
+    "sourceHash": "137ef57e1380714788a60da3ea968150"
+  },
+  "_guestName_editTitle": {
+    "translation": "名前を変更する",
+    "sourceHash": "dc0ed5260a95794ddaf6edcc11164bae"
+  },
+  "_profile_changePhoto": {
+    "translation": "プロフィール写真を変更する",
+    "sourceHash": "fe2605fd7d17d9845575707f9219a85e"
+  },
+  "_profile_photoFailedTitle": {
+    "translation": "写真を保存できませんでした",
+    "sourceHash": "c80ed319652151040023ddca2733960c"
+  },
+  "_profile_photoFailedMessage": {
+    "translation": "プロフィール写真が保存できませんでした。もう一度お試しください。",
+    "sourceHash": "b6e30dad7bab2680f4ac4a4c54a9c224"
   },
   "_homeScreen_loadingMoreContent": {
     "translation": "より多くのコンテンツを読み込む...",
