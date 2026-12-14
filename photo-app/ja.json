@@ -1307,6 +1307,10 @@
     "translation": "新しい友達リクエストが届きました",
     "sourceHash": "6db20bda14c62764602a46edd5c1c462"
   },
+  "_friends_appInviteMessage": {
+    "translation": "📷 FilmCam36で一緒に写真を撮りませんか？スマホがアナログカメラに変身します。1枚ごとに番号が振られ、現像されるまで写真がどんな仕上がりになるかはサプライズです。ぜひ参加して、みんなで一緒に写真を撮りましょう。 iPhone: {{iosLink}} Android: {{androidLink}}",
+    "sourceHash": "f844e585b033b72a1a6ff5820132d098"
+  },
   "_phoneVerification_changeTitle": {
     "translation": "番号を変更する",
     "sourceHash": "87307e441832c37185cd8de8a93f6536"

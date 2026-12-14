@@ -1307,6 +1307,10 @@
     "translation": "Es liegt eine neue Freundschaftsanfrage vor",
     "sourceHash": "6db20bda14c62764602a46edd5c1c462"
   },
+  "_friends_appInviteMessage": {
+    "translation": "📷 Sollen wir gemeinsam Fotos mit FilmCam36 machen? Dein Handy verwandelt sich in eine analoge Kamera: Jedes Bild ist nummeriert, und es bleibt eine Überraschung, bis die Fotos entwickelt sind. Mach auch mit, dann machen wir gemeinsam Fotos. iPhone: {{iosLink}} Android: {{androidLink}}",
+    "sourceHash": "f844e585b033b72a1a6ff5820132d098"
+  },
   "_phoneVerification_changeTitle": {
     "translation": "Nummer ändern",
     "sourceHash": "87307e441832c37185cd8de8a93f6536"

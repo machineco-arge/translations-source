@@ -1307,6 +1307,10 @@
     "translation": "C'è una nuova richiesta di amicizia",
     "sourceHash": "6db20bda14c62764602a46edd5c1c462"
   },
+  "_friends_appInviteMessage": {
+    "translation": "📷 Che ne dici di scattare qualche foto insieme su FilmCam36? Il tuo telefono si trasforma in una macchina fotografica analogica: ogni scatto è numerato e rimane una sorpresa fino a quando le foto non vengono sviluppate. Unisciti anche tu, poi scattiamo delle foto tutti insieme. iPhone: {{iosLink}} Android: {{androidLink}}",
+    "sourceHash": "f844e585b033b72a1a6ff5820132d098"
+  },
   "_phoneVerification_changeTitle": {
     "translation": "Cambia il numero",
     "sourceHash": "87307e441832c37185cd8de8a93f6536"

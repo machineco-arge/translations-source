@@ -1307,6 +1307,10 @@
     "translation": "You have a new friend request",
     "sourceHash": "6db20bda14c62764602a46edd5c1c462"
   },
+  "_friends_appInviteMessage": {
+    "translation": "📷 Want to take some photos together on FilmCam36? Your phone turns into an analog camera: every shot is numbered, and it’s a surprise until the photos come out of the developer. Join in, and let’s take some photos together. iPhone: {{iosLink}} Android: {{androidLink}}",
+    "sourceHash": "f844e585b033b72a1a6ff5820132d098"
+  },
   "_phoneVerification_changeTitle": {
     "translation": "Change the number",
     "sourceHash": "87307e441832c37185cd8de8a93f6536"

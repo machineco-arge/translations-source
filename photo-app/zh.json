@@ -1307,6 +1307,10 @@
     "translation": "有新的好友请求",
     "sourceHash": "6db20bda14c62764602a46edd5c1c462"
   },
+  "_friends_appInviteMessage": {
+    "translation": "📷 要在FilmCam36上一起拍照吗？你的手机将变身为一台胶片相机：每张照片都有编号，直到冲洗出来前都充满惊喜。你也来加入吧，然后我们一起拍照。 iPhone： {{iosLink}} Android： {{androidLink}}",
+    "sourceHash": "f844e585b033b72a1a6ff5820132d098"
+  },
   "_phoneVerification_changeTitle": {
     "translation": "更改号码",
     "sourceHash": "87307e441832c37185cd8de8a93f6536"

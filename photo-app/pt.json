@@ -1307,6 +1307,10 @@
     "translation": "Há um novo pedido de amizade",
     "sourceHash": "6db20bda14c62764602a46edd5c1c462"
   },
+  "_friends_appInviteMessage": {
+    "translation": "📷 Vamos tirar fotos juntos no FilmCam36? O telemóvel transforma-se numa câmara analógica: cada fotograma é numerado e as fotos são uma surpresa até saírem do revelador. Junta-te a nós e depois vamos tirar fotos todos juntos. iPhone: {{iosLink}} Android: {{androidLink}}",
+    "sourceHash": "f844e585b033b72a1a6ff5820132d098"
+  },
   "_phoneVerification_changeTitle": {
     "translation": "Alterar o número",
     "sourceHash": "87307e441832c37185cd8de8a93f6536"

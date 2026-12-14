@@ -1307,6 +1307,10 @@
     "translation": "Поступил новый запрос на добавление в друзья",
     "sourceHash": "6db20bda14c62764602a46edd5c1c462"
   },
+  "_friends_appInviteMessage": {
+    "translation": "📷 Давайте вместе сфотографируемся в FilmCam36? Ваш телефон превращается в аналоговую фотокамеру: каждый кадр пронумерован, а фотографии остаются загадкой, пока их не проявят. Присоединяйтесь, и давайте потом все вместе сфотографируемся. iPhone: {{iosLink}} Android: {{androidLink}}",
+    "sourceHash": "f844e585b033b72a1a6ff5820132d098"
+  },
   "_phoneVerification_changeTitle": {
     "translation": "Изменить номер",
     "sourceHash": "87307e441832c37185cd8de8a93f6536"

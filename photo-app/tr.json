@@ -1307,6 +1307,10 @@
     "translation": "Yeni arkadaşlık isteği var",
     "sourceHash": "6db20bda14c62764602a46edd5c1c462"
   },
+  "_friends_appInviteMessage": {
+    "translation": "📷 FilmCam36'da birlikte fotoğraf çekelim mi? Telefonun bir analog fotoğraf makinesine dönüşüyor: her kare sayılı, fotoğraflar banyodan çıkana kadar sürpriz. Sen de katıl, sonra hep beraber fotoğraf çekelim.\n\niPhone: {{iosLink}}\nAndroid: {{androidLink}}",
+    "sourceHash": "f844e585b033b72a1a6ff5820132d098"
+  },
   "_phoneVerification_changeTitle": {
     "translation": "Numarayı değiştir",
     "sourceHash": "87307e441832c37185cd8de8a93f6536"
