@@ -336,6 +336,7 @@
     "_friendFilm_cameras": "Kamera",
     "_friendFilm_filmRolls": "Film Rulosu",
     "_friends_newRequests": "Yeni arkadaşlık isteği var",
+    "_friends_appInviteMessage": "📷 FilmCam36'da birlikte fotoğraf çekelim mi? Telefonun bir analog fotoğraf makinesine dönüşüyor: her kare sayılı, fotoğraflar banyodan çıkana kadar sürpriz. Sen de katıl, sonra hep beraber fotoğraf çekelim.\n\niPhone: {{iosLink}}\nAndroid: {{androidLink}}",
     "_phoneVerification_changeTitle": "Numarayı değiştir",
     "_phoneVerification_currentNumber": "Mevcut numaran: {{maskedNumber}}. Yeni numara doğrulanana kadar bu numara bağlı kalır.",
     "_phoneVerification_sameNumber": "Bu numara zaten hesabına bağlı. Farklı bir numara gir.",
