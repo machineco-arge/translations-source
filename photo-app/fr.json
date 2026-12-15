@@ -1419,6 +1419,18 @@
     "translation": "La photo de profil n'a pas pu être enregistrée. Réessayez.",
     "sourceHash": "b6e30dad7bab2680f4ac4a4c54a9c224"
   },
+  "_accountReminder_title": {
+    "translation": "Mettez vos souvenirs à l'abri 🔒",
+    "sourceHash": "b39ed0b77933a7cf9919f9db89154256"
+  },
+  "_accountReminder_message": {
+    "translation": "Même si tu supprimes l'application ou si tu changes de téléphone, connecte-toi ou inscris-toi pour pouvoir retrouver tes photos et tes amis.",
+    "sourceHash": "803770441e9d277f0f916173d10b9b8d"
+  },
+  "_accountReminder_dontRemind": {
+    "translation": "Encore un rappel",
+    "sourceHash": "310859c0e8e69bedf0461c9d325ef1b5"
+  },
   "_homeScreen_loadingMoreContent": {
     "translation": "Chargement Plus de contenu...",
     "sourceHash": "5cb7ac73d47e636bba28daecbf63746e"

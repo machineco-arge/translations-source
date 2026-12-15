@@ -1419,6 +1419,18 @@
     "translation": "Profil fotoğrafın kaydedilemedi. Tekrar dene.",
     "sourceHash": "b6e30dad7bab2680f4ac4a4c54a9c224"
   },
+  "_accountReminder_title": {
+    "translation": "Anılarını güvenceye al 🔒",
+    "sourceHash": "b39ed0b77933a7cf9919f9db89154256"
+  },
+  "_accountReminder_message": {
+    "translation": "Uygulamayı silsen veya telefonunu değiştirsen bile fotoğraflarına ve arkadaşlarına yeniden ulaşabilmek için giriş yap veya kayıt ol.",
+    "sourceHash": "803770441e9d277f0f916173d10b9b8d"
+  },
+  "_accountReminder_dontRemind": {
+    "translation": "Bir daha hatırlatma",
+    "sourceHash": "310859c0e8e69bedf0461c9d325ef1b5"
+  },
   "_homeScreen_loadingMoreContent": {
     "translation": "Daha Fazla İçerik Yükleniyor...",
     "sourceHash": "5cb7ac73d47e636bba28daecbf63746e"

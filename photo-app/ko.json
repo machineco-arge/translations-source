@@ -1419,6 +1419,18 @@
     "translation": "프로필 사진을 저장할 수 없습니다. 다시 시도해 주세요.",
     "sourceHash": "b6e30dad7bab2680f4ac4a4c54a9c224"
   },
+  "_accountReminder_title": {
+    "translation": "추억을 안전하게 보관하세요 🔒",
+    "sourceHash": "b39ed0b77933a7cf9919f9db89154256"
+  },
+  "_accountReminder_message": {
+    "translation": "앱을 삭제하거나 휴대폰을 바꾸더라도 사진과 친구들을 다시 확인하려면 로그인하거나 회원가입을 하세요.",
+    "sourceHash": "803770441e9d277f0f916173d10b9b8d"
+  },
+  "_accountReminder_dontRemind": {
+    "translation": "다시 한 번 알려드립니다",
+    "sourceHash": "310859c0e8e69bedf0461c9d325ef1b5"
+  },
   "_homeScreen_loadingMoreContent": {
     "translation": "콘텐츠 더 보기...",
     "sourceHash": "5cb7ac73d47e636bba28daecbf63746e"

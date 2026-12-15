@@ -1419,6 +1419,18 @@
     "translation": "プロフィール写真が保存できませんでした。もう一度お試しください。",
     "sourceHash": "b6e30dad7bab2680f4ac4a4c54a9c224"
   },
+  "_accountReminder_title": {
+    "translation": "思い出をしっかりと守ろう 🔒",
+    "sourceHash": "b39ed0b77933a7cf9919f9db89154256"
+  },
+  "_accountReminder_message": {
+    "translation": "アプリを削除したり、スマートフォンを買い替えたりした場合でも、写真や友達に再びアクセスできるよう、ログインするか、新規登録を行ってください。",
+    "sourceHash": "803770441e9d277f0f916173d10b9b8d"
+  },
+  "_accountReminder_dontRemind": {
+    "translation": "再度の注意喚起",
+    "sourceHash": "310859c0e8e69bedf0461c9d325ef1b5"
+  },
   "_homeScreen_loadingMoreContent": {
     "translation": "より多くのコンテンツを読み込む...",
     "sourceHash": "5cb7ac73d47e636bba28daecbf63746e"

@@ -1419,6 +1419,18 @@
     "translation": "无法保存头像。请重试。",
     "sourceHash": "b6e30dad7bab2680f4ac4a4c54a9c224"
   },
+  "_accountReminder_title": {
+    "translation": "保护好你的回忆 🔒",
+    "sourceHash": "b39ed0b77933a7cf9919f9db89154256"
+  },
+  "_accountReminder_message": {
+    "translation": "即使你删除了该应用或更换了手机，也请登录或注册，以便再次访问你的照片和好友。",
+    "sourceHash": "803770441e9d277f0f916173d10b9b8d"
+  },
+  "_accountReminder_dontRemind": {
+    "translation": "再次提醒",
+    "sourceHash": "310859c0e8e69bedf0461c9d325ef1b5"
+  },
   "_homeScreen_loadingMoreContent": {
     "translation": "加载更多内容...",
     "sourceHash": "5cb7ac73d47e636bba28daecbf63746e"

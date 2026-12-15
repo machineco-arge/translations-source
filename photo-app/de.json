@@ -1419,6 +1419,18 @@
     "translation": "Das Profilbild konnte nicht gespeichert werden. Bitte versuche es erneut.",
     "sourceHash": "b6e30dad7bab2680f4ac4a4c54a9c224"
   },
+  "_accountReminder_title": {
+    "translation": "Sichere deine Erinnerungen 🔒",
+    "sourceHash": "b39ed0b77933a7cf9919f9db89154256"
+  },
+  "_accountReminder_message": {
+    "translation": "Melde dich an oder registriere dich, damit du auch dann wieder auf deine Fotos und Freunde zugreifen kannst, wenn du die App löschst oder ein neues Handy bekommst.",
+    "sourceHash": "803770441e9d277f0f916173d10b9b8d"
+  },
+  "_accountReminder_dontRemind": {
+    "translation": "Noch eine Erinnerung",
+    "sourceHash": "310859c0e8e69bedf0461c9d325ef1b5"
+  },
   "_homeScreen_loadingMoreContent": {
     "translation": "Mehr Inhalt laden...",
     "sourceHash": "5cb7ac73d47e636bba28daecbf63746e"
