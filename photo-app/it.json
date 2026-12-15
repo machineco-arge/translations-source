@@ -1407,6 +1407,54 @@
     "translation": "Cambia il nome",
     "sourceHash": "dc0ed5260a95794ddaf6edcc11164bae"
   },
+  "_accountOwner_title": {
+    "translation": "Questo numero è associato a un account",
+    "sourceHash": "d0ab0693e187a2a5b2a6317a3c655a5e"
+  },
+  "_accountOwner_message": {
+    "translation": "Accedi all'account associato a questo numero oppure continua come ospite.",
+    "sourceHash": "cb13643ebb54dbfc897b3813211f86bb"
+  },
+  "_accountOwner_google": {
+    "translation": "Accedi con Google",
+    "sourceHash": "5c10c6a00151d785c7485576aaf8d6f0"
+  },
+  "_accountOwner_apple": {
+    "translation": "Accedi con Apple",
+    "sourceHash": "cb5704da6ca1250096f6e8e8b094117d"
+  },
+  "_accountOwner_signIn": {
+    "translation": "Accedi",
+    "sourceHash": "f2f3c64085f3579baae1289c2ee7a9cc"
+  },
+  "_accountOwner_emailPlaceholder": {
+    "translation": "E-mail",
+    "sourceHash": "628f52c9359bdc447f385ae2e61a5b92"
+  },
+  "_accountOwner_passwordPlaceholder": {
+    "translation": "Codice",
+    "sourceHash": "d179bd56682615b740d552d862917f5e"
+  },
+  "_accountOwner_continueAsGuest": {
+    "translation": "Continua come ospite",
+    "sourceHash": "c4cadd9eaed62cd6503ae6bd3646e434"
+  },
+  "_accountOwner_appleUnavailable": {
+    "translation": "Questo account è stato creato con Apple. L'accesso tramite Apple è possibile solo su iPhone.",
+    "sourceHash": "5664fdc81b125163e5f4015dc3ba258e"
+  },
+  "_accountOwner_wrongAccount": {
+    "translation": "Questo account non è quello corretto. Accedi con l'account associato a quel numero.",
+    "sourceHash": "edd87a6f0283f4f5f8a5af4a3a8447b9"
+  },
+  "_accountOwner_wrongPassword": {
+    "translation": "La password è errata.",
+    "sourceHash": "8f0dbe2adfcd88252faac3ba1a7b4320"
+  },
+  "_accountOwner_signInFailed": {
+    "translation": "Non è stato possibile effettuare l'accesso. Riprova.",
+    "sourceHash": "730d2520a0187e4a351701d80604acaa"
+  },
   "_profile_changePhoto": {
     "translation": "Cambia la foto del profilo",
     "sourceHash": "fe2605fd7d17d9845575707f9219a85e"

@@ -1407,6 +1407,54 @@
     "translation": "이름 변경",
     "sourceHash": "dc0ed5260a95794ddaf6edcc11164bae"
   },
+  "_accountOwner_title": {
+    "translation": "이 번호는 특정 계정과 연결되어 있습니다",
+    "sourceHash": "d0ab0693e187a2a5b2a6317a3c655a5e"
+  },
+  "_accountOwner_message": {
+    "translation": "해당 번호에 연결된 계정에 로그인하거나 게스트로 계속 진행하세요.",
+    "sourceHash": "cb13643ebb54dbfc897b3813211f86bb"
+  },
+  "_accountOwner_google": {
+    "translation": "Google로 로그인",
+    "sourceHash": "5c10c6a00151d785c7485576aaf8d6f0"
+  },
+  "_accountOwner_apple": {
+    "translation": "Apple로 로그인",
+    "sourceHash": "cb5704da6ca1250096f6e8e8b094117d"
+  },
+  "_accountOwner_signIn": {
+    "translation": "로그인",
+    "sourceHash": "f2f3c64085f3579baae1289c2ee7a9cc"
+  },
+  "_accountOwner_emailPlaceholder": {
+    "translation": "이메일",
+    "sourceHash": "628f52c9359bdc447f385ae2e61a5b92"
+  },
+  "_accountOwner_passwordPlaceholder": {
+    "translation": "비밀번호",
+    "sourceHash": "d179bd56682615b740d552d862917f5e"
+  },
+  "_accountOwner_continueAsGuest": {
+    "translation": "게스트로 계속하기",
+    "sourceHash": "c4cadd9eaed62cd6503ae6bd3646e434"
+  },
+  "_accountOwner_appleUnavailable": {
+    "translation": "이 계정은 Apple을 통해 생성되었습니다. Apple 로그인은 iPhone에서만 가능합니다.",
+    "sourceHash": "5664fdc81b125163e5f4015dc3ba258e"
+  },
+  "_accountOwner_wrongAccount": {
+    "translation": "이 계정은 올바른 계정이 아닙니다. 해당 번호에 연결된 계정으로 로그인하세요.",
+    "sourceHash": "edd87a6f0283f4f5f8a5af4a3a8447b9"
+  },
+  "_accountOwner_wrongPassword": {
+    "translation": "비밀번호가 잘못되었습니다.",
+    "sourceHash": "8f0dbe2adfcd88252faac3ba1a7b4320"
+  },
+  "_accountOwner_signInFailed": {
+    "translation": "로그인에 실패했습니다. 다시 시도해 주세요.",
+    "sourceHash": "730d2520a0187e4a351701d80604acaa"
+  },
   "_profile_changePhoto": {
     "translation": "프로필 사진 변경하기",
     "sourceHash": "fe2605fd7d17d9845575707f9219a85e"
