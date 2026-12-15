@@ -364,6 +364,9 @@
     "_profile_changePhoto": "Profil fotoğrafını değiştir",
     "_profile_photoFailedTitle": "Fotoğraf kaydedilemedi",
     "_profile_photoFailedMessage": "Profil fotoğrafın kaydedilemedi. Tekrar dene.",
+    "_accountReminder_title": "Anılarını güvenceye al 🔒",
+    "_accountReminder_message": "Uygulamayı silsen veya telefonunu değiştirsen bile fotoğraflarına ve arkadaşlarına yeniden ulaşabilmek için giriş yap veya kayıt ol.",
+    "_accountReminder_dontRemind": "Bir daha hatırlatma",
 
     "_homeScreen_loadingMoreContent": "Daha Fazla İçerik Yükleniyor...",
     "_homeScreen_noCamerasFound": "Kameralar Yüklenemedi. Lütfen tekrar deneyin.",
