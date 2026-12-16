@@ -1415,26 +1415,6 @@
     "translation": "请登录与该号码关联的账户，或以访客身份继续。",
     "sourceHash": "cb13643ebb54dbfc897b3813211f86bb"
   },
-  "_accountOwner_google": {
-    "translation": "使用 Google 登录",
-    "sourceHash": "5c10c6a00151d785c7485576aaf8d6f0"
-  },
-  "_accountOwner_apple": {
-    "translation": "使用 Apple 账号登录",
-    "sourceHash": "cb5704da6ca1250096f6e8e8b094117d"
-  },
-  "_accountOwner_signIn": {
-    "translation": "登录",
-    "sourceHash": "f2f3c64085f3579baae1289c2ee7a9cc"
-  },
-  "_accountOwner_emailPlaceholder": {
-    "translation": "电子邮件",
-    "sourceHash": "628f52c9359bdc447f385ae2e61a5b92"
-  },
-  "_accountOwner_passwordPlaceholder": {
-    "translation": "密码",
-    "sourceHash": "d179bd56682615b740d552d862917f5e"
-  },
   "_accountOwner_continueAsGuest": {
     "translation": "以访客身份继续",
     "sourceHash": "c4cadd9eaed62cd6503ae6bd3646e434"

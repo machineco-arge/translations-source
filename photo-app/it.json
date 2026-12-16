@@ -1415,26 +1415,6 @@
     "translation": "Accedi all'account associato a questo numero oppure continua come ospite.",
     "sourceHash": "cb13643ebb54dbfc897b3813211f86bb"
   },
-  "_accountOwner_google": {
-    "translation": "Accedi con Google",
-    "sourceHash": "5c10c6a00151d785c7485576aaf8d6f0"
-  },
-  "_accountOwner_apple": {
-    "translation": "Accedi con Apple",
-    "sourceHash": "cb5704da6ca1250096f6e8e8b094117d"
-  },
-  "_accountOwner_signIn": {
-    "translation": "Accedi",
-    "sourceHash": "f2f3c64085f3579baae1289c2ee7a9cc"
-  },
-  "_accountOwner_emailPlaceholder": {
-    "translation": "E-mail",
-    "sourceHash": "628f52c9359bdc447f385ae2e61a5b92"
-  },
-  "_accountOwner_passwordPlaceholder": {
-    "translation": "Codice",
-    "sourceHash": "d179bd56682615b740d552d862917f5e"
-  },
   "_accountOwner_continueAsGuest": {
     "translation": "Continua come ospite",
     "sourceHash": "c4cadd9eaed62cd6503ae6bd3646e434"

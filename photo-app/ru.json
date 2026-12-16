@@ -1415,26 +1415,6 @@
     "translation": "Войдите в аккаунт, к которому привязан этот номер, или продолжайте в качестве гостя.",
     "sourceHash": "cb13643ebb54dbfc897b3813211f86bb"
   },
-  "_accountOwner_google": {
-    "translation": "Войти через Google",
-    "sourceHash": "5c10c6a00151d785c7485576aaf8d6f0"
-  },
-  "_accountOwner_apple": {
-    "translation": "Войти с помощью Apple",
-    "sourceHash": "cb5704da6ca1250096f6e8e8b094117d"
-  },
-  "_accountOwner_signIn": {
-    "translation": "Войти",
-    "sourceHash": "f2f3c64085f3579baae1289c2ee7a9cc"
-  },
-  "_accountOwner_emailPlaceholder": {
-    "translation": "Электронная почта",
-    "sourceHash": "628f52c9359bdc447f385ae2e61a5b92"
-  },
-  "_accountOwner_passwordPlaceholder": {
-    "translation": "Пароль",
-    "sourceHash": "d179bd56682615b740d552d862917f5e"
-  },
   "_accountOwner_continueAsGuest": {
     "translation": "Продолжить в качестве гостя",
     "sourceHash": "c4cadd9eaed62cd6503ae6bd3646e434"
