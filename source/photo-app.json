@@ -186,6 +186,7 @@
     "_participantModal_sendSessionKey": "Film anahtarını gönder",
     "_participantModal_noHasSessionKey": "Film anahtarın yok.",
     "_participantModal_requestSessionKey": "Tekrar iste",
+    "_participantModal_soloFilm": "Bu filmdeki her kare sana ait. Dilersen arkadaşlarınla ortak filmler de oluşturabilirsin.",
 
     "_filmScreen_shareConnectContacts": "Kişilerini bağla",
     "_phoneVerification_title": "Kişilerini bağla",

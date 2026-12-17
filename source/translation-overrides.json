@@ -157,7 +157,8 @@
             "_friendFilm_shareFailed": "The film was created but couldn't be shared. You can share it again from the My Films screen.",
             "_friendFilm_inviteFailed": "The film was created but {{name}} couldn't be invited. You can try again using the add person icon in the film.",
             "_invitations_hiddenCount": "{{count}} hidden invitations",
-            "_invitations_deleteMessage": "Do you want to delete the invitation from {{name}}? This invitation won't appear again."
+            "_invitations_deleteMessage": "Do you want to delete the invitation from {{name}}? This invitation won't appear again.",
+            "_participantModal_soloFilm": "Every frame in this film is yours. If you like, you can also create shared films with your friends."
         },
         "de": {
             "_selectFilm_activityCooldownHours": "{{hours}} Stunden",
@@ -303,7 +304,8 @@
             "_friendFilm_shareFailed": "Der Film wurde erstellt, konnte aber nicht geteilt werden. Du kannst ihn über den Bildschirm „Meine Filme“ erneut teilen.",
             "_friendFilm_inviteFailed": "Der Film wurde erstellt, aber {{name}} konnte nicht eingeladen werden. Du kannst es über das Symbol „Person hinzufügen“ im Film erneut versuchen.",
             "_invitations_hiddenCount": "{{count}} ausgeblendete Einladungen",
-            "_invitations_deleteMessage": "Möchten Sie die Einladung von {{name}} löschen? Diese Einladung wird nicht mehr angezeigt."
+            "_invitations_deleteMessage": "Möchten Sie die Einladung von {{name}} löschen? Diese Einladung wird nicht mehr angezeigt.",
+            "_participantModal_soloFilm": "Jedes Bild in diesem Film gehört Ihnen. Wenn Sie möchten, können Sie auch gemeinsame Filme mit Ihren Freunden erstellen."
         },
         "es": {
             "_selectFilm_activityCooldownHours": "{{hours}} horas",
@@ -449,7 +451,8 @@
             "_friendFilm_shareFailed": "El film se creó, pero no se pudo compartir. Puedes volver a compartirlo desde la pantalla Mis films.",
             "_friendFilm_inviteFailed": "El film se creó, pero no se pudo invitar a {{name}}. Puedes intentarlo de nuevo con el icono de añadir persona en el film.",
             "_invitations_hiddenCount": "{{count}} invitaciones ocultas",
-            "_invitations_deleteMessage": "¿Quieres eliminar la invitación de {{name}}? Esta invitación no volverá a aparecer."
+            "_invitations_deleteMessage": "¿Quieres eliminar la invitación de {{name}}? Esta invitación no volverá a aparecer.",
+            "_participantModal_soloFilm": "Cada fotograma de este film es tuyo. Si quieres, también puedes crear films compartidos con tus amigos."
         },
         "fr": {
             "_selectFilm_activityCooldownHours": "{{hours}} heures",
@@ -595,7 +598,8 @@
             "_friendFilm_shareFailed": "Le film a été créé mais n'a pas pu être partagé. Tu peux le partager à nouveau depuis l'écran Mes films.",
             "_friendFilm_inviteFailed": "Le film a été créé mais {{name}} n'a pas pu être invité. Tu peux réessayer via l'icône d'ajout de personne dans le film.",
             "_invitations_hiddenCount": "{{count}} invitations masquées",
-            "_invitations_deleteMessage": "Voulez-vous supprimer l'invitation de {{name}} ? Cette invitation ne s'affichera plus."
+            "_invitations_deleteMessage": "Voulez-vous supprimer l'invitation de {{name}} ? Cette invitation ne s'affichera plus.",
+            "_participantModal_soloFilm": "Chaque image de ce film vous appartient. Si vous le souhaitez, vous pouvez aussi créer des films communs avec vos amis."
         },
         "it": {
             "_selectFilm_activityCooldownHours": "{{hours}} ore",
@@ -741,7 +745,8 @@
             "_friendFilm_shareFailed": "Il film è stato creato ma non è stato possibile condividerlo. Puoi condividerlo di nuovo dalla schermata I miei film.",
             "_friendFilm_inviteFailed": "Il film è stato creato ma non è stato possibile invitare {{name}}. Puoi riprovare dall'icona aggiungi persona nel film.",
             "_invitations_hiddenCount": "{{count}} inviti nascosti",
-            "_invitations_deleteMessage": "Vuoi eliminare l'invito di {{name}}? Questo invito non verrà più mostrato."
+            "_invitations_deleteMessage": "Vuoi eliminare l'invito di {{name}}? Questo invito non verrà più mostrato.",
+            "_participantModal_soloFilm": "Ogni scatto di questo film è tuo. Se vuoi, puoi anche creare film condivisi con i tuoi amici."
         },
         "ja": {
             "_selectFilm_activityCooldownHours": "{{hours}} 時間",
@@ -887,7 +892,8 @@
             "_friendFilm_shareFailed": "フィルムは作成されましたが、共有できませんでした。「マイフィルム」画面から再度共有できます。",
             "_friendFilm_inviteFailed": "フィルムは作成されましたが、{{name}} を招待できませんでした。フィルム内の人物追加アイコンから再度お試しください。",
             "_invitations_hiddenCount": "非表示の招待 {{count}} 件",
-            "_invitations_deleteMessage": "{{name}} からの招待を削除しますか？この招待は今後表示されません。"
+            "_invitations_deleteMessage": "{{name}} からの招待を削除しますか？この招待は今後表示されません。",
+            "_participantModal_soloFilm": "このフィルムのすべてのコマはあなたのものです。友達と共有フィルムを作成することもできます。"
         },
         "ko": {
             "_selectFilm_activityCooldownHours": "{{hours}} 시간",
@@ -1033,7 +1039,8 @@
             "_friendFilm_shareFailed": "필름은 생성되었지만 공유하지 못했습니다. 내 필름 화면에서 다시 공유할 수 있습니다.",
             "_friendFilm_inviteFailed": "필름은 생성되었지만 {{name}}님을 초대하지 못했습니다. 필름의 사람 추가 아이콘에서 다시 시도할 수 있습니다.",
             "_invitations_hiddenCount": "숨긴 초대 {{count}}개",
-            "_invitations_deleteMessage": "{{name}}님의 초대를 삭제할까요? 이 초대는 다시 표시되지 않습니다."
+            "_invitations_deleteMessage": "{{name}}님의 초대를 삭제할까요? 이 초대는 다시 표시되지 않습니다.",
+            "_participantModal_soloFilm": "이 필름의 모든 컷은 당신의 것이에요. 원한다면 친구들과 공유 필름을 만들 수도 있어요."
         },
         "pt": {
             "_selectFilm_activityCooldownHours": "{{hours}} horas",
@@ -1179,7 +1186,8 @@
             "_friendFilm_shareFailed": "O filme foi criado, mas não pôde ser compartilhado. Você pode compartilhá-lo novamente na tela Meus filmes.",
             "_friendFilm_inviteFailed": "O filme foi criado, mas não foi possível convidar {{name}}. Você pode tentar novamente pelo ícone de adicionar pessoa no filme.",
             "_invitations_hiddenCount": "{{count}} convites ocultos",
-            "_invitations_deleteMessage": "Quer excluir o convite de {{name}}? Este convite não aparecerá novamente."
+            "_invitations_deleteMessage": "Quer excluir o convite de {{name}}? Este convite não aparecerá novamente.",
+            "_participantModal_soloFilm": "Cada foto deste filme é sua. Se quiser, você também pode criar filmes compartilhados com seus amigos."
         },
         "ru": {
             "_selectFilm_activityCooldownHours": "{{hours}} часов",
@@ -1325,7 +1333,8 @@
             "_friendFilm_shareFailed": "Фильм создан, но поделиться им не удалось. Вы можете поделиться им снова на экране «Мои фильмы».",
             "_friendFilm_inviteFailed": "Фильм создан, но пригласить {{name}} не удалось. Вы можете попробовать снова с помощью значка добавления человека в фильме.",
             "_invitations_hiddenCount": "Скрытые приглашения: {{count}}",
-            "_invitations_deleteMessage": "Удалить приглашение от {{name}}? Это приглашение больше не будет отображаться."
+            "_invitations_deleteMessage": "Удалить приглашение от {{name}}? Это приглашение больше не будет отображаться.",
+            "_participantModal_soloFilm": "Каждый кадр этого фильма принадлежит вам. При желании вы также можете создавать общие фильмы с друзьями."
         },
         "zh": {
             "_selectFilm_activityCooldownHours": "{{hours}} 小时",
@@ -1471,7 +1480,8 @@
             "_friendFilm_shareFailed": "胶卷已创建，但分享失败。你可以在“我的胶卷”页面重新分享。",
             "_friendFilm_inviteFailed": "胶卷已创建，但未能邀请 {{name}}。你可以通过胶卷中的添加成员图标重试。",
             "_invitations_hiddenCount": "{{count}} 个已隐藏的邀请",
-            "_invitations_deleteMessage": "要删除来自 {{name}} 的邀请吗？此邀请将不会再显示。"
+            "_invitations_deleteMessage": "要删除来自 {{name}} 的邀请吗？此邀请将不会再显示。",
+            "_participantModal_soloFilm": "这卷胶卷中的每一张都属于你。你也可以和好友一起创建共享胶卷。"
         },
         "tr": {
             "_common_delete": "Sil",
