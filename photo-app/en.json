@@ -723,6 +723,10 @@
     "translation": "Ask again",
     "sourceHash": "1aa5ee8ec8d0977e45f077c44156958d"
   },
+  "_participantModal_soloFilm": {
+    "translation": "Every frame in this film is yours. If you like, you can also create shared films with your friends.",
+    "sourceHash": "6ebe75c66750e8f8faf65ffe0682f961"
+  },
   "_filmScreen_shareConnectContacts": {
     "translation": "Connect your contacts",
     "sourceHash": "20695a139100825114284d072ec0101f"

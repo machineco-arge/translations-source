@@ -723,6 +723,10 @@
     "translation": "再问一次",
     "sourceHash": "1aa5ee8ec8d0977e45f077c44156958d"
   },
+  "_participantModal_soloFilm": {
+    "translation": "这卷胶卷中的每一张都属于你。你也可以和好友一起创建共享胶卷。",
+    "sourceHash": "6ebe75c66750e8f8faf65ffe0682f961"
+  },
   "_filmScreen_shareConnectContacts": {
     "translation": "关联联系人",
     "sourceHash": "20695a139100825114284d072ec0101f"

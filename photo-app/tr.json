@@ -723,6 +723,10 @@
     "translation": "Tekrar iste",
     "sourceHash": "1aa5ee8ec8d0977e45f077c44156958d"
   },
+  "_participantModal_soloFilm": {
+    "translation": "Bu filmdeki her kare sana ait. Dilersen arkadaşlarınla ortak filmler de oluşturabilirsin.",
+    "sourceHash": "6ebe75c66750e8f8faf65ffe0682f961"
+  },
   "_filmScreen_shareConnectContacts": {
     "translation": "Kişilerini bağla",
     "sourceHash": "20695a139100825114284d072ec0101f"

@@ -723,6 +723,10 @@
     "translation": "Demander à nouveau",
     "sourceHash": "1aa5ee8ec8d0977e45f077c44156958d"
   },
+  "_participantModal_soloFilm": {
+    "translation": "Chaque image de ce film vous appartient. Si vous le souhaitez, vous pouvez aussi créer des films communs avec vos amis.",
+    "sourceHash": "6ebe75c66750e8f8faf65ffe0682f961"
+  },
   "_filmScreen_shareConnectContacts": {
     "translation": "Ajouter des contacts",
     "sourceHash": "20695a139100825114284d072ec0101f"

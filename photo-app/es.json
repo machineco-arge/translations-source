@@ -723,6 +723,10 @@
     "translation": "Vuelve a preguntar",
     "sourceHash": "1aa5ee8ec8d0977e45f077c44156958d"
   },
+  "_participantModal_soloFilm": {
+    "translation": "Cada fotograma de este film es tuyo. Si quieres, también puedes crear films compartidos con tus amigos.",
+    "sourceHash": "6ebe75c66750e8f8faf65ffe0682f961"
+  },
   "_filmScreen_shareConnectContacts": {
     "translation": "Añadir contactos",
     "sourceHash": "20695a139100825114284d072ec0101f"

@@ -723,6 +723,10 @@
     "translation": "다시 물어보세요",
     "sourceHash": "1aa5ee8ec8d0977e45f077c44156958d"
   },
+  "_participantModal_soloFilm": {
+    "translation": "이 필름의 모든 컷은 당신의 것이에요. 원한다면 친구들과 공유 필름을 만들 수도 있어요.",
+    "sourceHash": "6ebe75c66750e8f8faf65ffe0682f961"
+  },
   "_filmScreen_shareConnectContacts": {
     "translation": "사용자 연결",
     "sourceHash": "20695a139100825114284d072ec0101f"

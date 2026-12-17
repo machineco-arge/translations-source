@@ -723,6 +723,10 @@
     "translation": "Chiedere di nuovo",
     "sourceHash": "1aa5ee8ec8d0977e45f077c44156958d"
   },
+  "_participantModal_soloFilm": {
+    "translation": "Ogni scatto di questo film è tuo. Se vuoi, puoi anche creare film condivisi con i tuoi amici.",
+    "sourceHash": "6ebe75c66750e8f8faf65ffe0682f961"
+  },
   "_filmScreen_shareConnectContacts": {
     "translation": "Collega i tuoi contatti",
     "sourceHash": "20695a139100825114284d072ec0101f"

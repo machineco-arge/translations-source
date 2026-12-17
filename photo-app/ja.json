@@ -723,6 +723,10 @@
     "translation": "もう一度聞く",
     "sourceHash": "1aa5ee8ec8d0977e45f077c44156958d"
   },
+  "_participantModal_soloFilm": {
+    "translation": "このフィルムのすべてのコマはあなたのものです。友達と共有フィルムを作成することもできます。",
+    "sourceHash": "6ebe75c66750e8f8faf65ffe0682f961"
+  },
   "_filmScreen_shareConnectContacts": {
     "translation": "連絡先を登録する",
     "sourceHash": "20695a139100825114284d072ec0101f"
