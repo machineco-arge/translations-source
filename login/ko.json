@@ -331,6 +331,10 @@
     "translation": "이메일 없음",
     "sourceHash": "8181b2fcfd543b4a0e92a3db00170638"
   },
+  "noEmailProvided": {
+    "translation": "이메일 주소가 제공되지 않았습니다",
+    "sourceHash": "a5719767f4f8fa1965a32d936d639752"
+  },
   "loginMethod": {
     "translation": "참가 방법",
     "sourceHash": "65caa094f22ef2ddfc5b54a937983efe"

@@ -331,6 +331,10 @@
     "translation": "No Email",
     "sourceHash": "8181b2fcfd543b4a0e92a3db00170638"
   },
+  "noEmailProvided": {
+    "translation": "L'indirizzo e-mail non è stato fornito",
+    "sourceHash": "a5719767f4f8fa1965a32d936d639752"
+  },
   "loginMethod": {
     "translation": "Metodo di iscrizione",
     "sourceHash": "65caa094f22ef2ddfc5b54a937983efe"
