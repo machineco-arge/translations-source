@@ -756,8 +756,8 @@
     "sourceHash": "f74a155a5baf9f39d3a113df6ac7a579"
   },
   "_phoneVerification_numberLabel": {
-    "translation": "Numero di telefono",
-    "sourceHash": "6045fc8b75ed5007f40d6251c19b7cda"
+    "translation": "Inserisci il tuo numero di telefono",
+    "sourceHash": "fc71ad075becc043d11118fb3722982f"
   },
   "_phoneVerification_selectCountryHint": {
     "translation": "Per prima cosa, seleziona il tuo Paese.",
@@ -1310,6 +1310,10 @@
   "_friends_newRequests": {
     "translation": "C'è una nuova richiesta di amicizia",
     "sourceHash": "6db20bda14c62764602a46edd5c1c462"
+  },
+  "_friends_partialContacts": {
+    "translation": "Vengono visualizzate solo le persone che hai selezionato. Per visualizzare altri utenti, modifica l'elenco delle persone.",
+    "sourceHash": "7f0d45c24dfd07796a3347f4659d3ad2"
   },
   "_friends_appInviteMessage": {
     "translation": "📷 Che ne dici di scattare qualche foto insieme su FilmCam36? Il tuo telefono si trasforma in una macchina fotografica analogica: ogni scatto è numerato e rimane una sorpresa fino a quando le foto non vengono sviluppate. Unisciti anche tu, poi scattiamo delle foto tutti insieme. iPhone: {{iosLink}} Android: {{androidLink}}",

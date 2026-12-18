@@ -756,8 +756,8 @@
     "sourceHash": "f74a155a5baf9f39d3a113df6ac7a579"
   },
   "_phoneVerification_numberLabel": {
-    "translation": "电话号码",
-    "sourceHash": "6045fc8b75ed5007f40d6251c19b7cda"
+    "translation": "请输入您的电话号码",
+    "sourceHash": "fc71ad075becc043d11118fb3722982f"
   },
   "_phoneVerification_selectCountryHint": {
     "translation": "请先选择您的国家。",
@@ -1310,6 +1310,10 @@
   "_friends_newRequests": {
     "translation": "有新的好友请求",
     "sourceHash": "6db20bda14c62764602a46edd5c1c462"
+  },
+  "_friends_partialContacts": {
+    "translation": "仅显示您选择的人员。如需查看更多用户，请编辑联系人列表。",
+    "sourceHash": "7f0d45c24dfd07796a3347f4659d3ad2"
   },
   "_friends_appInviteMessage": {
     "translation": "📷 要在FilmCam36上一起拍照吗？你的手机将变身为一台胶片相机：每张照片都有编号，直到冲洗出来前都充满惊喜。你也来加入吧，然后我们一起拍照。 iPhone： {{iosLink}} Android： {{androidLink}}",

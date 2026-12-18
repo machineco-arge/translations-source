@@ -756,8 +756,8 @@
     "sourceHash": "f74a155a5baf9f39d3a113df6ac7a579"
   },
   "_phoneVerification_numberLabel": {
-    "translation": "Numéro de téléphone",
-    "sourceHash": "6045fc8b75ed5007f40d6251c19b7cda"
+    "translation": "Entrez votre numéro de téléphone",
+    "sourceHash": "fc71ad075becc043d11118fb3722982f"
   },
   "_phoneVerification_selectCountryHint": {
     "translation": "Commence par choisir ton pays.",
@@ -1310,6 +1310,10 @@
   "_friends_newRequests": {
     "translation": "Tu as une nouvelle demande d'amitié",
     "sourceHash": "6db20bda14c62764602a46edd5c1c462"
+  },
+  "_friends_partialContacts": {
+    "translation": "Seules les personnes que vous avez sélectionnées s'affichent. Pour voir davantage d'utilisateurs, modifiez votre sélection.",
+    "sourceHash": "7f0d45c24dfd07796a3347f4659d3ad2"
   },
   "_friends_appInviteMessage": {
     "translation": "📷 Et si on prenait des photos ensemble sur FilmCam36 ? Votre téléphone se transforme en appareil photo argentique : chaque cliché est numéroté, et c'est la surprise jusqu'à ce que les photos sortent du laboratoire. Rejoignez-nous, et prenons des photos tous ensemble. iPhone : {{iosLink}} Android : {{androidLink}}",

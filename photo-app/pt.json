@@ -756,8 +756,8 @@
     "sourceHash": "f74a155a5baf9f39d3a113df6ac7a579"
   },
   "_phoneVerification_numberLabel": {
-    "translation": "Número de telefone",
-    "sourceHash": "6045fc8b75ed5007f40d6251c19b7cda"
+    "translation": "Introduz o teu número de telefone",
+    "sourceHash": "fc71ad075becc043d11118fb3722982f"
   },
   "_phoneVerification_selectCountryHint": {
     "translation": "Primeiro, escolhe o teu país.",
@@ -1310,6 +1310,10 @@
   "_friends_newRequests": {
     "translation": "Há um novo pedido de amizade",
     "sourceHash": "6db20bda14c62764602a46edd5c1c462"
+  },
+  "_friends_partialContacts": {
+    "translation": "Apenas as pessoas que selecionaste são apresentadas. Para veres mais utilizadores, edita a lista de pessoas.",
+    "sourceHash": "7f0d45c24dfd07796a3347f4659d3ad2"
   },
   "_friends_appInviteMessage": {
     "translation": "📷 Vamos tirar fotos juntos no FilmCam36? O telemóvel transforma-se numa câmara analógica: cada fotograma é numerado e as fotos são uma surpresa até saírem do revelador. Junta-te a nós e depois vamos tirar fotos todos juntos. iPhone: {{iosLink}} Android: {{androidLink}}",

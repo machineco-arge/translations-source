@@ -756,8 +756,8 @@
     "sourceHash": "f74a155a5baf9f39d3a113df6ac7a579"
   },
   "_phoneVerification_numberLabel": {
-    "translation": "전화번호",
-    "sourceHash": "6045fc8b75ed5007f40d6251c19b7cda"
+    "translation": "전화번호를 입력하세요",
+    "sourceHash": "fc71ad075becc043d11118fb3722982f"
   },
   "_phoneVerification_selectCountryHint": {
     "translation": "먼저 국가를 선택하세요.",
@@ -1310,6 +1310,10 @@
   "_friends_newRequests": {
     "translation": "새로운 친구 요청이 있습니다",
     "sourceHash": "6db20bda14c62764602a46edd5c1c462"
+  },
+  "_friends_partialContacts": {
+    "translation": "선택한 사람만 표시됩니다. 더 많은 사용자를 보려면 목록을 편집하세요.",
+    "sourceHash": "7f0d45c24dfd07796a3347f4659d3ad2"
   },
   "_friends_appInviteMessage": {
     "translation": "📷 FilmCam36에서 함께 사진 찍어볼까요? 휴대폰이 아날로그 카메라로 변신합니다: 매 컷마다 번호가 매겨져 있고, 사진이 현상될 때까지 어떤 사진이 나올지 깜짝 놀랄 거예요. 여러분도 참여해 주세요. 그럼 다 함께 사진을 찍어봅시다. iPhone: {{iosLink}} Android: {{androidLink}}",
