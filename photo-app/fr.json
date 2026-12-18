@@ -516,8 +516,8 @@
     "sourceHash": "ad7766303cac803f47a7a544e8023ace"
   },
   "_filmScreen_shareActivityTitle": {
-    "translation": "Réalisez votre film avec vos amis",
-    "sourceHash": "24a3781066e50c85e8ea7b5b044de234"
+    "translation": "Shooter votre film ensemble",
+    "sourceHash": "35441426559511b0c4563ee06c13f467"
   },
   "_filmScreen_shareActivityMessage": {
     "translation": "Voulez-vous faire de ce film un film partagé et inviter vos amis à votre film ?",
@@ -608,8 +608,8 @@
     "sourceHash": "5ef0adf4613b3626af198e372d5bf0e5"
   },
   "_filmScreen_share": {
-    "translation": "Prends une photo avec tes amis",
-    "sourceHash": "68ba6d647536f70859fc3c70469084f1"
+    "translation": "Shooter ensemble",
+    "sourceHash": "86ed0ba2b5767349e494b0304abe9e3d"
   },
   "_filmScreen_speedingUp": {
     "translation": "Accélération du développement...",
