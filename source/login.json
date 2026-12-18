@@ -82,6 +82,7 @@
     "editName": "Kullanıcı Adını Düzenle",
     "email": "E-posta",
     "noEmail": "E-posta Yok",
+    "noEmailProvided": "E-posta Sağlanmadı",
     "loginMethod": "Giriş Yöntemi",
     "emailLogin": "E-posta ile Giriş",
     "googleLogin": "Google Hesabı",
