@@ -411,6 +411,46 @@
     "translation": "Falha na solicitação de envio para revelação.",
     "sourceHash": "fbb46a2f068eeb3e30c79f1cf6147fbe"
   },
+  "_filmScreen_printBlockedTitle": {
+    "translation": "Filme não enviado para revelação",
+    "sourceHash": "2364c6127b52d05d74cfe827ae65c91b"
+  },
+  "_filmScreen_printUploadsPending": {
+    "translation": "Conseguimos confirmar o envio de {{confirmed}} das suas {{expected}} fotos. Tente novamente para enviar todas as fotos para revelação.",
+    "sourceHash": "4509d2a083dfc9b8c022a8794bb3ba1a"
+  },
+  "_filmScreen_printOffline": {
+    "translation": "Conseguimos confirmar o envio de {{confirmed}} das suas {{expected}} fotos. Verifique sua conexão com a internet e tente novamente.",
+    "sourceHash": "8c2f4da5309403e546c77bed9e642276"
+  },
+  "_filmScreen_printVerificationFailed": {
+    "translation": "Não foi possível verificar as fotografias no servidor. Verifique a sua ligação e tente novamente.",
+    "sourceHash": "fa081ff7df34b5f8e57de779088dbab6"
+  },
+  "_filmScreen_printConversionIncomplete": {
+    "translation": "Algumas fotos não puderam ser transferidas para o filme compartilhado. Para concluir a transferência, toque novamente no botão \"Fotografar juntos\" do filme na tela \"Meus Filmes\". Se o problema continuar, verifique o espaço livre no seu dispositivo.",
+    "sourceHash": "69dfa558280fc441f430f3255888289d"
+  },
+  "_filmScreen_printRecoveryFailed": {
+    "translation": "Não foi possível salvar no seu dispositivo as fotos que não foram enviadas. Verifique o espaço livre no dispositivo e tente novamente.",
+    "sourceHash": "c9ef0f1c995e6be7f9c30c3e6ac3daa9"
+  },
+  "_filmScreen_printLater": {
+    "translation": "Mais tarde",
+    "sourceHash": "53281b72c6a17e196f4895facd100f63"
+  },
+  "_filmScreen_partialPrintTitle": {
+    "translation": "Continuar com as fotos já enviadas?",
+    "sourceHash": "3883cf01179f33d83793c5302f5ffbc6"
+  },
+  "_filmScreen_partialPrintMessage": {
+    "translation": "{{available}} fotos serão enviadas para revelação. Das {{missing}} fotos que não puderam ser carregadas, as que estiverem no seu dispositivo e puderem ser recuperadas serão adicionadas ao mesmo filme quando a revelação terminar. Só você poderá ver essas fotos.",
+    "sourceHash": "340111ba026c8f9218c1e8ff12563452"
+  },
+  "_filmScreen_partialPrintConfirm": {
+    "translation": "Enviar {{available}} fotos",
+    "sourceHash": "c8ac77faf8e52fa2e9ef6bb78048ab3c"
+  },
   "_filmScreen_activityNotActiveErrorMessage": {
     "translation": "Esta câmara já não está ativa.",
     "sourceHash": "bd683d624d343f80c90b81c2742f75f7"
@@ -534,6 +574,22 @@
   "_filmScreen_shareFailedErrorMessage": {
     "translation": "Ocorreu um erro ao partilhar a ligação do convite.",
     "sourceHash": "281ef7bc0af9c7ede6ba189fffa6b09e"
+  },
+  "_filmScreen_shareMissingTitle": {
+    "translation": "Devemos partilhar as fotos que ainda restam?",
+    "sourceHash": "f0977ff16d8387e93b2fc13f75e97c24"
+  },
+  "_filmScreen_shareMissingMessage": {
+    "translation": "Os arquivos de {{missing}} fotos deste filme não foram encontrados no seu dispositivo. Se você continuar, {{available}} fotos serão transferidas para o filme compartilhado e as que faltam não serão incluídas.",
+    "sourceHash": "a34d6eb5bf5662c9cab691441d8b8cff"
+  },
+  "_filmScreen_shareMissingConfirm": {
+    "translation": "Compartilhar com {{available}} fotos",
+    "sourceHash": "7dce1b51b35b61e5f2594a097c9bbc07"
+  },
+  "_filmScreen_shareMissingAll": {
+    "translation": "Os arquivos das fotos deste filme não foram encontrados no seu dispositivo. Por isso, o filme não pode ser compartilhado.",
+    "sourceHash": "f6375d3c2f22c6d3fa016fd3dee01bc3"
   },
   "_filmScreen_shareChoiceTitle": {
     "translation": "Opções de convite",

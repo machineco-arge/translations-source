@@ -411,6 +411,46 @@
     "translation": "현상 전송 요청에 실패했습니다.",
     "sourceHash": "fbb46a2f068eeb3e30c79f1cf6147fbe"
   },
+  "_filmScreen_printBlockedTitle": {
+    "translation": "필름을 현상으로 보내지 못했습니다",
+    "sourceHash": "2364c6127b52d05d74cfe827ae65c91b"
+  },
+  "_filmScreen_printUploadsPending": {
+    "translation": "사진 {{expected}}장 중 {{confirmed}}장의 업로드를 확인했습니다. 모든 컷을 현상으로 보내려면 다시 시도하세요.",
+    "sourceHash": "4509d2a083dfc9b8c022a8794bb3ba1a"
+  },
+  "_filmScreen_printOffline": {
+    "translation": "사진 {{expected}}장 중 {{confirmed}}장의 업로드를 확인했습니다. 인터넷 연결을 확인하고 다시 시도하세요.",
+    "sourceHash": "8c2f4da5309403e546c77bed9e642276"
+  },
+  "_filmScreen_printVerificationFailed": {
+    "translation": "서버에 있는 사진을 확인할 수 없습니다. 연결 상태를 확인한 후 다시 시도해 주세요.",
+    "sourceHash": "fa081ff7df34b5f8e57de779088dbab6"
+  },
+  "_filmScreen_printConversionIncomplete": {
+    "translation": "일부 사진을 공유 필름으로 옮기지 못했습니다. 전송을 완료하려면 \"내 필름\" 화면에서 필름의 \"함께 찍기\" 버튼을 다시 탭하세요. 문제가 계속되면 기기의 여유 공간을 확인하세요.",
+    "sourceHash": "69dfa558280fc441f430f3255888289d"
+  },
+  "_filmScreen_printRecoveryFailed": {
+    "translation": "업로드하지 못한 컷을 기기에 저장할 수 없었습니다. 기기의 여유 공간을 확인하고 다시 시도하세요.",
+    "sourceHash": "c9ef0f1c995e6be7f9c30c3e6ac3daa9"
+  },
+  "_filmScreen_printLater": {
+    "translation": "그 후",
+    "sourceHash": "53281b72c6a17e196f4895facd100f63"
+  },
+  "_filmScreen_partialPrintTitle": {
+    "translation": "업로드된 컷으로 계속할까요?",
+    "sourceHash": "3883cf01179f33d83793c5302f5ffbc6"
+  },
+  "_filmScreen_partialPrintMessage": {
+    "translation": "{{available}}컷을 현상으로 보냅니다. 업로드하지 못한 사진 {{missing}}장 중 기기에 있고 복구할 수 있는 사진은 현상이 완료되면 같은 필름에 추가됩니다. 이 사진들은 본인만 볼 수 있습니다.",
+    "sourceHash": "340111ba026c8f9218c1e8ff12563452"
+  },
+  "_filmScreen_partialPrintConfirm": {
+    "translation": "{{available}}컷 보내기",
+    "sourceHash": "c8ac77faf8e52fa2e9ef6bb78048ab3c"
+  },
   "_filmScreen_activityNotActiveErrorMessage": {
     "translation": "이 카메라는 더 이상 활성화되지 않습니다.",
     "sourceHash": "bd683d624d343f80c90b81c2742f75f7"
@@ -534,6 +574,22 @@
   "_filmScreen_shareFailedErrorMessage": {
     "translation": "초대 링크를 공유하는 동안 오류가 발생했습니다.",
     "sourceHash": "281ef7bc0af9c7ede6ba189fffa6b09e"
+  },
+  "_filmScreen_shareMissingTitle": {
+    "translation": "남은 사진들도 함께 공유할까요?",
+    "sourceHash": "f0977ff16d8387e93b2fc13f75e97c24"
+  },
+  "_filmScreen_shareMissingMessage": {
+    "translation": "이 필름의 사진 {{missing}}장의 파일을 기기에서 찾을 수 없습니다. 계속하면 사진 {{available}}장이 공유 필름으로 옮겨지며, 찾을 수 없는 사진은 포함되지 않습니다.",
+    "sourceHash": "a34d6eb5bf5662c9cab691441d8b8cff"
+  },
+  "_filmScreen_shareMissingConfirm": {
+    "translation": "사진 {{available}}장으로 공유",
+    "sourceHash": "7dce1b51b35b61e5f2594a097c9bbc07"
+  },
+  "_filmScreen_shareMissingAll": {
+    "translation": "이 필름의 사진 파일을 기기에서 찾을 수 없습니다. 따라서 필름을 공유할 수 없습니다.",
+    "sourceHash": "f6375d3c2f22c6d3fa016fd3dee01bc3"
   },
   "_filmScreen_shareChoiceTitle": {
     "translation": "초대 옵션",

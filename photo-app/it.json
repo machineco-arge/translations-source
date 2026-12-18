@@ -411,6 +411,46 @@
     "translation": "Richiesta di invio allo sviluppo non riuscita.",
     "sourceHash": "fbb46a2f068eeb3e30c79f1cf6147fbe"
   },
+  "_filmScreen_printBlockedTitle": {
+    "translation": "Film non inviato allo sviluppo",
+    "sourceHash": "2364c6127b52d05d74cfe827ae65c91b"
+  },
+  "_filmScreen_printUploadsPending": {
+    "translation": "Abbiamo potuto confermare il caricamento di {{confirmed}} delle tue {{expected}} foto. Riprova per inviare tutti gli scatti allo sviluppo.",
+    "sourceHash": "4509d2a083dfc9b8c022a8794bb3ba1a"
+  },
+  "_filmScreen_printOffline": {
+    "translation": "Abbiamo potuto confermare il caricamento di {{confirmed}} delle tue {{expected}} foto. Controlla la connessione a Internet e riprova.",
+    "sourceHash": "8c2f4da5309403e546c77bed9e642276"
+  },
+  "_filmScreen_printVerificationFailed": {
+    "translation": "Non è stato possibile verificare le foto presenti sul server. Controlla la connessione e riprova.",
+    "sourceHash": "fa081ff7df34b5f8e57de779088dbab6"
+  },
+  "_filmScreen_printConversionIncomplete": {
+    "translation": "Non è stato possibile trasferire alcune foto nel film condiviso. Per completare il trasferimento, tocca di nuovo il pulsante \"Scattare insieme\" del film nella schermata \"I miei Film\". Se il problema persiste, controlla lo spazio libero sul tuo dispositivo.",
+    "sourceHash": "69dfa558280fc441f430f3255888289d"
+  },
+  "_filmScreen_printRecoveryFailed": {
+    "translation": "Non è stato possibile salvare sul tuo dispositivo gli scatti non caricati. Controlla lo spazio libero sul dispositivo e riprova.",
+    "sourceHash": "c9ef0f1c995e6be7f9c30c3e6ac3daa9"
+  },
+  "_filmScreen_printLater": {
+    "translation": "In seguito",
+    "sourceHash": "53281b72c6a17e196f4895facd100f63"
+  },
+  "_filmScreen_partialPrintTitle": {
+    "translation": "Continuare con gli scatti caricati?",
+    "sourceHash": "3883cf01179f33d83793c5302f5ffbc6"
+  },
+  "_filmScreen_partialPrintMessage": {
+    "translation": "{{available}} scatti verranno inviati allo sviluppo. Delle {{missing}} foto non caricate, quelle presenti sul tuo dispositivo e recuperabili verranno aggiunte allo stesso film al termine dello sviluppo. Solo tu potrai vedere queste foto.",
+    "sourceHash": "340111ba026c8f9218c1e8ff12563452"
+  },
+  "_filmScreen_partialPrintConfirm": {
+    "translation": "Invia {{available}} scatti",
+    "sourceHash": "c8ac77faf8e52fa2e9ef6bb78048ab3c"
+  },
   "_filmScreen_activityNotActiveErrorMessage": {
     "translation": "Questa telecamera non è più attiva.",
     "sourceHash": "bd683d624d343f80c90b81c2742f75f7"
@@ -534,6 +574,22 @@
   "_filmScreen_shareFailedErrorMessage": {
     "translation": "Si è verificato un errore nella condivisione del link di invito.",
     "sourceHash": "281ef7bc0af9c7ede6ba189fffa6b09e"
+  },
+  "_filmScreen_shareMissingTitle": {
+    "translation": "Volete che le foto rimanenti vengano condivise?",
+    "sourceHash": "f0977ff16d8387e93b2fc13f75e97c24"
+  },
+  "_filmScreen_shareMissingMessage": {
+    "translation": "I file di {{missing}} foto di questo film non sono stati trovati sul tuo dispositivo. Se continui, {{available}} foto verranno trasferite nel film condiviso e quelle mancanti non saranno incluse.",
+    "sourceHash": "a34d6eb5bf5662c9cab691441d8b8cff"
+  },
+  "_filmScreen_shareMissingConfirm": {
+    "translation": "Condividi con {{available}} foto",
+    "sourceHash": "7dce1b51b35b61e5f2594a097c9bbc07"
+  },
+  "_filmScreen_shareMissingAll": {
+    "translation": "I file delle foto di questo film non sono stati trovati sul tuo dispositivo. Per questo il film non può essere condiviso.",
+    "sourceHash": "f6375d3c2f22c6d3fa016fd3dee01bc3"
   },
   "_filmScreen_shareChoiceTitle": {
     "translation": "Opzioni di invito",

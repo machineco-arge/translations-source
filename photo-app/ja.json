@@ -411,6 +411,46 @@
     "translation": "現像への送信リクエストに失敗しました。",
     "sourceHash": "fbb46a2f068eeb3e30c79f1cf6147fbe"
   },
+  "_filmScreen_printBlockedTitle": {
+    "translation": "フィルムは現像に送信されませんでした",
+    "sourceHash": "2364c6127b52d05d74cfe827ae65c91b"
+  },
+  "_filmScreen_printUploadsPending": {
+    "translation": "{{expected}} 枚の写真のうち {{confirmed}} 枚のアップロードを確認できました。すべてのコマを現像に送信するには、もう一度お試しください。",
+    "sourceHash": "4509d2a083dfc9b8c022a8794bb3ba1a"
+  },
+  "_filmScreen_printOffline": {
+    "translation": "{{expected}} 枚の写真のうち {{confirmed}} 枚のアップロードを確認できました。インターネット接続を確認して、もう一度お試しください。",
+    "sourceHash": "8c2f4da5309403e546c77bed9e642276"
+  },
+  "_filmScreen_printVerificationFailed": {
+    "translation": "サーバー上の写真が確認できませんでした。接続を確認して、もう一度お試しください。",
+    "sourceHash": "fa081ff7df34b5f8e57de779088dbab6"
+  },
+  "_filmScreen_printConversionIncomplete": {
+    "translation": "一部の写真を共有フィルムに転送できませんでした。転送を完了するには、「マイフィルム」画面でフィルムの「一緒に撮る」ボタンをもう一度タップしてください。問題が解決しない場合は、デバイスの空き容量を確認してください。",
+    "sourceHash": "69dfa558280fc441f430f3255888289d"
+  },
+  "_filmScreen_printRecoveryFailed": {
+    "translation": "アップロードできなかったコマをデバイスに保存できませんでした。デバイスの空き容量を確認して、もう一度お試しください。",
+    "sourceHash": "c9ef0f1c995e6be7f9c30c3e6ac3daa9"
+  },
+  "_filmScreen_printLater": {
+    "translation": "その後",
+    "sourceHash": "53281b72c6a17e196f4895facd100f63"
+  },
+  "_filmScreen_partialPrintTitle": {
+    "translation": "アップロード済みのコマで続行しますか？",
+    "sourceHash": "3883cf01179f33d83793c5302f5ffbc6"
+  },
+  "_filmScreen_partialPrintMessage": {
+    "translation": "{{available}} コマを現像に送信します。アップロードできなかった {{missing}} 枚の写真のうち、デバイスに残っていて復元できるものは、現像の完了後に同じフィルムに追加されます。これらの写真はあなただけが見ることができます。",
+    "sourceHash": "340111ba026c8f9218c1e8ff12563452"
+  },
+  "_filmScreen_partialPrintConfirm": {
+    "translation": "{{available}} コマを送信",
+    "sourceHash": "c8ac77faf8e52fa2e9ef6bb78048ab3c"
+  },
   "_filmScreen_activityNotActiveErrorMessage": {
     "translation": "このカメラは現在使われていません。",
     "sourceHash": "bd683d624d343f80c90b81c2742f75f7"
@@ -534,6 +574,22 @@
   "_filmScreen_shareFailedErrorMessage": {
     "translation": "招待状のリンクを共有する際にエラーが発生しました。",
     "sourceHash": "281ef7bc0af9c7ede6ba189fffa6b09e"
+  },
+  "_filmScreen_shareMissingTitle": {
+    "translation": "残りの写真も一緒にシェアしましょうか？",
+    "sourceHash": "f0977ff16d8387e93b2fc13f75e97c24"
+  },
+  "_filmScreen_shareMissingMessage": {
+    "translation": "このフィルムの写真 {{missing}} 枚のファイルがデバイスに見つかりませんでした。続行すると {{available}} 枚の写真が共有フィルムに転送され、見つからない写真は含まれません。",
+    "sourceHash": "a34d6eb5bf5662c9cab691441d8b8cff"
+  },
+  "_filmScreen_shareMissingConfirm": {
+    "translation": "{{available}} 枚の写真で共有",
+    "sourceHash": "7dce1b51b35b61e5f2594a097c9bbc07"
+  },
+  "_filmScreen_shareMissingAll": {
+    "translation": "このフィルムの写真のファイルがデバイスに見つかりませんでした。そのため、フィルムを共有できません。",
+    "sourceHash": "f6375d3c2f22c6d3fa016fd3dee01bc3"
   },
   "_filmScreen_shareChoiceTitle": {
     "translation": "招待オプション",

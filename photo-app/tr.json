@@ -411,6 +411,46 @@
     "translation": "Banyoya gönderim isteği başarısız oldu.",
     "sourceHash": "fbb46a2f068eeb3e30c79f1cf6147fbe"
   },
+  "_filmScreen_printBlockedTitle": {
+    "translation": "Film banyoya gönderilmedi",
+    "sourceHash": "2364c6127b52d05d74cfe827ae65c91b"
+  },
+  "_filmScreen_printUploadsPending": {
+    "translation": "{{expected}} fotoğrafınızdan {{confirmed}} tanesinin yüklendiğini doğrulayabildik. Tüm kareleri banyoya göndermek için tekrar deneyin.",
+    "sourceHash": "4509d2a083dfc9b8c022a8794bb3ba1a"
+  },
+  "_filmScreen_printOffline": {
+    "translation": "{{expected}} fotoğrafınızdan {{confirmed}} tanesinin yüklendiğini doğrulayabildik. İnternet bağlantınızı kontrol edip tekrar deneyin.",
+    "sourceHash": "8c2f4da5309403e546c77bed9e642276"
+  },
+  "_filmScreen_printVerificationFailed": {
+    "translation": "Sunucudaki fotoğraflar doğrulanamadı. Bağlantınızı kontrol edip tekrar deneyin.",
+    "sourceHash": "fa081ff7df34b5f8e57de779088dbab6"
+  },
+  "_filmScreen_printConversionIncomplete": {
+    "translation": "Bazı fotoğraflar paylaşımlı filme aktarılamadı. Aktarımı tamamlamak için \"Filmlerim\" ekranında filmin üzerindeki \"Birlikte Çek\" düğmesine tekrar dokunun. Sorun devam ederse cihazınızdaki boş alanı kontrol edin.",
+    "sourceHash": "69dfa558280fc441f430f3255888289d"
+  },
+  "_filmScreen_printRecoveryFailed": {
+    "translation": "Yüklenemeyen kareler cihazınıza kaydedilemedi. Cihazınızdaki boş alanı kontrol edip tekrar deneyin.",
+    "sourceHash": "c9ef0f1c995e6be7f9c30c3e6ac3daa9"
+  },
+  "_filmScreen_printLater": {
+    "translation": "Daha sonra",
+    "sourceHash": "53281b72c6a17e196f4895facd100f63"
+  },
+  "_filmScreen_partialPrintTitle": {
+    "translation": "Yüklenen karelerle devam edilsin mi?",
+    "sourceHash": "3883cf01179f33d83793c5302f5ffbc6"
+  },
+  "_filmScreen_partialPrintMessage": {
+    "translation": "{{available}} kare banyoya gönderilecek. Yüklenemeyen {{missing}} fotoğraftan cihazınızda bulunan ve kurtarılabilenler, banyo tamamlandığında aynı filme eklenecek. Bu fotoğrafları yalnızca siz görebileceksiniz.",
+    "sourceHash": "340111ba026c8f9218c1e8ff12563452"
+  },
+  "_filmScreen_partialPrintConfirm": {
+    "translation": "{{available}} kareyi gönder",
+    "sourceHash": "c8ac77faf8e52fa2e9ef6bb78048ab3c"
+  },
   "_filmScreen_activityNotActiveErrorMessage": {
     "translation": "Bu kamera artık aktif değil.",
     "sourceHash": "bd683d624d343f80c90b81c2742f75f7"
@@ -534,6 +574,22 @@
   "_filmScreen_shareFailedErrorMessage": {
     "translation": "Davet bağlantısı paylaşılırken bir hata oluştu.",
     "sourceHash": "281ef7bc0af9c7ede6ba189fffa6b09e"
+  },
+  "_filmScreen_shareMissingTitle": {
+    "translation": "Kalan fotoğraflarla paylaşılsın mı?",
+    "sourceHash": "f0977ff16d8387e93b2fc13f75e97c24"
+  },
+  "_filmScreen_shareMissingMessage": {
+    "translation": "Bu filmdeki {{missing}} fotoğrafın dosyası cihazınızda bulunamadı. Devam ederseniz {{available}} fotoğraf paylaşımlı filme aktarılır, bulunamayanlar filmde yer almaz.",
+    "sourceHash": "a34d6eb5bf5662c9cab691441d8b8cff"
+  },
+  "_filmScreen_shareMissingConfirm": {
+    "translation": "{{available}} fotoğrafla paylaş",
+    "sourceHash": "7dce1b51b35b61e5f2594a097c9bbc07"
+  },
+  "_filmScreen_shareMissingAll": {
+    "translation": "Bu filmdeki fotoğrafların dosyaları cihazınızda bulunamadı. Bu nedenle film paylaşılamıyor.",
+    "sourceHash": "f6375d3c2f22c6d3fa016fd3dee01bc3"
   },
   "_filmScreen_shareChoiceTitle": {
     "translation": "Davet Seçenekleri",

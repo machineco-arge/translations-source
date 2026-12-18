@@ -411,6 +411,46 @@
     "translation": "Échec de la demande d'envoi au développement.",
     "sourceHash": "fbb46a2f068eeb3e30c79f1cf6147fbe"
   },
+  "_filmScreen_printBlockedTitle": {
+    "translation": "Film non envoyé au développement",
+    "sourceHash": "2364c6127b52d05d74cfe827ae65c91b"
+  },
+  "_filmScreen_printUploadsPending": {
+    "translation": "Nous avons pu confirmer l'envoi de {{confirmed}} de vos {{expected}} photos. Réessayez pour envoyer toutes les images au développement.",
+    "sourceHash": "4509d2a083dfc9b8c022a8794bb3ba1a"
+  },
+  "_filmScreen_printOffline": {
+    "translation": "Nous avons pu confirmer l'envoi de {{confirmed}} de vos {{expected}} photos. Vérifiez votre connexion Internet et réessayez.",
+    "sourceHash": "8c2f4da5309403e546c77bed9e642276"
+  },
+  "_filmScreen_printVerificationFailed": {
+    "translation": "Les photos sur le serveur n'ont pas pu être vérifiées. Vérifiez votre connexion et réessayez.",
+    "sourceHash": "fa081ff7df34b5f8e57de779088dbab6"
+  },
+  "_filmScreen_printConversionIncomplete": {
+    "translation": "Certaines photos n'ont pas pu être transférées vers le film partagé. Pour terminer le transfert, touchez à nouveau le bouton « Shooter ensemble » du film sur l'écran « Mes Films ». Si le problème persiste, vérifiez l'espace libre sur votre appareil.",
+    "sourceHash": "69dfa558280fc441f430f3255888289d"
+  },
+  "_filmScreen_printRecoveryFailed": {
+    "translation": "Les images qui n'ont pas pu être envoyées n'ont pas pu être enregistrées sur votre appareil. Vérifiez l'espace libre sur votre appareil et réessayez.",
+    "sourceHash": "c9ef0f1c995e6be7f9c30c3e6ac3daa9"
+  },
+  "_filmScreen_printLater": {
+    "translation": "Ensuite",
+    "sourceHash": "53281b72c6a17e196f4895facd100f63"
+  },
+  "_filmScreen_partialPrintTitle": {
+    "translation": "Continuer avec les images déjà envoyées ?",
+    "sourceHash": "3883cf01179f33d83793c5302f5ffbc6"
+  },
+  "_filmScreen_partialPrintMessage": {
+    "translation": "{{available}} images seront envoyées au développement. Parmi les {{missing}} photos qui n'ont pas pu être envoyées, celles qui se trouvent sur votre appareil et peuvent être récupérées seront ajoutées au même film une fois le développement terminé. Vous seul pourrez voir ces photos.",
+    "sourceHash": "340111ba026c8f9218c1e8ff12563452"
+  },
+  "_filmScreen_partialPrintConfirm": {
+    "translation": "Envoyer {{available}} images",
+    "sourceHash": "c8ac77faf8e52fa2e9ef6bb78048ab3c"
+  },
   "_filmScreen_activityNotActiveErrorMessage": {
     "translation": "Cette caméra n'est plus active.",
     "sourceHash": "bd683d624d343f80c90b81c2742f75f7"
@@ -534,6 +574,22 @@
   "_filmScreen_shareFailedErrorMessage": {
     "translation": "Une erreur s'est produite lors du partage du lien d'invitation.",
     "sourceHash": "281ef7bc0af9c7ede6ba189fffa6b09e"
+  },
+  "_filmScreen_shareMissingTitle": {
+    "translation": "Faut-il les partager avec les autres photos ?",
+    "sourceHash": "f0977ff16d8387e93b2fc13f75e97c24"
+  },
+  "_filmScreen_shareMissingMessage": {
+    "translation": "Les fichiers de {{missing}} photos de ce film sont introuvables sur votre appareil. Si vous continuez, {{available}} photos seront transférées vers le film partagé et les photos introuvables n'y figureront pas.",
+    "sourceHash": "a34d6eb5bf5662c9cab691441d8b8cff"
+  },
+  "_filmScreen_shareMissingConfirm": {
+    "translation": "Partager avec {{available}} photos",
+    "sourceHash": "7dce1b51b35b61e5f2594a097c9bbc07"
+  },
+  "_filmScreen_shareMissingAll": {
+    "translation": "Les fichiers des photos de ce film sont introuvables sur votre appareil. Le film ne peut donc pas être partagé.",
+    "sourceHash": "f6375d3c2f22c6d3fa016fd3dee01bc3"
   },
   "_filmScreen_shareChoiceTitle": {
     "translation": "Options d'invitation",

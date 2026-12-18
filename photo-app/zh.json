@@ -411,6 +411,46 @@
     "translation": "冲印发送请求失败。",
     "sourceHash": "fbb46a2f068eeb3e30c79f1cf6147fbe"
   },
+  "_filmScreen_printBlockedTitle": {
+    "translation": "胶卷未送去冲印",
+    "sourceHash": "2364c6127b52d05d74cfe827ae65c91b"
+  },
+  "_filmScreen_printUploadsPending": {
+    "translation": "您的 {{expected}} 张照片中，已确认上传 {{confirmed}} 张。请重试，以便将所有照片送去冲印。",
+    "sourceHash": "4509d2a083dfc9b8c022a8794bb3ba1a"
+  },
+  "_filmScreen_printOffline": {
+    "translation": "您的 {{expected}} 张照片中，已确认上传 {{confirmed}} 张。请检查网络连接后重试。",
+    "sourceHash": "8c2f4da5309403e546c77bed9e642276"
+  },
+  "_filmScreen_printVerificationFailed": {
+    "translation": "无法验证服务器上的照片。请检查您的网络连接，然后重试。",
+    "sourceHash": "fa081ff7df34b5f8e57de779088dbab6"
+  },
+  "_filmScreen_printConversionIncomplete": {
+    "translation": "部分照片未能转移到共享胶卷。要完成转移，请在“我的胶卷”页面再次点击该胶卷上的“一起拍摄”按钮。如果问题仍然存在，请检查设备的可用空间。",
+    "sourceHash": "69dfa558280fc441f430f3255888289d"
+  },
+  "_filmScreen_printRecoveryFailed": {
+    "translation": "未能上传的照片无法保存到您的设备。请检查设备的可用空间后重试。",
+    "sourceHash": "c9ef0f1c995e6be7f9c30c3e6ac3daa9"
+  },
+  "_filmScreen_printLater": {
+    "translation": "随后",
+    "sourceHash": "53281b72c6a17e196f4895facd100f63"
+  },
+  "_filmScreen_partialPrintTitle": {
+    "translation": "要使用已上传的照片继续吗？",
+    "sourceHash": "3883cf01179f33d83793c5302f5ffbc6"
+  },
+  "_filmScreen_partialPrintMessage": {
+    "translation": "将有 {{available}} 张照片送去冲印。在未能上传的 {{missing}} 张照片中，仍在您设备上且可恢复的照片将在冲印完成后添加到同一胶卷。这些照片仅您自己可见。",
+    "sourceHash": "340111ba026c8f9218c1e8ff12563452"
+  },
+  "_filmScreen_partialPrintConfirm": {
+    "translation": "发送 {{available}} 张照片",
+    "sourceHash": "c8ac77faf8e52fa2e9ef6bb78048ab3c"
+  },
   "_filmScreen_activityNotActiveErrorMessage": {
     "translation": "该相机已停止使用。",
     "sourceHash": "bd683d624d343f80c90b81c2742f75f7"
@@ -534,6 +574,22 @@
   "_filmScreen_shareFailedErrorMessage": {
     "translation": "共享邀请链接时出现错误。",
     "sourceHash": "281ef7bc0af9c7ede6ba189fffa6b09e"
+  },
+  "_filmScreen_shareMissingTitle": {
+    "translation": "要和大家分享剩下的照片吗？",
+    "sourceHash": "f0977ff16d8387e93b2fc13f75e97c24"
+  },
+  "_filmScreen_shareMissingMessage": {
+    "translation": "在您的设备上找不到此胶卷中 {{missing}} 张照片的文件。如果继续，{{available}} 张照片将转移到共享胶卷，找不到的照片不会包含在内。",
+    "sourceHash": "a34d6eb5bf5662c9cab691441d8b8cff"
+  },
+  "_filmScreen_shareMissingConfirm": {
+    "translation": "分享 {{available}} 张照片",
+    "sourceHash": "7dce1b51b35b61e5f2594a097c9bbc07"
+  },
+  "_filmScreen_shareMissingAll": {
+    "translation": "在您的设备上找不到此胶卷中照片的文件，因此无法分享此胶卷。",
+    "sourceHash": "f6375d3c2f22c6d3fa016fd3dee01bc3"
   },
   "_filmScreen_shareChoiceTitle": {
     "translation": "邀请函选项",
