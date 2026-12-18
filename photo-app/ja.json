@@ -892,8 +892,8 @@
     "sourceHash": "a7836942dbbc154d5527231f830a8413"
   },
   "_contactsAccess_editShared": {
-    "translation": "共有対象者を編集する",
-    "sourceHash": "0fefa75be172a88b1bd600d06944a8f9"
+    "translation": "「共有された人」を編集する",
+    "sourceHash": "49c97f4587fd0e306644d5634eb08056"
   },
   "_contactsAccess_openSettings": {
     "translation": "設定を開く",
@@ -1312,8 +1312,8 @@
     "sourceHash": "6db20bda14c62764602a46edd5c1c462"
   },
   "_friends_partialContacts": {
-    "translation": "選択したユーザーのみが表示されています。他のユーザーを表示するには、ユーザー一覧を編集してください。",
-    "sourceHash": "7f0d45c24dfd07796a3347f4659d3ad2"
+    "translation": "選択したユーザーのみが表示されています。他のユーザーを表示するには、「ユーザーを編集」をクリックしてください。",
+    "sourceHash": "27104fedc0a365f43ec7e7f7cdbf4b7c"
   },
   "_friends_appInviteMessage": {
     "translation": "📷 FilmCam36で一緒に写真を撮りませんか？スマホがアナログカメラに変身します。1枚ごとに番号が振られ、現像されるまで写真がどんな仕上がりになるかはサプライズです。ぜひ参加して、みんなで一緒に写真を撮りましょう。 iPhone: {{iosLink}} Android: {{androidLink}}",

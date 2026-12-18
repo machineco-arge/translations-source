@@ -892,8 +892,8 @@
     "sourceHash": "a7836942dbbc154d5527231f830a8413"
   },
   "_contactsAccess_editShared": {
-    "translation": "Редактировать список поделившихся",
-    "sourceHash": "0fefa75be172a88b1bd600d06944a8f9"
+    "translation": "Редактировать общие контакты",
+    "sourceHash": "49c97f4587fd0e306644d5634eb08056"
   },
   "_contactsAccess_openSettings": {
     "translation": "Открыть настройки",
@@ -1312,8 +1312,8 @@
     "sourceHash": "6db20bda14c62764602a46edd5c1c462"
   },
   "_friends_partialContacts": {
-    "translation": "Отображаются только выбранные вами пользователи. Чтобы увидеть больше пользователей, отредактируйте список.",
-    "sourceHash": "7f0d45c24dfd07796a3347f4659d3ad2"
+    "translation": "Отображаются только выбранные вами люди. Чтобы увидеть больше пользователей, нажмите «Управление списком контактов».",
+    "sourceHash": "27104fedc0a365f43ec7e7f7cdbf4b7c"
   },
   "_friends_appInviteMessage": {
     "translation": "📷 Давайте вместе сфотографируемся в FilmCam36? Ваш телефон превращается в аналоговую фотокамеру: каждый кадр пронумерован, а фотографии остаются загадкой, пока их не проявят. Присоединяйтесь, и давайте потом все вместе сфотографируемся. iPhone: {{iosLink}} Android: {{androidLink}}",
