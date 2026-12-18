@@ -979,10 +979,6 @@
     "translation": "Organizar contactos",
     "sourceHash": "d1cbd96decb21abde1c242bd02c1c890"
   },
-  "_friends_invitationsTab": {
-    "translation": "Convites",
-    "sourceHash": "bf7620162488b14cb7d0f50bf053745b"
-  },
   "_invite_linkSection": {
     "translation": "Convidar através do link",
     "sourceHash": "5aa77d3cc14613b84bfb13c16cdd7435"
@@ -996,7 +992,7 @@
     "sourceHash": "b4f712420c9d38f76c933b655ff64ce1"
   },
   "_invite_whatsappMessage": {
-    "translation": "Convido-te a ver o meu filme no FilmCam36: {{link}}",
+    "translation": "Convido você para o meu filme no FilmCam36: {{link}}",
     "sourceHash": "30d28eab012cbb2450359e3dd4b4b7fe"
   },
   "_invite_pickNumber": {
@@ -1055,29 +1051,9 @@
     "translation": "Não tens nenhum convite para ver filmes.",
     "sourceHash": "836370a6b164e2b8877de05df964c092"
   },
-  "_invitations_from": {
-    "translation": "{{name}} convidou você",
-    "sourceHash": "cdfe1f120c69dbab6f0dbe5f11cf78c1"
-  },
   "_invitations_join": {
     "translation": "Participar",
     "sourceHash": "020de6817cadc88937eb0eb35ed9892b"
-  },
-  "_invitations_joinRequestsSection": {
-    "translation": "Participações pendentes de aprovação",
-    "sourceHash": "9651f9dfca16cbbb93f79d9b1e5db3f1"
-  },
-  "_invitations_joinRequestsEmpty": {
-    "translation": "Não há pedidos de participação pendentes de aprovação.",
-    "sourceHash": "6fbda4baae6d84957ec03e12ec4cb1f9"
-  },
-  "_invitations_approve": {
-    "translation": "Confirmar",
-    "sourceHash": "42c059efc9ffeeb9426fe1a78f1d84d8"
-  },
-  "_invitations_reject": {
-    "translation": "Recusar",
-    "sourceHash": "08b2e3e3ed4fbe72e241e2711dea11c5"
   },
   "_invitations_joinFailed": {
     "translation": "Não foi possível enviar o pedido de participação. Continua na tua lista de convidados; podes tentar novamente.",
@@ -1320,8 +1296,8 @@
     "sourceHash": "27104fedc0a365f43ec7e7f7cdbf4b7c"
   },
   "_friends_appInviteMessage": {
-    "translation": "📷 Vamos tirar fotos juntos no FilmCam36? O telemóvel transforma-se numa câmara analógica: cada fotograma é numerado e as fotos são uma surpresa até saírem do revelador. Junta-te a nós e depois vamos tirar fotos todos juntos. iPhone: {{iosLink}} Android: {{androidLink}}",
-    "sourceHash": "f844e585b033b72a1a6ff5820132d098"
+    "translation": "📷 Vamos tirar fotos juntos no FilmCam36? O telemóvel transforma-se numa câmara analógica: cada fotograma é numerado e as fotos são uma surpresa até saírem do revelador. Junta-te a nós e depois vamos tirar fotos todos juntos. iOS: {{iosLink}} Android: {{androidLink}}",
+    "sourceHash": "30a19b7ae752430c6773e040a6378fe0"
   },
   "_phoneVerification_changeTitle": {
     "translation": "Alterar o número",

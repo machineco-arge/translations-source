@@ -979,10 +979,6 @@
     "translation": "Edit Contacts",
     "sourceHash": "d1cbd96decb21abde1c242bd02c1c890"
   },
-  "_friends_invitationsTab": {
-    "translation": "Invitations",
-    "sourceHash": "bf7620162488b14cb7d0f50bf053745b"
-  },
   "_invite_linkSection": {
     "translation": "Invite via link",
     "sourceHash": "5aa77d3cc14613b84bfb13c16cdd7435"
@@ -996,7 +992,7 @@
     "sourceHash": "b4f712420c9d38f76c933b655ff64ce1"
   },
   "_invite_whatsappMessage": {
-    "translation": "I'd like to invite you to my movie on FilmCam36: {{link}}",
+    "translation": "I'm inviting you to my film on FilmCam36: {{link}}",
     "sourceHash": "30d28eab012cbb2450359e3dd4b4b7fe"
   },
   "_invite_pickNumber": {
@@ -1055,29 +1051,9 @@
     "translation": "You haven't received an invitation to the movie.",
     "sourceHash": "836370a6b164e2b8877de05df964c092"
   },
-  "_invitations_from": {
-    "translation": "{{name}} invited you",
-    "sourceHash": "cdfe1f120c69dbab6f0dbe5f11cf78c1"
-  },
   "_invitations_join": {
     "translation": "Join",
     "sourceHash": "020de6817cadc88937eb0eb35ed9892b"
-  },
-  "_invitations_joinRequestsSection": {
-    "translation": "Submissions Pending Approval",
-    "sourceHash": "9651f9dfca16cbbb93f79d9b1e5db3f1"
-  },
-  "_invitations_joinRequestsEmpty": {
-    "translation": "There are no pending participation requests.",
-    "sourceHash": "6fbda4baae6d84957ec03e12ec4cb1f9"
-  },
-  "_invitations_approve": {
-    "translation": "Confirm",
-    "sourceHash": "42c059efc9ffeeb9426fe1a78f1d84d8"
-  },
-  "_invitations_reject": {
-    "translation": "Reject",
-    "sourceHash": "08b2e3e3ed4fbe72e241e2711dea11c5"
   },
   "_invitations_joinFailed": {
     "translation": "The participation request could not be sent. It's still on your invitation list; you can try again.",
@@ -1320,8 +1296,8 @@
     "sourceHash": "27104fedc0a365f43ec7e7f7cdbf4b7c"
   },
   "_friends_appInviteMessage": {
-    "translation": "📷 Want to take some photos together on FilmCam36? Your phone turns into an analog camera: every shot is numbered, and it’s a surprise until the photos come out of the developer. Join in, and let’s take some photos together. iPhone: {{iosLink}} Android: {{androidLink}}",
-    "sourceHash": "f844e585b033b72a1a6ff5820132d098"
+    "translation": "📷 Want to take some photos together on FilmCam36? Your phone turns into an analog camera: every shot is numbered, and it’s a surprise until the photos come out of the developer. Join in, and let’s take some photos together. iOS: {{iosLink}} Android: {{androidLink}}",
+    "sourceHash": "30a19b7ae752430c6773e040a6378fe0"
   },
   "_phoneVerification_changeTitle": {
     "translation": "Change the number",

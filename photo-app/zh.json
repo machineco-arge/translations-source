@@ -979,10 +979,6 @@
     "translation": "管理联系人",
     "sourceHash": "d1cbd96decb21abde1c242bd02c1c890"
   },
-  "_friends_invitationsTab": {
-    "translation": "邀请函",
-    "sourceHash": "bf7620162488b14cb7d0f50bf053745b"
-  },
   "_invite_linkSection": {
     "translation": "通过链接邀请",
     "sourceHash": "5aa77d3cc14613b84bfb13c16cdd7435"
@@ -996,7 +992,7 @@
     "sourceHash": "b4f712420c9d38f76c933b655ff64ce1"
   },
   "_invite_whatsappMessage": {
-    "translation": "我邀请你在FilmCam36上观看我的电影： {{link}}",
+    "translation": "邀请你加入我在 FilmCam36 的胶卷：{{link}}",
     "sourceHash": "30d28eab012cbb2450359e3dd4b4b7fe"
   },
   "_invite_pickNumber": {
@@ -1055,29 +1051,9 @@
     "translation": "没有收到电影邀请。",
     "sourceHash": "836370a6b164e2b8877de05df964c092"
   },
-  "_invitations_from": {
-    "translation": "{{name}} 邀请您",
-    "sourceHash": "cdfe1f120c69dbab6f0dbe5f11cf78c1"
-  },
   "_invitations_join": {
     "translation": "参加",
     "sourceHash": "020de6817cadc88937eb0eb35ed9892b"
-  },
-  "_invitations_joinRequestsSection": {
-    "translation": "待审核的参与申请",
-    "sourceHash": "9651f9dfca16cbbb93f79d9b1e5db3f1"
-  },
-  "_invitations_joinRequestsEmpty": {
-    "translation": "没有待批准的参与请求。",
-    "sourceHash": "6fbda4baae6d84957ec03e12ec4cb1f9"
-  },
-  "_invitations_approve": {
-    "translation": "确认",
-    "sourceHash": "42c059efc9ffeeb9426fe1a78f1d84d8"
-  },
-  "_invitations_reject": {
-    "translation": "拒绝",
-    "sourceHash": "08b2e3e3ed4fbe72e241e2711dea11c5"
   },
   "_invitations_joinFailed": {
     "translation": "无法发送参加请求。该请求仍保留在你的邀请列表中，你可以重试。",
@@ -1320,8 +1296,8 @@
     "sourceHash": "27104fedc0a365f43ec7e7f7cdbf4b7c"
   },
   "_friends_appInviteMessage": {
-    "translation": "📷 要在FilmCam36上一起拍照吗？你的手机将变身为一台胶片相机：每张照片都有编号，直到冲洗出来前都充满惊喜。你也来加入吧，然后我们一起拍照。 iPhone： {{iosLink}} Android： {{androidLink}}",
-    "sourceHash": "f844e585b033b72a1a6ff5820132d098"
+    "translation": "📷 要在FilmCam36上一起拍照吗？你的手机将变身为一台胶片相机：每一帧都有序号，直到照片冲洗出来前都充满惊喜。你也来加入吧，然后我们一起拍照。 iOS： {{iosLink}} Android： {{androidLink}}",
+    "sourceHash": "30a19b7ae752430c6773e040a6378fe0"
   },
   "_phoneVerification_changeTitle": {
     "translation": "更改号码",

@@ -979,10 +979,6 @@
     "translation": "Modifier les contacts",
     "sourceHash": "d1cbd96decb21abde1c242bd02c1c890"
   },
-  "_friends_invitationsTab": {
-    "translation": "Invitations",
-    "sourceHash": "bf7620162488b14cb7d0f50bf053745b"
-  },
   "_invite_linkSection": {
     "translation": "Inviter via le lien",
     "sourceHash": "5aa77d3cc14613b84bfb13c16cdd7435"
@@ -996,7 +992,7 @@
     "sourceHash": "b4f712420c9d38f76c933b655ff64ce1"
   },
   "_invite_whatsappMessage": {
-    "translation": "Je t'invite à venir voir mon film sur FilmCam36 : {{link}}",
+    "translation": "Je t'invite à rejoindre mon film sur FilmCam36 : {{link}}",
     "sourceHash": "30d28eab012cbb2450359e3dd4b4b7fe"
   },
   "_invite_pickNumber": {
@@ -1055,29 +1051,9 @@
     "translation": "Tu n'as reçu aucune invitation pour ce film.",
     "sourceHash": "836370a6b164e2b8877de05df964c092"
   },
-  "_invitations_from": {
-    "translation": "{{name}} vous a invité",
-    "sourceHash": "cdfe1f120c69dbab6f0dbe5f11cf78c1"
-  },
   "_invitations_join": {
     "translation": "Rejoindre",
     "sourceHash": "020de6817cadc88937eb0eb35ed9892b"
-  },
-  "_invitations_joinRequestsSection": {
-    "translation": "Participations en attente de validation",
-    "sourceHash": "9651f9dfca16cbbb93f79d9b1e5db3f1"
-  },
-  "_invitations_joinRequestsEmpty": {
-    "translation": "Aucune demande de participation en attente de validation.",
-    "sourceHash": "6fbda4baae6d84957ec03e12ec4cb1f9"
-  },
-  "_invitations_approve": {
-    "translation": "Confirmer",
-    "sourceHash": "42c059efc9ffeeb9426fe1a78f1d84d8"
-  },
-  "_invitations_reject": {
-    "translation": "Refuser",
-    "sourceHash": "08b2e3e3ed4fbe72e241e2711dea11c5"
   },
   "_invitations_joinFailed": {
     "translation": "La demande de participation n'a pas pu être envoyée. Elle figure toujours sur ta liste d'invitations, tu peux réessayer.",
@@ -1320,8 +1296,8 @@
     "sourceHash": "27104fedc0a365f43ec7e7f7cdbf4b7c"
   },
   "_friends_appInviteMessage": {
-    "translation": "📷 Et si on prenait des photos ensemble sur FilmCam36 ? Votre téléphone se transforme en appareil photo argentique : chaque cliché est numéroté, et c'est la surprise jusqu'à ce que les photos sortent du laboratoire. Rejoignez-nous, et prenons des photos tous ensemble. iPhone : {{iosLink}} Android : {{androidLink}}",
-    "sourceHash": "f844e585b033b72a1a6ff5820132d098"
+    "translation": "📷 Et si on prenait des photos ensemble sur FilmCam36 ? Votre téléphone se transforme en appareil photo argentique : chaque cliché est numéroté, et c'est la surprise jusqu'à ce que les photos sortent du laboratoire. Rejoignez-nous, et prenons des photos tous ensemble. iOS : {{iosLink}} Android : {{androidLink}}",
+    "sourceHash": "30a19b7ae752430c6773e040a6378fe0"
   },
   "_phoneVerification_changeTitle": {
     "translation": "Changer le numéro",

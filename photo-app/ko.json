@@ -979,10 +979,6 @@
     "translation": "사람들 정리하기",
     "sourceHash": "d1cbd96decb21abde1c242bd02c1c890"
   },
-  "_friends_invitationsTab": {
-    "translation": "초대장",
-    "sourceHash": "bf7620162488b14cb7d0f50bf053745b"
-  },
   "_invite_linkSection": {
     "translation": "링크로 초대하기",
     "sourceHash": "5aa77d3cc14613b84bfb13c16cdd7435"
@@ -996,7 +992,7 @@
     "sourceHash": "b4f712420c9d38f76c933b655ff64ce1"
   },
   "_invite_whatsappMessage": {
-    "translation": "FilmCam36에서 제 영화에 여러분을 초대합니다: {{link}}",
+    "translation": "FilmCam36에서 내 필름에 초대할게요: {{link}}",
     "sourceHash": "30d28eab012cbb2450359e3dd4b4b7fe"
   },
   "_invite_pickNumber": {
@@ -1055,29 +1051,9 @@
     "translation": "영화 관람 초대장이 없습니다.",
     "sourceHash": "836370a6b164e2b8877de05df964c092"
   },
-  "_invitations_from": {
-    "translation": "{{name}} 님이 초대했습니다",
-    "sourceHash": "cdfe1f120c69dbab6f0dbe5f11cf78c1"
-  },
   "_invitations_join": {
     "translation": "참여하기",
     "sourceHash": "020de6817cadc88937eb0eb35ed9892b"
-  },
-  "_invitations_joinRequestsSection": {
-    "translation": "승인을 기다리는 참여 내역",
-    "sourceHash": "9651f9dfca16cbbb93f79d9b1e5db3f1"
-  },
-  "_invitations_joinRequestsEmpty": {
-    "translation": "승인을 기다리는 참여 요청이 없습니다.",
-    "sourceHash": "6fbda4baae6d84957ec03e12ec4cb1f9"
-  },
-  "_invitations_approve": {
-    "translation": "확인",
-    "sourceHash": "42c059efc9ffeeb9426fe1a78f1d84d8"
-  },
-  "_invitations_reject": {
-    "translation": "거절",
-    "sourceHash": "08b2e3e3ed4fbe72e241e2711dea11c5"
   },
   "_invitations_joinFailed": {
     "translation": "참가 요청을 보낼 수 없습니다. 초대 목록에 남아 있으니 다시 시도해 보세요.",
@@ -1320,8 +1296,8 @@
     "sourceHash": "27104fedc0a365f43ec7e7f7cdbf4b7c"
   },
   "_friends_appInviteMessage": {
-    "translation": "📷 FilmCam36에서 함께 사진 찍어볼까요? 휴대폰이 아날로그 카메라로 변신합니다: 매 컷마다 번호가 매겨져 있고, 사진이 현상될 때까지 어떤 사진이 나올지 깜짝 놀랄 거예요. 여러분도 참여해 주세요. 그럼 다 함께 사진을 찍어봅시다. iPhone: {{iosLink}} Android: {{androidLink}}",
-    "sourceHash": "f844e585b033b72a1a6ff5820132d098"
+    "translation": "📷 FilmCam36에서 함께 사진 찍어볼까요? 휴대폰이 아날로그 카메라로 변신합니다: 매 컷마다 번호가 매겨져 있고, 사진이 현상될 때까지 어떤 사진이 나올지 깜짝 놀랄 거예요. 여러분도 참여해 주세요. 그럼 다 함께 사진을 찍어봅시다. iOS: {{iosLink}} Android: {{androidLink}}",
+    "sourceHash": "30a19b7ae752430c6773e040a6378fe0"
   },
   "_phoneVerification_changeTitle": {
     "translation": "번호 변경",

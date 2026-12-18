@@ -979,10 +979,6 @@
     "translation": "Modifica i contatti",
     "sourceHash": "d1cbd96decb21abde1c242bd02c1c890"
   },
-  "_friends_invitationsTab": {
-    "translation": "Inviti",
-    "sourceHash": "bf7620162488b14cb7d0f50bf053745b"
-  },
   "_invite_linkSection": {
     "translation": "Invita tramite link",
     "sourceHash": "5aa77d3cc14613b84bfb13c16cdd7435"
@@ -996,7 +992,7 @@
     "sourceHash": "b4f712420c9d38f76c933b655ff64ce1"
   },
   "_invite_whatsappMessage": {
-    "translation": "Ti invito a vedere il mio film su FilmCam36: {{link}}",
+    "translation": "Ti invito nel mio film su FilmCam36: {{link}}",
     "sourceHash": "30d28eab012cbb2450359e3dd4b4b7fe"
   },
   "_invite_pickNumber": {
@@ -1055,29 +1051,9 @@
     "translation": "Non hai ricevuto alcun invito per il film.",
     "sourceHash": "836370a6b164e2b8877de05df964c092"
   },
-  "_invitations_from": {
-    "translation": "{{name}} ti ha invitato",
-    "sourceHash": "cdfe1f120c69dbab6f0dbe5f11cf78c1"
-  },
   "_invitations_join": {
     "translation": "Partecipa",
     "sourceHash": "020de6817cadc88937eb0eb35ed9892b"
-  },
-  "_invitations_joinRequestsSection": {
-    "translation": "Partecipazioni in attesa di approvazione",
-    "sourceHash": "9651f9dfca16cbbb93f79d9b1e5db3f1"
-  },
-  "_invitations_joinRequestsEmpty": {
-    "translation": "Non ci sono richieste di partecipazione in attesa di approvazione.",
-    "sourceHash": "6fbda4baae6d84957ec03e12ec4cb1f9"
-  },
-  "_invitations_approve": {
-    "translation": "Conferma",
-    "sourceHash": "42c059efc9ffeeb9426fe1a78f1d84d8"
-  },
-  "_invitations_reject": {
-    "translation": "Rifiuta",
-    "sourceHash": "08b2e3e3ed4fbe72e241e2711dea11c5"
   },
   "_invitations_joinFailed": {
     "translation": "Non è stato possibile inviare la richiesta di partecipazione. È ancora nella tua lista degli inviti, puoi riprovare.",
@@ -1320,8 +1296,8 @@
     "sourceHash": "27104fedc0a365f43ec7e7f7cdbf4b7c"
   },
   "_friends_appInviteMessage": {
-    "translation": "📷 Che ne dici di scattare qualche foto insieme su FilmCam36? Il tuo telefono si trasforma in una macchina fotografica analogica: ogni scatto è numerato e rimane una sorpresa fino a quando le foto non vengono sviluppate. Unisciti anche tu, poi scattiamo delle foto tutti insieme. iPhone: {{iosLink}} Android: {{androidLink}}",
-    "sourceHash": "f844e585b033b72a1a6ff5820132d098"
+    "translation": "📷 Ti va di scattare qualche foto insieme su FilmCam36? Il tuo telefono si trasforma in una macchina fotografica analogica: ogni scatto è numerato e rimane una sorpresa fino a quando le foto non vengono sviluppate. Unisciti anche tu, poi scattiamo delle foto tutti insieme. iOS: {{iosLink}} Android: {{androidLink}}",
+    "sourceHash": "30a19b7ae752430c6773e040a6378fe0"
   },
   "_phoneVerification_changeTitle": {
     "translation": "Cambia il numero",
