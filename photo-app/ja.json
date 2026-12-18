@@ -516,8 +516,8 @@
     "sourceHash": "ad7766303cac803f47a7a544e8023ace"
   },
   "_filmScreen_shareActivityTitle": {
-    "translation": "フィルムに招待",
-    "sourceHash": "e12d058930b128ee2249ac4bf581425c"
+    "translation": "友達と一緒にフィルムを撮ろう",
+    "sourceHash": "24a3781066e50c85e8ea7b5b044de234"
   },
   "_filmScreen_shareActivityMessage": {
     "translation": "このフィルムを共有フィルムにして、友達をフィルムに招待しますか？",
@@ -608,8 +608,8 @@
     "sourceHash": "5ef0adf4613b3626af198e372d5bf0e5"
   },
   "_filmScreen_share": {
-    "translation": "友達を追加",
-    "sourceHash": "f6f22c3223328c2cf8cd54302e5ad525"
+    "translation": "友達と一緒に撮る",
+    "sourceHash": "68ba6d647536f70859fc3c70469084f1"
   },
   "_filmScreen_speedingUp": {
     "translation": "現像を高速化しています...",
@@ -1195,6 +1195,10 @@
     "translation": "追加",
     "sourceHash": "b9fc42962abe4ab0906b14ef3f18f715"
   },
+  "_friends_invite": {
+    "translation": "友達を追加",
+    "sourceHash": "f6f22c3223328c2cf8cd54302e5ad525"
+  },
   "_friends_accept": {
     "translation": "「承諾」",
     "sourceHash": "b4e5e540731e3d0311f44623ddf650ff"
@@ -1420,8 +1424,8 @@
     "sourceHash": "d0ab0693e187a2a5b2a6317a3c655a5e"
   },
   "_accountOwner_message": {
-    "translation": "この電話番号に登録されているアカウントにログインするか、ゲストとして続行してください。",
-    "sourceHash": "cb13643ebb54dbfc897b3813211f86bb"
+    "translation": "その番号に登録されているアカウントにログインするか、別の番号を入力してください。",
+    "sourceHash": "a4aa92432f9e680e8c6e2991921033c5"
   },
   "_accountOwner_continueAsGuest": {
     "translation": "ゲストとして続ける",

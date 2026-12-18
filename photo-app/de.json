@@ -516,8 +516,8 @@
     "sourceHash": "ad7766303cac803f47a7a544e8023ace"
   },
   "_filmScreen_shareActivityTitle": {
-    "translation": "Zum Film einladen",
-    "sourceHash": "e12d058930b128ee2249ac4bf581425c"
+    "translation": "Nehmen Sie Ihren Film mit Freunden auf",
+    "sourceHash": "24a3781066e50c85e8ea7b5b044de234"
   },
   "_filmScreen_shareActivityMessage": {
     "translation": "Möchten Sie diesen Film zu einem geteilten Film machen und Ihre Freunde zu Ihrem Film einladen?",
@@ -608,8 +608,8 @@
     "sourceHash": "5ef0adf4613b3626af198e372d5bf0e5"
   },
   "_filmScreen_share": {
-    "translation": "Freund hinzufügen",
-    "sourceHash": "f6f22c3223328c2cf8cd54302e5ad525"
+    "translation": "Mit Freunden fotografieren",
+    "sourceHash": "68ba6d647536f70859fc3c70469084f1"
   },
   "_filmScreen_speedingUp": {
     "translation": "Entwicklung wird beschleunigt...",
@@ -1195,6 +1195,10 @@
     "translation": "Hinzufügen",
     "sourceHash": "b9fc42962abe4ab0906b14ef3f18f715"
   },
+  "_friends_invite": {
+    "translation": "Freund hinzufügen",
+    "sourceHash": "f6f22c3223328c2cf8cd54302e5ad525"
+  },
   "_friends_accept": {
     "translation": "Akzeptieren",
     "sourceHash": "b4e5e540731e3d0311f44623ddf650ff"
@@ -1420,8 +1424,8 @@
     "sourceHash": "d0ab0693e187a2a5b2a6317a3c655a5e"
   },
   "_accountOwner_message": {
-    "translation": "Melde dich bei dem Konto an, das mit dieser Nummer verknüpft ist, oder fahre als Gast fort.",
-    "sourceHash": "cb13643ebb54dbfc897b3813211f86bb"
+    "translation": "Melde dich bei dem Konto an, das mit dieser Nummer verknüpft ist, oder gib eine andere Nummer ein.",
+    "sourceHash": "a4aa92432f9e680e8c6e2991921033c5"
   },
   "_accountOwner_continueAsGuest": {
     "translation": "Als Gast weitermachen",

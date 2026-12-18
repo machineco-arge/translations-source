@@ -516,8 +516,8 @@
     "sourceHash": "ad7766303cac803f47a7a544e8023ace"
   },
   "_filmScreen_shareActivityTitle": {
-    "translation": "필름에 초대",
-    "sourceHash": "e12d058930b128ee2249ac4bf581425c"
+    "translation": "친구들과 함께 필름을 찍어 보세요",
+    "sourceHash": "24a3781066e50c85e8ea7b5b044de234"
   },
   "_filmScreen_shareActivityMessage": {
     "translation": "이 필름을 공유 필름으로 만들고 친구들을 필름에 초대하시겠습니까?",
@@ -608,8 +608,8 @@
     "sourceHash": "5ef0adf4613b3626af198e372d5bf0e5"
   },
   "_filmScreen_share": {
-    "translation": "친구 추가",
-    "sourceHash": "f6f22c3223328c2cf8cd54302e5ad525"
+    "translation": "친구들과 함께 찍기",
+    "sourceHash": "68ba6d647536f70859fc3c70469084f1"
   },
   "_filmScreen_speedingUp": {
     "translation": "현상 가속 중...",
@@ -1195,6 +1195,10 @@
     "translation": "추가",
     "sourceHash": "b9fc42962abe4ab0906b14ef3f18f715"
   },
+  "_friends_invite": {
+    "translation": "친구 추가",
+    "sourceHash": "f6f22c3223328c2cf8cd54302e5ad525"
+  },
   "_friends_accept": {
     "translation": "수락",
     "sourceHash": "b4e5e540731e3d0311f44623ddf650ff"
@@ -1420,8 +1424,8 @@
     "sourceHash": "d0ab0693e187a2a5b2a6317a3c655a5e"
   },
   "_accountOwner_message": {
-    "translation": "해당 번호에 연결된 계정에 로그인하거나 게스트로 계속 진행하세요.",
-    "sourceHash": "cb13643ebb54dbfc897b3813211f86bb"
+    "translation": "해당 번호가 연결된 계정에 로그인하거나 다른 번호를 입력하세요.",
+    "sourceHash": "a4aa92432f9e680e8c6e2991921033c5"
   },
   "_accountOwner_continueAsGuest": {
     "translation": "게스트로 계속하기",
