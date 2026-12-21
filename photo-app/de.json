@@ -415,14 +415,6 @@
     "translation": "Film nicht zur Entwicklung gesendet",
     "sourceHash": "2364c6127b52d05d74cfe827ae65c91b"
   },
-  "_filmScreen_printUploadsPending": {
-    "translation": "Wir konnten den Upload von {{confirmed}} Ihrer {{expected}} Fotos bestätigen. Versuchen Sie es erneut, um alle Bilder zur Entwicklung zu senden.",
-    "sourceHash": "4509d2a083dfc9b8c022a8794bb3ba1a"
-  },
-  "_filmScreen_printOffline": {
-    "translation": "Wir konnten den Upload von {{confirmed}} Ihrer {{expected}} Fotos bestätigen. Überprüfen Sie Ihre Internetverbindung und versuchen Sie es erneut.",
-    "sourceHash": "8c2f4da5309403e546c77bed9e642276"
-  },
   "_filmScreen_printVerificationFailed": {
     "translation": "Die Fotos auf dem Server konnten nicht überprüft werden. Bitte überprüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
     "sourceHash": "fa081ff7df34b5f8e57de779088dbab6"
@@ -438,18 +430,6 @@
   "_filmScreen_printLater": {
     "translation": "Später",
     "sourceHash": "53281b72c6a17e196f4895facd100f63"
-  },
-  "_filmScreen_partialPrintTitle": {
-    "translation": "Mit den hochgeladenen Bildern fortfahren?",
-    "sourceHash": "3883cf01179f33d83793c5302f5ffbc6"
-  },
-  "_filmScreen_partialPrintMessage": {
-    "translation": "{{available}} Bilder werden zur Entwicklung gesendet. Von den {{missing}} nicht hochgeladenen Fotos werden diejenigen, die auf Ihrem Gerät vorhanden sind und wiederhergestellt werden können, nach Abschluss der Entwicklung demselben Film hinzugefügt. Nur Sie können diese Fotos sehen.",
-    "sourceHash": "340111ba026c8f9218c1e8ff12563452"
-  },
-  "_filmScreen_partialPrintConfirm": {
-    "translation": "{{available}} Bilder senden",
-    "sourceHash": "c8ac77faf8e52fa2e9ef6bb78048ab3c"
   },
   "_filmScreen_activityNotActiveErrorMessage": {
     "translation": "Diese Kamera ist nicht mehr aktiv.",
@@ -600,12 +580,12 @@
     "sourceHash": "42abf93da4603775d014aadc5a763b3b"
   },
   "_filmScreen_shareOthersButtonLabel": {
-    "translation": "Link",
-    "sourceHash": "97e7c9a7d06eac006a28bf05467fcc8b"
+    "translation": "Einladungslink",
+    "sourceHash": "cd456baeb68601354e1ca7e7c4aedc03"
   },
   "_filmScreen_shareQr": {
-    "translation": "QR",
-    "sourceHash": "66c35cd8077f7e1db5faefbc048a646a"
+    "translation": "QR-Code anzeigen",
+    "sourceHash": "bf49f66a2b1cfdb0b791feabf77c30d4"
   },
   "_filmScreen_shareQrTitle": {
     "translation": "QR-Code",
@@ -1088,8 +1068,8 @@
     "sourceHash": "33db7fb9dc0dbc80da92cdf9275a4a89"
   },
   "_invite_status_already_member": {
-    "translation": "bereits Teilnehmer",
-    "sourceHash": "32207c0e403e963480ce062fb4258374"
+    "translation": "Er hat die Einladung angenommen",
+    "sourceHash": "05a27cee151d66aafcd246209adf76b9"
   },
   "_invite_status_join_pending": {
     "translation": "Die Teilnahmeanfrage steht noch aus",

@@ -415,14 +415,6 @@
     "translation": "Film banyoya gönderilmedi",
     "sourceHash": "2364c6127b52d05d74cfe827ae65c91b"
   },
-  "_filmScreen_printUploadsPending": {
-    "translation": "{{expected}} fotoğrafınızdan {{confirmed}} tanesinin yüklendiğini doğrulayabildik. Tüm kareleri banyoya göndermek için tekrar deneyin.",
-    "sourceHash": "4509d2a083dfc9b8c022a8794bb3ba1a"
-  },
-  "_filmScreen_printOffline": {
-    "translation": "{{expected}} fotoğrafınızdan {{confirmed}} tanesinin yüklendiğini doğrulayabildik. İnternet bağlantınızı kontrol edip tekrar deneyin.",
-    "sourceHash": "8c2f4da5309403e546c77bed9e642276"
-  },
   "_filmScreen_printVerificationFailed": {
     "translation": "Sunucudaki fotoğraflar doğrulanamadı. Bağlantınızı kontrol edip tekrar deneyin.",
     "sourceHash": "fa081ff7df34b5f8e57de779088dbab6"
@@ -438,18 +430,6 @@
   "_filmScreen_printLater": {
     "translation": "Daha sonra",
     "sourceHash": "53281b72c6a17e196f4895facd100f63"
-  },
-  "_filmScreen_partialPrintTitle": {
-    "translation": "Yüklenen karelerle devam edilsin mi?",
-    "sourceHash": "3883cf01179f33d83793c5302f5ffbc6"
-  },
-  "_filmScreen_partialPrintMessage": {
-    "translation": "{{available}} kare banyoya gönderilecek. Yüklenemeyen {{missing}} fotoğraftan cihazınızda bulunan ve kurtarılabilenler, banyo tamamlandığında aynı filme eklenecek. Bu fotoğrafları yalnızca siz görebileceksiniz.",
-    "sourceHash": "340111ba026c8f9218c1e8ff12563452"
-  },
-  "_filmScreen_partialPrintConfirm": {
-    "translation": "{{available}} kareyi gönder",
-    "sourceHash": "c8ac77faf8e52fa2e9ef6bb78048ab3c"
   },
   "_filmScreen_activityNotActiveErrorMessage": {
     "translation": "Bu kamera artık aktif değil.",
@@ -600,12 +580,12 @@
     "sourceHash": "42abf93da4603775d014aadc5a763b3b"
   },
   "_filmScreen_shareOthersButtonLabel": {
-    "translation": "Link",
-    "sourceHash": "97e7c9a7d06eac006a28bf05467fcc8b"
+    "translation": "Davet Linki",
+    "sourceHash": "cd456baeb68601354e1ca7e7c4aedc03"
   },
   "_filmScreen_shareQr": {
-    "translation": "QR",
-    "sourceHash": "66c35cd8077f7e1db5faefbc048a646a"
+    "translation": "QR Göster",
+    "sourceHash": "bf49f66a2b1cfdb0b791feabf77c30d4"
   },
   "_filmScreen_shareQrTitle": {
     "translation": "QR Kodu",
@@ -1088,8 +1068,8 @@
     "sourceHash": "33db7fb9dc0dbc80da92cdf9275a4a89"
   },
   "_invite_status_already_member": {
-    "translation": "Zaten katılımcı",
-    "sourceHash": "32207c0e403e963480ce062fb4258374"
+    "translation": "Daveti kabul etti",
+    "sourceHash": "05a27cee151d66aafcd246209adf76b9"
   },
   "_invite_status_join_pending": {
     "translation": "Katılım isteği bekliyor",
