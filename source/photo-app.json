@@ -77,6 +77,8 @@
     "_albumScreen_videoProRequiredMessage": "Bu özelliği kullanmak için Pro üye olmanız gerekiyor. Pro üye olmak ister misiniz?",
     "_albumScreen_bulkShareProVideoMessage": "Video ile birlikte paylaşmak için Pro üye olmanız gerekiyor. Pro üye olmak ister misiniz?",
     "_albumScreen_shareWithoutVideo": "Video olmadan paylaş",
+    "_albumScreen_photoDownloading": "İndiriliyor",
+    "_albumScreen_photoDownloadFailed": "Başarısız oldu",
 
     "_cameraScreen_filmEndedMessage": "Film rulosu doldu, banyoya gönderebilirsin",
     "_cameraScreen_participantFilmEndedMessage": "Film rulosu doldu, film sahibinin filmi banyoya göndermesini bekleyin",
