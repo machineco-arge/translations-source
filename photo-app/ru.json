@@ -311,6 +311,14 @@
     "translation": "Поделиться без видео",
     "sourceHash": "8a9aef2c1201dbad88ca86d3f793f890"
   },
+  "_albumScreen_photoDownloading": {
+    "translation": "Загрузка",
+    "sourceHash": "67cd4d9a07b5620a0a0f5a56094e72d2"
+  },
+  "_albumScreen_photoDownloadFailed": {
+    "translation": "Не удалось",
+    "sourceHash": "c147a7c43b9ce53fdb74f7ad15a109d9"
+  },
   "_cameraScreen_filmEndedMessage": {
     "translation": "Плёнка заполнена, вы можете отправить её на проявку",
     "sourceHash": "9617eabab316a84560d168ef61f9b518"

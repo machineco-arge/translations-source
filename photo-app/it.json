@@ -311,6 +311,14 @@
     "translation": "Condividi senza video",
     "sourceHash": "8a9aef2c1201dbad88ca86d3f793f890"
   },
+  "_albumScreen_photoDownloading": {
+    "translation": "In corso di download",
+    "sourceHash": "67cd4d9a07b5620a0a0f5a56094e72d2"
+  },
+  "_albumScreen_photoDownloadFailed": {
+    "translation": "Ha fallito",
+    "sourceHash": "c147a7c43b9ce53fdb74f7ad15a109d9"
+  },
   "_cameraScreen_filmEndedMessage": {
     "translation": "Il rullino è pieno, puoi inviarlo allo sviluppo",
     "sourceHash": "9617eabab316a84560d168ef61f9b518"

@@ -311,6 +311,14 @@
     "translation": "동영상 없이 공유하기",
     "sourceHash": "8a9aef2c1201dbad88ca86d3f793f890"
   },
+  "_albumScreen_photoDownloading": {
+    "translation": "다운로드 중",
+    "sourceHash": "67cd4d9a07b5620a0a0f5a56094e72d2"
+  },
+  "_albumScreen_photoDownloadFailed": {
+    "translation": "실패했다",
+    "sourceHash": "c147a7c43b9ce53fdb74f7ad15a109d9"
+  },
   "_cameraScreen_filmEndedMessage": {
     "translation": "필름롤이 가득 찼습니다. 현상으로 보낼 수 있습니다",
     "sourceHash": "9617eabab316a84560d168ef61f9b518"
