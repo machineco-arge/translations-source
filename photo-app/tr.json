@@ -2151,6 +2151,46 @@
     "translation": "%{{percent}} tasarruf",
     "sourceHash": "de31a10d16781109b027bb2be442658c"
   },
+  "subscription_slide_pro_cameras": {
+    "translation": "Pro kameralar",
+    "sourceHash": "740bd672f15e6085a1d9193353843187"
+  },
+  "subscription_slide_fast_print": {
+    "translation": "24 saat yerine 8 saat",
+    "sourceHash": "76ae8c4980630b1289cc059dc8b386f8"
+  },
+  "subscription_slide_speed_up": {
+    "translation": "Bekleme, anında gör",
+    "sourceHash": "15967f28d611be4853e42879b0f62769"
+  },
+  "subscription_slide_video": {
+    "translation": "Videoyu indir ve paylaş",
+    "sourceHash": "bc488b56ea1573d682beccec4ccb869b"
+  },
+  "subscription_slide_shared_films": {
+    "translation": "Sınırsız ortak çekim",
+    "sourceHash": "c4c5b6b89ced0c73a0ffd854776d3aa0"
+  },
+  "subscription_slide_unlimited_films": {
+    "translation": "Bir filmle sınırlı kalma",
+    "sourceHash": "8f95362ea49f7464906c8169331f0586"
+  },
+  "subscription_discount_badge": {
+    "translation": "−%{{percent}}",
+    "sourceHash": "9797dafad373c371ff45589bb7a257b3"
+  },
+  "subscription_offer_ends": {
+    "translation": "30 Ocak’a kadar",
+    "sourceHash": "8d849206e745a6ab6c74cd92a5c3708d"
+  },
+  "subscription_plan_free_trial": {
+    "translation": "7 gün ücretsiz",
+    "sourceHash": "1ee27526d48d839827ca0cf75a98d105"
+  },
+  "subscription_cancel_anytime": {
+    "translation": "İstediğin zaman iptal.",
+    "sourceHash": "3ca17dbc74c00b1e895af682f5a97f63"
+  },
   "termsOfServiceAndPrivacyPolicy": {
     "translation": "Hizmet Şartları ve Gizlilik Politikası",
     "sourceHash": "3de1561eb113c45c124cb455b482b0d0"
