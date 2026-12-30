@@ -166,7 +166,18 @@
             "_friendFilm_inviteFailed": "The film was created but {{name}} couldn't be invited. You can try again using the add person icon in the film.",
             "_invitations_hiddenCount": "{{count}} hidden invitations",
             "_invitations_deleteMessage": "Do you want to delete the invitation from {{name}}? This invitation won't appear again.",
-            "_participantModal_soloFilm": "Every frame in this film is yours. If you like, you can also create shared films with your friends."
+            "_participantModal_soloFilm": "Every frame in this film is yours. If you like, you can also create shared films with your friends.",
+
+            "subscription_slide_pro_cameras": "Pro cameras",
+            "subscription_slide_fast_print": "8 hours instead of 24",
+            "subscription_slide_speed_up": "Don’t wait, see it now",
+            "subscription_slide_video": "Download & share videos",
+            "subscription_slide_shared_films": "Unlimited shared films",
+            "subscription_slide_unlimited_films": "Don’t stop at one film",
+            "subscription_discount_badge": "−{{percent}}%",
+            "subscription_offer_ends": "Until January 30",
+            "subscription_plan_free_trial": "7 days free",
+            "subscription_cancel_anytime": "Cancel anytime."
         },
         "de": {
             "_selectFilm_activityCooldownHours": "{{hours}} Stunden",
@@ -321,7 +332,18 @@
             "_friendFilm_inviteFailed": "Der Film wurde erstellt, aber {{name}} konnte nicht eingeladen werden. Du kannst es über das Symbol „Person hinzufügen“ im Film erneut versuchen.",
             "_invitations_hiddenCount": "{{count}} ausgeblendete Einladungen",
             "_invitations_deleteMessage": "Möchten Sie die Einladung von {{name}} löschen? Diese Einladung wird nicht mehr angezeigt.",
-            "_participantModal_soloFilm": "Jedes Bild in diesem Film gehört Ihnen. Wenn Sie möchten, können Sie auch gemeinsame Filme mit Ihren Freunden erstellen."
+            "_participantModal_soloFilm": "Jedes Bild in diesem Film gehört Ihnen. Wenn Sie möchten, können Sie auch gemeinsame Filme mit Ihren Freunden erstellen.",
+
+            "subscription_slide_pro_cameras": "Pro-Kameras",
+            "subscription_slide_fast_print": "8 statt 24 Stunden",
+            "subscription_slide_speed_up": "Ohne Warten sofort sehen",
+            "subscription_slide_video": "Videos laden & teilen",
+            "subscription_slide_shared_films": "Gemeinsam ohne Limit",
+            "subscription_slide_unlimited_films": "Mehr als nur ein Film",
+            "subscription_discount_badge": "−{{percent}}%",
+            "subscription_offer_ends": "Bis 30. Januar",
+            "subscription_plan_free_trial": "7 Tage kostenlos",
+            "subscription_cancel_anytime": "Jederzeit kündbar."
         },
         "es": {
             "_selectFilm_activityCooldownHours": "{{hours}} horas",
@@ -477,7 +499,18 @@
             "_invitations_hiddenCount": "{{count}} invitaciones ocultas",
             "_invitations_deleteMessage": "¿Quieres eliminar la invitación de {{name}}? Esta invitación no volverá a aparecer.",
             "_participantModal_soloFilm": "Cada fotograma de este film es tuyo. Si quieres, también puedes crear films compartidos con tus amigos.",
-            "_filmScreen_shareOthersButtonLabel": "Compartir enlace"
+            "_filmScreen_shareOthersButtonLabel": "Compartir enlace",
+
+            "subscription_slide_pro_cameras": "Cámaras Pro",
+            "subscription_slide_fast_print": "8 horas en vez de 24",
+            "subscription_slide_speed_up": "Sin esperas, al instante",
+            "subscription_slide_video": "Baja y comparte vídeos",
+            "subscription_slide_shared_films": "Juntos y sin límites",
+            "subscription_slide_unlimited_films": "No te quedes en un film",
+            "subscription_discount_badge": "−{{percent}}%",
+            "subscription_offer_ends": "Hasta el 30 de enero",
+            "subscription_plan_free_trial": "7 días gratis",
+            "subscription_cancel_anytime": "Cancela cuando quieras."
         },
         "fr": {
             "_selectFilm_activityCooldownHours": "{{hours}} heures",
@@ -632,7 +665,18 @@
             "_friendFilm_inviteFailed": "Le film a été créé mais {{name}} n'a pas pu être invité. Tu peux réessayer via l'icône d'ajout de personne dans le film.",
             "_invitations_hiddenCount": "{{count}} invitations masquées",
             "_invitations_deleteMessage": "Voulez-vous supprimer l'invitation de {{name}} ? Cette invitation ne s'affichera plus.",
-            "_participantModal_soloFilm": "Chaque image de ce film vous appartient. Si vous le souhaitez, vous pouvez aussi créer des films communs avec vos amis."
+            "_participantModal_soloFilm": "Chaque image de ce film vous appartient. Si vous le souhaitez, vous pouvez aussi créer des films communs avec vos amis.",
+
+            "subscription_slide_pro_cameras": "Appareils photo Pro",
+            "subscription_slide_fast_print": "8 h au lieu de 24 h",
+            "subscription_slide_speed_up": "Vos photos sans attendre",
+            "subscription_slide_video": "Téléchargez et partagez",
+            "subscription_slide_shared_films": "Films partagés illimités",
+            "subscription_slide_unlimited_films": "Plus qu’un seul film",
+            "subscription_discount_badge": "−{{percent}} %",
+            "subscription_offer_ends": "Jusqu’au 30 janvier",
+            "subscription_plan_free_trial": "7 jours gratuits",
+            "subscription_cancel_anytime": "Annulable à tout moment."
         },
         "it": {
             "_selectFilm_activityCooldownHours": "{{hours}} ore",
@@ -787,7 +831,18 @@
             "_friendFilm_inviteFailed": "Il film è stato creato ma non è stato possibile invitare {{name}}. Puoi riprovare dall'icona aggiungi persona nel film.",
             "_invitations_hiddenCount": "{{count}} inviti nascosti",
             "_invitations_deleteMessage": "Vuoi eliminare l'invito di {{name}}? Questo invito non verrà più mostrato.",
-            "_participantModal_soloFilm": "Ogni scatto di questo film è tuo. Se vuoi, puoi anche creare film condivisi con i tuoi amici."
+            "_participantModal_soloFilm": "Ogni scatto di questo film è tuo. Se vuoi, puoi anche creare film condivisi con i tuoi amici.",
+
+            "subscription_slide_pro_cameras": "Fotocamere Pro",
+            "subscription_slide_fast_print": "8 ore invece di 24",
+            "subscription_slide_speed_up": "Niente attese, vedi ora",
+            "subscription_slide_video": "Salva e condividi video",
+            "subscription_slide_shared_films": "Insieme senza limiti",
+            "subscription_slide_unlimited_films": "Non fermarti a un film",
+            "subscription_discount_badge": "−{{percent}}%",
+            "subscription_offer_ends": "Fino al 30 gennaio",
+            "subscription_plan_free_trial": "7 giorni gratuiti",
+            "subscription_cancel_anytime": "Disdici quando vuoi."
         },
         "ja": {
             "_selectFilm_activityCooldownHours": "{{hours}} 時間",
@@ -942,7 +997,18 @@
             "_friendFilm_inviteFailed": "フィルムは作成されましたが、{{name}} を招待できませんでした。フィルム内の人物追加アイコンから再度お試しください。",
             "_invitations_hiddenCount": "非表示の招待 {{count}} 件",
             "_invitations_deleteMessage": "{{name}} からの招待を削除しますか？この招待は今後表示されません。",
-            "_participantModal_soloFilm": "このフィルムのすべてのコマはあなたのものです。友達と共有フィルムを作成することもできます。"
+            "_participantModal_soloFilm": "このフィルムのすべてのコマはあなたのものです。友達と共有フィルムを作成することもできます。",
+
+            "subscription_slide_pro_cameras": "Proカメラ",
+            "subscription_slide_fast_print": "24時間が8時間に",
+            "subscription_slide_speed_up": "待たずにすぐ見られる",
+            "subscription_slide_video": "動画を保存して共有",
+            "subscription_slide_shared_films": "共有フィルムが無制限",
+            "subscription_slide_unlimited_films": "フィルムは1本だけじゃない",
+            "subscription_discount_badge": "−{{percent}}%",
+            "subscription_offer_ends": "1月30日まで",
+            "subscription_plan_free_trial": "7日間無料",
+            "subscription_cancel_anytime": "いつでも解約可能。"
         },
         "ko": {
             "_selectFilm_activityCooldownHours": "{{hours}} 시간",
@@ -1097,7 +1163,18 @@
             "_friendFilm_inviteFailed": "필름은 생성되었지만 {{name}}님을 초대하지 못했습니다. 필름의 사람 추가 아이콘에서 다시 시도할 수 있습니다.",
             "_invitations_hiddenCount": "숨긴 초대 {{count}}개",
             "_invitations_deleteMessage": "{{name}}님의 초대를 삭제할까요? 이 초대는 다시 표시되지 않습니다.",
-            "_participantModal_soloFilm": "이 필름의 모든 컷은 당신의 것이에요. 원한다면 친구들과 공유 필름을 만들 수도 있어요."
+            "_participantModal_soloFilm": "이 필름의 모든 컷은 당신의 것이에요. 원한다면 친구들과 공유 필름을 만들 수도 있어요.",
+
+            "subscription_slide_pro_cameras": "Pro 카메라",
+            "subscription_slide_fast_print": "24시간 대신 8시간",
+            "subscription_slide_speed_up": "기다림 없이 바로 확인",
+            "subscription_slide_video": "동영상 저장 및 공유",
+            "subscription_slide_shared_films": "공유 필름 무제한",
+            "subscription_slide_unlimited_films": "필름 하나로는 부족하니까",
+            "subscription_discount_badge": "−{{percent}}%",
+            "subscription_offer_ends": "1월 30일까지",
+            "subscription_plan_free_trial": "7일 무료",
+            "subscription_cancel_anytime": "언제든지 해지 가능."
         },
         "pt": {
             "_selectFilm_activityCooldownHours": "{{hours}} horas",
@@ -1252,7 +1329,18 @@
             "_friendFilm_inviteFailed": "O filme foi criado, mas não foi possível convidar {{name}}. Você pode tentar novamente pelo ícone de adicionar pessoa no filme.",
             "_invitations_hiddenCount": "{{count}} convites ocultos",
             "_invitations_deleteMessage": "Quer excluir o convite de {{name}}? Este convite não aparecerá novamente.",
-            "_participantModal_soloFilm": "Cada foto deste filme é sua. Se quiser, você também pode criar filmes compartilhados com seus amigos."
+            "_participantModal_soloFilm": "Cada foto deste filme é sua. Se quiser, você também pode criar filmes compartilhados com seus amigos.",
+
+            "subscription_slide_pro_cameras": "Câmeras Pro",
+            "subscription_slide_fast_print": "8 horas em vez de 24",
+            "subscription_slide_speed_up": "Não espere, veja na hora",
+            "subscription_slide_video": "Baixar e enviar vídeos",
+            "subscription_slide_shared_films": "Juntos e sem limites",
+            "subscription_slide_unlimited_films": "Não fique só em um filme",
+            "subscription_discount_badge": "−{{percent}}%",
+            "subscription_offer_ends": "Até 30 de janeiro",
+            "subscription_plan_free_trial": "7 dias grátis",
+            "subscription_cancel_anytime": "Cancele quando quiser."
         },
         "ru": {
             "_selectFilm_activityCooldownHours": "{{hours}} часов",
@@ -1407,7 +1495,18 @@
             "_friendFilm_inviteFailed": "Фильм создан, но пригласить {{name}} не удалось. Вы можете попробовать снова с помощью значка добавления человека в фильме.",
             "_invitations_hiddenCount": "Скрытые приглашения: {{count}}",
             "_invitations_deleteMessage": "Удалить приглашение от {{name}}? Это приглашение больше не будет отображаться.",
-            "_participantModal_soloFilm": "Каждый кадр этого фильма принадлежит вам. При желании вы также можете создавать общие фильмы с друзьями."
+            "_participantModal_soloFilm": "Каждый кадр этого фильма принадлежит вам. При желании вы также можете создавать общие фильмы с друзьями.",
+
+            "subscription_slide_pro_cameras": "Pro-камеры",
+            "subscription_slide_fast_print": "8 часов вместо 24",
+            "subscription_slide_speed_up": "Не ждите, смотрите сразу",
+            "subscription_slide_video": "Скачать и послать видео",
+            "subscription_slide_shared_films": "Общие фильмы без лимита",
+            "subscription_slide_unlimited_films": "Больше одного фильма",
+            "subscription_discount_badge": "−{{percent}}%",
+            "subscription_offer_ends": "До 30 января",
+            "subscription_plan_free_trial": "7 дней бесплатно",
+            "subscription_cancel_anytime": "Отмена в любое время."
         },
         "zh": {
             "_selectFilm_activityCooldownHours": "{{hours}} 小时",
@@ -1562,7 +1661,18 @@
             "_friendFilm_inviteFailed": "胶卷已创建，但未能邀请 {{name}}。你可以通过胶卷中的添加成员图标重试。",
             "_invitations_hiddenCount": "{{count}} 个已隐藏的邀请",
             "_invitations_deleteMessage": "要删除来自 {{name}} 的邀请吗？此邀请将不会再显示。",
-            "_participantModal_soloFilm": "这卷胶卷中的每一张都属于你。你也可以和好友一起创建共享胶卷。"
+            "_participantModal_soloFilm": "这卷胶卷中的每一张都属于你。你也可以和好友一起创建共享胶卷。",
+
+            "subscription_slide_pro_cameras": "Pro 相机",
+            "subscription_slide_fast_print": "24小时缩短至8小时",
+            "subscription_slide_speed_up": "无需等待，立即查看",
+            "subscription_slide_video": "下载并分享视频",
+            "subscription_slide_shared_films": "无限共享胶卷",
+            "subscription_slide_unlimited_films": "不止一卷胶卷",
+            "subscription_discount_badge": "−{{percent}}%",
+            "subscription_offer_ends": "1月30日截止",
+            "subscription_plan_free_trial": "7天免费",
+            "subscription_cancel_anytime": "可随时取消。"
         },
         "tr": {
             "_common_delete": "Sil",
