@@ -1779,6 +1779,10 @@
     "translation": "Puoi creare un nuovo film dopo {{time}}. Se non vuoi aspettare, diventa un membro Pro.",
     "sourceHash": "8ee06d843f0f83fde1a3a9b46b39d30c"
   },
+  "_selectFilm_withoutWaiting": {
+    "translation": "Senza attesa",
+    "sourceHash": "4b10f27e4cdebe1c73bab82d6102cda9"
+  },
   "_settings_termsOfServiceAndPrivacyPolicy": {
     "translation": "Termini e condizioni",
     "sourceHash": "2689edada1763386dbdf8716be2e2bc9"

@@ -1779,6 +1779,10 @@
     "translation": "{{time}} 後に新しいフィルムを作成できます。待ちたくない場合は、Proメンバーになってください。",
     "sourceHash": "8ee06d843f0f83fde1a3a9b46b39d30c"
   },
+  "_selectFilm_withoutWaiting": {
+    "translation": "待ち時間なし",
+    "sourceHash": "4b10f27e4cdebe1c73bab82d6102cda9"
+  },
   "_settings_termsOfServiceAndPrivacyPolicy": {
     "translation": "規約とポリシー",
     "sourceHash": "2689edada1763386dbdf8716be2e2bc9"

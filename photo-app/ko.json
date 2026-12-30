@@ -1779,6 +1779,10 @@
     "translation": "{{time}} 후에 새 필름을 만들 수 있습니다. 기다리고 싶지 않다면 Pro 회원이 되세요.",
     "sourceHash": "8ee06d843f0f83fde1a3a9b46b39d30c"
   },
+  "_selectFilm_withoutWaiting": {
+    "translation": "대기 없이",
+    "sourceHash": "4b10f27e4cdebe1c73bab82d6102cda9"
+  },
   "_settings_termsOfServiceAndPrivacyPolicy": {
     "translation": "약관 및 정책",
     "sourceHash": "2689edada1763386dbdf8716be2e2bc9"

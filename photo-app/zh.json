@@ -1779,6 +1779,10 @@
     "translation": "您可以在 {{time}} 后创建新胶卷。如果您不想等待，请成为 Pro 会员。",
     "sourceHash": "8ee06d843f0f83fde1a3a9b46b39d30c"
   },
+  "_selectFilm_withoutWaiting": {
+    "translation": "无需等待",
+    "sourceHash": "4b10f27e4cdebe1c73bab82d6102cda9"
+  },
   "_settings_termsOfServiceAndPrivacyPolicy": {
     "translation": "条款与政策",
     "sourceHash": "2689edada1763386dbdf8716be2e2bc9"
