@@ -468,6 +468,7 @@
     "_selectFilm_activityCooldownMinutes": "{{minutes}} dakika",
     "_selectFilm_activityCooldownHoursMinutes": "{{hours}} saat {{minutes}} dakika",
     "_selectFilm_activityCooldownMessage": "Yeni bir filmi {{time}} sonra oluşturabilirsiniz. Beklemek istemiyorsanız Pro üye olun",
+    "_selectFilm_withoutWaiting": "Beklemeden",
     "_settings_termsOfServiceAndPrivacyPolicy": "Şartlar ve Politikalar",
     "_settings_aboutTheApp": "Uygulama Hakkında",
     "_settings_billingsAndSubscriptions": "Faturalandırma ve Abonelikler",
