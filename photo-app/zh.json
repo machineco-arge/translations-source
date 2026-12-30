@@ -2020,8 +2020,8 @@
     "sourceHash": "c17b2fbb7a03ddf81a5123a7ff7f472a"
   },
   "restore_purchases": {
-    "translation": "恢复购买",
-    "sourceHash": "ce17e7e2ec13d77d9e7080dac77984f0"
+    "translation": "恢复",
+    "sourceHash": "137be978bcca7ca1710615686bc3e0d7"
   },
   "subscription_expires_on": {
     "translation": "订阅到期日：",
@@ -2132,8 +2132,8 @@
     "sourceHash": "de566feff166a0dca4df407284afdc62"
   },
   "subscription_standard_eula": {
-    "translation": "使用条款（EULA）",
-    "sourceHash": "bddefceef7a6235cba826b75b83b1c6f"
+    "translation": "条款（最终用户许可协议）",
+    "sourceHash": "6a0dc8166d44be29368f7f0a9169d090"
   },
   "subscription_choose_plan": {
     "translation": "选择套餐",
@@ -2377,7 +2377,7 @@
   },
   "privacyPolicy": {
     "translation": "隐私政策",
-    "sourceHash": "5d4eeacf3cbeb54cfc1f29e3f9e38bba"
+    "sourceHash": "f873518272f1d0c1fa00e7f82c9b3a16"
   },
   "privacyPolicy_Header": {
     "translation": "在 FilmCam36，我们非常重视您的隐私。本政策解释了我们处理哪些数据以及如何处理这些数据。",

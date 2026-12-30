@@ -2020,8 +2020,8 @@
     "sourceHash": "c17b2fbb7a03ddf81a5123a7ff7f472a"
   },
   "restore_purchases": {
-    "translation": "Restaurer les achats",
-    "sourceHash": "ce17e7e2ec13d77d9e7080dac77984f0"
+    "translation": "Restaurer",
+    "sourceHash": "137be978bcca7ca1710615686bc3e0d7"
   },
   "subscription_expires_on": {
     "translation": "Date d'expiration de l'abonnement :",
@@ -2132,8 +2132,8 @@
     "sourceHash": "de566feff166a0dca4df407284afdc62"
   },
   "subscription_standard_eula": {
-    "translation": "Conditions d'utilisation (CLUF)",
-    "sourceHash": "bddefceef7a6235cba826b75b83b1c6f"
+    "translation": "Conditions générales (CLUF)",
+    "sourceHash": "6a0dc8166d44be29368f7f0a9169d090"
   },
   "subscription_choose_plan": {
     "translation": "Choisissez votre forfait",
@@ -2376,8 +2376,8 @@
     "sourceHash": "05a697285a88894461d153d2d5651328"
   },
   "privacyPolicy": {
-    "translation": "Politique de confidentialité",
-    "sourceHash": "5d4eeacf3cbeb54cfc1f29e3f9e38bba"
+    "translation": "Confidentialité",
+    "sourceHash": "f873518272f1d0c1fa00e7f82c9b3a16"
   },
   "privacyPolicy_Header": {
     "translation": "Chez FilmCam36, nous attachons une grande importance à votre vie privée. Cette politique explique quelles données nous traitons et comment nous les traitons.",
